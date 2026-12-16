@@ -9,6 +9,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Experiment 2 (bounds, tests and admission decisions from the counts)
+        run: python3 experiment2_results/verify_experiment2.py
       - name: Integrity manifest (213 checksums, relative paths)
         run: sh reproducibility/verifica.sh
       - name: Negative controls of the scoring machinery

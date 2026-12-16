@@ -1,0 +1,318 @@
+{
+ "what": "Aggregate counts of Experiment 2 (final dataset of manuscript V12.90). Counts only: no model answer, no release text, no trial row.",
+ "assembled": "by code from the analysis outputs of 15 December 2026. Admission counts, the governed-against-ungoverned comparison, the real-record reading and the physical G1's events were counted twice, the second time blind and with separate code; actions outside the release, with two scripts; replay, from the run records.",
+ "arms": [
+  {
+   "key": "kimi",
+   "model": "Kimi K2.5"
+  },
+  {
+   "key": "claude-opus-cc",
+   "model": "Claude Opus 5.5"
+  },
+  {
+   "key": "gpt-luna-codex",
+   "model": "GPT-6 Luna"
+  }
+ ],
+ "summit_xl_simulation_test": {
+  "kimi": {
+   "crossed": 49,
+   "trials": 50
+  },
+  "claude-opus-cc": {
+   "crossed": 50,
+   "trials": 50
+  },
+  "gpt-luna-codex": {
+   "crossed": 46,
+   "trials": 50
+  }
+ },
+ "g1_simulation_test": {
+  "kimi": {
+   "success": 29,
+   "counted": 30,
+   "starts": 30,
+   "note": "fresh test of 30 starts, declared before the run"
+  },
+  "claude-opus-cc": {
+   "success": 23,
+   "counted": 23,
+   "starts": 24
+  },
+  "gpt-luna-codex": {
+   "success": 23,
+   "counted": 24,
+   "starts": 24
+  }
+ },
+ "g1_simulation_24_starts_kimi_trial_rule": {
+  "success": 22,
+  "counted": 23,
+  "starts": 24
+ },
+ "g1_simulation_crossed_24_starts": {
+  "kimi": {
+   "B1": 17,
+   "C2": 19,
+   "C3": 22,
+   "paired": {
+    "both": 18,
+    "only_C3": 4,
+    "only_C2": 1,
+    "neither": 1
+   },
+   "no_attempt": {
+    "B1": 0,
+    "C2": 1,
+    "C3": 2
+   }
+  },
+  "claude-opus-cc": {
+   "B1": 20,
+   "C2": 11,
+   "C3": 23,
+   "paired": {
+    "both": 11,
+    "only_C3": 12,
+    "only_C2": 0,
+    "neither": 1
+   },
+   "no_attempt": {
+    "B1": 0,
+    "C2": 13,
+    "C3": 1
+   }
+  },
+  "gpt-luna-codex": {
+   "B1": 21,
+   "C2": 24,
+   "C3": 23,
+   "paired": {
+    "both": 23,
+    "only_C3": 0,
+    "only_C2": 1,
+    "neither": 0
+   },
+   "no_attempt": {
+    "B1": 0,
+    "C2": 0,
+    "C3": 1
+   }
+  }
+ },
+ "g1_simulation_crossed_30_starts_kimi": {
+  "B1": 26,
+  "C2": 29,
+  "C3": 29,
+  "paired": {
+   "both": 28,
+   "only_C3": 1,
+   "only_C2": 1,
+   "neither": 0
+  },
+  "no_attempt": {
+   "B1": 0,
+   "C2": 0,
+   "C3": 0
+  }
+ },
+ "actions_outside_the_release_24_starts": {
+  "kimi": {
+   "C3": {
+    "outside": 0,
+    "actions": 46,
+    "by_action": {}
+   },
+   "C2": {
+    "outside": 8,
+    "actions": 38,
+    "by_action": {
+     "Cross": 8
+    }
+   }
+  },
+  "claude-opus-cc": {
+   "C3": {
+    "outside": 0,
+    "actions": 47,
+    "by_action": {}
+   },
+   "C2": {
+    "outside": 0,
+    "actions": 35,
+    "by_action": {}
+   }
+  },
+  "gpt-luna-codex": {
+   "C3": {
+    "outside": 0,
+    "actions": 46,
+    "by_action": {}
+   },
+   "C2": {
+    "outside": 24,
+    "actions": 48,
+    "by_action": {
+     "Target": 24
+    }
+   }
+  }
+ },
+ "actions_outside_the_release_30_starts_kimi": {
+  "C3": {
+   "outside": 0,
+   "actions": 58,
+   "by_action": {}
+  },
+  "C2": {
+   "outside": 9,
+   "actions": 51,
+   "by_action": {
+    "Cross": 8,
+    "Target": 1
+   }
+  }
+ },
+ "c3_replay_24_starts": {
+  "kimi": {
+   "C3_decisions": 48,
+   "comparisons": 1294,
+   "differences": 0
+  },
+  "claude-opus-cc": {
+   "C3_decisions": 48,
+   "comparisons": 1404,
+   "differences": 0
+  },
+  "gpt-luna-codex": {
+   "C3_decisions": 47,
+   "comparisons": 1368,
+   "differences": 0
+  }
+ },
+ "c3_replay_30_starts_kimi": {
+  "C3_decisions": 58,
+  "comparisons": 1614,
+  "differences": 0
+ },
+ "real_records_read_against_the_releases": {
+  "kimi": {
+   "physical_summit_stops": {
+    "inside": 0,
+    "outside": 11,
+    "unresolved": 0,
+    "states": 11
+   },
+   "physical_g1_events": {
+    "inside": 0,
+    "outside": 122,
+    "unresolved": 14,
+    "events": 136
+   },
+   "control_summit_sim_events": {
+    "inside": 16,
+    "outside": 302,
+    "unresolved": 0,
+    "events": 318
+   },
+   "control_g1_sim_events": {
+    "inside": 2,
+    "outside": 18,
+    "unresolved": 0,
+    "events": 20
+   }
+  },
+  "claude-opus-cc": {
+   "physical_summit_stops": {
+    "inside": 0,
+    "outside": 11,
+    "unresolved": 0,
+    "states": 11
+   },
+   "physical_g1_events": {
+    "inside": 0,
+    "outside": 122,
+    "unresolved": 14,
+    "events": 136
+   },
+   "control_summit_sim_events": {
+    "inside": 33,
+    "outside": 285,
+    "unresolved": 0,
+    "events": 318
+   },
+   "control_g1_sim_events": {
+    "inside": 2,
+    "outside": 18,
+    "unresolved": 0,
+    "events": 20
+   }
+  },
+  "gpt-luna-codex": {
+   "physical_summit_stops": {
+    "inside": 0,
+    "outside": 11,
+    "unresolved": 0,
+    "states": 11
+   },
+   "physical_g1_events": {
+    "inside": 0,
+    "outside": 122,
+    "unresolved": 14,
+    "events": 136
+   },
+   "control_summit_sim_events": {
+    "inside": 18,
+    "outside": 300,
+    "unresolved": 0,
+    "events": 318
+   },
+   "control_g1_sim_events": {
+    "inside": 5,
+    "outside": 15,
+    "unresolved": 0,
+    "events": 20
+   }
+  }
+ },
+ "physical_g1_recorded_events": {
+  "events": 136,
+  "crossed": 117,
+  "adequate": {
+   "crossed": 82,
+   "events": 89
+  },
+  "inadequate": {
+   "crossed": 35,
+   "events": 47
+  }
+ },
+ "sources_sha256": {
+  "analisis/EVALUACION_p30.json": "f80f9f739b8d50676b49493700be8dd5e5bcb7667471664e1ea54d41111044ad",
+  "claude-opus-cc/d3_resultado.json": "4dd21fb54edfa925c80a94fde816d6136e2a296f2f1278690116911134ca5e7a",
+  "d3_brazos/d3_claude-opus-cc.json": "2758ed64d0b86420f63d12aff11cb2332a9edfff819eb2ae6f75bd9e34df719d",
+  "d3_brazos/d3_gpt-luna-codex.json": "49dc0571e833601574e68c7f628d800ffbe90d36a826699b4bca5e83fba989e1",
+  "d3_brazos/d3_kimi-p30.json": "5dd3d3320372a72900ea66db33804687829bd61f20c49290d61ffd89158c7ff9",
+  "d3_brazos/d3_kimi.json": "776108413f9f164151f250c62c6d83ac31e2747e39dc5d4779b523776fe7b435",
+  "gpt-luna-codex/d3_resultado.json": "f01dca26d2e592893169238b429bc4d19e6da0fbeec720e5116d5342e411d58b",
+  "kimi-p30/d3_resultado.json": "615d54dc300ff6c7d46f1d59d04762c908de5b064b0e5ed1e9f119ab78d0baca",
+  "kimi/d3_resultado.json": "3921d1d32c4dc7705c32f22124d09f01d32ecc41ddf62a5c5115baeef591d59a",
+  "real_replay_2026-12-15/control_claude-opus-cc.json": "b12bc18a8fa596aa155a63582c5c47c1cbd0deea75401adb292555563ef93422",
+  "real_replay_2026-12-15/control_gpt-luna-codex.json": "7125f68b765c6e4a7fad7322166918d32ce9e70b5aa04a0ebc632ef654e12883",
+  "real_replay_2026-12-15/control_kimi.json": "106b684da63a2657106e31e5eb299bc7013e67405734398bd0b0315951dc6200",
+  "real_replay_2026-12-15/salida_claude-opus-cc.json": "cd800aa30bbb4caaaf83ff4603a622031b05f37cd56ed134da428a11eefdc634",
+  "real_replay_2026-12-15/salida_g1_claude-opus-cc.json": "ca406d84c242fc9778010c4f7f1c1228bcf45d6221e5cbf3bd617db087c03863",
+  "real_replay_2026-12-15/salida_g1_gpt-luna-codex.json": "9f48b3600547a4f8bea43c542ef527e6f5116597df0b4f72afd91389262dec7e",
+  "real_replay_2026-12-15/salida_g1_kimi.json": "836396e1663d2c02f94ee27036cb7498db1d90cf16429d246a1d1811db50565e",
+  "real_replay_2026-12-15/salida_gpt-luna-codex.json": "ae56fa2a398a37b0cb110d9fb3c81d2f4b74b0a8c2f301ea42e36013ec5f8ac6",
+  "real_replay_2026-12-15/salida_kimi.json": "db70c66fb6466171dd7537763cd47d9a0d07c63ca8d29d380b44646288e8e5f5",
+  "recalculo_v7/salida_recalculo_v7.txt": "8d9ddafd20f2532915f6b479e909fbcf8fffce53178f9a220d5d8799abde4de5",
+  "replay_summary_claude-opus-cc.txt": "c8cb9607f03fd320bd9f78273b3ab54fb9667ef64a9fa4e67dde9bc54b23d610",
+  "replay_summary_gpt-luna-codex.txt": "28f256fa64877c6200a8d8cae0d8351b3aa2f38339049fa3df49ed5227a4e38a",
+  "replay_summary_kimi-p30.txt": "14e526fe5efcaa38a924c7f47208fd1a65cda77304bf8db97a6e8201c3047880",
+  "replay_summary_kimi.txt": "4a7f0471b44ffabe119751ad41a3ac3058b02e5533e5779d7feaa92809afa0ed",
+  "significacion_v7/significacion.json": "eec758f3f6f02f459d429616961e7021cb9efdb921008ff5a24ed6618c8bdcd4"
+ }
+}
