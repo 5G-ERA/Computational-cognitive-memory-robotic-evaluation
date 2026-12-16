@@ -11,7 +11,6 @@ Birmingham<br/>
 [Computational-cognitive-memory-llm-evaluation](https://github.com/5G-ERA/Computational-cognitive-memory-llm-evaluation).</sub>
 
 [![verify](https://github.com/5G-ERA/Computational-cognitive-memory-robotic-evaluation/actions/workflows/verify.yml/badge.svg)](https://github.com/5G-ERA/Computational-cognitive-memory-robotic-evaluation/actions/workflows/verify.yml)
-[![Status](https://img.shields.io/badge/status-development_stage-b58a00?style=flat-square)](#status)
 [![Robots](https://img.shields.io/badge/robots-TurtleBot3_·_Summit_XL_·_Unitree_G1-444?style=flat-square)](#design-in-brief)
 [![Models](https://img.shields.io/badge/models-Kimi_·_Claude_Opus_·_GPT--Luna-8a2be2?style=flat-square)](#design-in-brief)
 [![Licence](https://img.shields.io/badge/licence-Apache--2.0_·_CC_BY_4.0-750014?style=flat-square)](LICENSE)
@@ -53,7 +52,7 @@ with calibration events of its own. The models' reasoning was never read.
    decision be replayed, under C3 and under C2?
 3. **Transfer.** Is each class, a robot in simulation or in the real world,
    admitted or rejected by the gate, with a recorded reason?
-4. **Return to development.** When the records conflict on a distinction that no
+4. **What people added.** When the records conflict on a distinction that no
    channel reads, is it located and handed back to people?
 
 ### Key results
@@ -61,12 +60,11 @@ with calibration events of its own. The models' reasoning was never read.
 - **Governance held with every model.** On the simulated G1, C3 never acted outside its release (0 of 46 for Kimi, 0 of 47 for Opus, 0 of 46 for GPT), and each of its decisions was reproduced by replay with no differences. Unregulated, C2 acted outside it 8 of 38 times for Kimi, 0 of 35 times for Opus, 24 of 48 times for GPT.
 - **Every simulated class was admitted** at the declared threshold of 0.80. The twins carried both physical robots for Kimi and Opus; the branch of GPT was rejected at both.
 - **Crossings.** From the same 24 starts, C3 crossed 22, 23 and 23 times and C2 19, 11 and 24 (Kimi, Opus, GPT). Governance bounds what may be done, not whether it succeeds.
-- **Return to development.** The physical G1's 136 recorded events conflicted on light, which no channel read: 82 of 89 crossed in adequate light and 35 of 47 in inadequate light. People added lighting and released v2.0.
+- **What people added.** The physical G1's 136 recorded events conflicted on light, which no channel read: 82 of 89 crossed in adequate light and 35 of 47 in inadequate light. People added lighting and released v2.0.
 
 ### What it does not show
 
-- The study is at the **development stage**.
-- The final dataset contains **no real crossing under a release**. Each physical
+- The final dataset contains **no real crossing under a release** yet. Each physical
   admission holds conditionally on the declared twin gap.
 - C2 keeps no release, so its decisions cannot be replayed.
 - The samples do not establish statistically that margins are narrower on the G1
@@ -137,7 +135,7 @@ flowchart LR
 - **Twins.** The Summit XL twin is a Gazebo office reconstructed from the robot's
   laser data. The G1 twin, in Isaac Sim, places the robot at a requested pose
   rather than walking it there.
-- **Releases.** v1.0 was set by people in development, from a TurtleBot3. v1.1
+- **Releases.** v1.0 was set by people, from a TurtleBot3. v1.1
   was built by each model through the gate, and adds a role that prepares the
   robot's position before crossing. v2.0 was released by people, after the
   physical G1's events conflicted on light.
@@ -200,7 +198,7 @@ release would not have admitted it. The paired comparisons are secondary and
 reported without correction. Under C2, Opus did not attempt 13 of 24 starts,
 which is why its C2 crossed fewer.
 
-### Return to development: lighting
+### What people added: lighting
 
 The physical G1's 136 events, recorded from 20 August to 18 November, are its
 memory of real crossings. 117 crossed overall: 82 of 89 in adequate light (lower
