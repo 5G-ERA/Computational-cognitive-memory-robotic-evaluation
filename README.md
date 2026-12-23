@@ -132,9 +132,9 @@ flowchart LR
 - **Two lines of transfer.** Simulated Summit XL to physical Summit XL; and
   simulated Summit XL to simulated G1 to physical G1. Each robot in each mode is
   a **class** with its own calibration, and crosses with its own controller.
-- **Twins.** The Summit XL twin is a Gazebo office reconstructed from the robot's
-  laser data. The G1 twin, in Isaac Sim, places the robot at a requested pose
-  rather than walking it there.
+- **Twins.** The Summit XL twin is a 2D kinematic simulation that runs Nav2 and
+  AMCL on a map built from the robot's laser data. The G1 twin, in Gazebo, places
+  the robot at a requested pose rather than walking it there.
 - **Releases.** v1.0 was set by people, from a TurtleBot3. v1.1
   was built by each model through the gate, and adds a role that prepares the
   robot's position before crossing. v2.0 was released by people, after the
