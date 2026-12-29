@@ -6,6 +6,14 @@ A → door → B, the Kalman filter with laser odometry used for localisation, t
 session conductor and the relay to the models, the "robot in A" gate, and the
 declarations fixed before the episodes. Comments are mostly in Spanish.
 
+Natan Rybacki contributed to Experiment 2 as an on-site research technician,
+providing hands-on technical and research support throughout the physical
+robotic experiments. His responsibilities included robot preparation and
+positioning, execution of experimental runs in coordination with the remote
+research team, and supervision of safe robot operation, including
+responsibility for the emergency stop. He is referred to as Natan in the
+scripts and session messages.
+
 Files are copied **byte for byte** from the working folders, so their SHA-256
 matches the hashes recorded during the sessions. The exception is
 [`session/declarations/`](session/declarations/), described below.
