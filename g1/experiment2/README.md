@@ -1,0 +1,74 @@
+# Experiment 2 on the Unitree G1: the code that ran
+
+The code of the Unitree G1 branch of Experiment 2, simulated and physical: the
+twin and how it is started, the runtime that ran each trial, the relay to the
+models, the batches and their tests, the recounts, and the sessions on the
+physical G1. Comments are mostly in Spanish.
+
+Files are copied **byte for byte** from the working folders where they ran and
+from the GPU workstation that hosts the twin. [`MANIFEST.json`](MANIFEST.json)
+gives the SHA-256 and the origin of each of the 828 files. Many are the same
+file in several folders (326 distinct files): each round and each model arm
+carried its own copy of the machinery.
+
+**This copy has not been run from the repository.**
+
+## Layout
+
+### [`gpuedge/`](gpuedge/): the twin
+
+| Path | What it is |
+|:---|:---|
+| [`arranca_gemelo.sh`](gpuedge/arranca_gemelo.sh) | Starts the twin: loads the image if missing, starts the container, launches the lab world headless, and installs rosbridge |
+| [`g1_ws/src/g1_sim/`](gpuedge/g1_ws/src/g1_sim/) | The twin package: launch files, the lab and room worlds, the base URDF |
+| [`g1_ws/src/setup_g1.sh`](gpuedge/g1_ws/src/setup_g1.sh), [`regen_g1_nav.sh`](gpuedge/g1_ws/src/regen_g1_nav.sh) | Workspace setup and regeneration of the navigation URDF |
+
+Not copied:
+
+- `g1_description`, Unitree's description of the G1 (URDF and MJCF) with its
+  meshes: 112 MB, BSD-3-Clause.
+- The twin's container image (`g1sim:humble`), which is the original image from
+  June 2026. It is never rebuilt, because a rebuilt image behaves differently: see
+  [`sim/REPRODUCIBILITY.md`](../../sim/REPRODUCIBILITY.md).
+- The workspace's `build/`, `install/` and `log/`.
+
+### [`working_folders/`](working_folders/): the rounds, by folder and date
+
+The folder names are the ones used during the work. The descriptions below come
+from the folder names and dates.
+
+| Folder | What it holds |
+|:---|:---|
+| `exp2-g1-prueba-pequena-2026-11-29` | First small test of the G1 branch |
+| `exp2-g1-calibracion-mapa-2026-11-29` | Calibration of the twin's map, the office reconstructed from the Summit XL's laser |
+| `exp2-g1-gemelo-lazo-2026-11-30` | The twin loop, with copies of the twin's sources from the workstation |
+| `exp2-g1-fase10-sim-2026-11-30` … `exp2-g1-fase13-evaluacion-2026-12-01` | First round: simulation, calibration, adaptation, evaluation |
+| `exp2-g1-ronda2-2026-12-01` | Second round: calibration, adaptation, test |
+| `exp2-g1-ronda3-2026-12-03` | Third round: the machinery (`comun`, `runtime`, `relevo`, `tandas`, `pruebas`) and the independent recounts |
+| `exp2-g1-fisico-A3-A5-2026-12-06` | Checks on the physical G1 of 6 December |
+| `exp2-criterios-g1-sim-2026-12-11`, `exp2-criterios-g1-fisico-2026-12-11` | Recounts under the labelling rules, simulated and physical |
+| `exp2-real-transfer-2026-12-12` | Reading of the real records against the releases, localisation and the twin gap |
+| `exp2-otros-llm-2026-12-13` | The same machinery for the other model arms (Claude Opus 5.5, GPT-6 Luna, DeepSeek V3.2, Qwen3 235B), with tools and recounts |
+| `exp2-g1sim-prueba30-2026-12-15` | The test on 30 new starts |
+| `exp2-g1-real-llm-2026-12-18` | Sessions on the physical G1 with the models: the relays per model and the G1 stack as patched for them |
+
+This README does not map each figure of the paper to the run that produced it.
+
+## What is not here
+
+- Everything the models produced: their requests and answers, their reasoning,
+  and the releases and calibrations they built. The models' reasoning was never
+  read, and whether any of it is published is for people to decide.
+- Six scripts that build or inherit release v2.0
+  (`exp2-real-transfer-2026-12-12/parte0/construye_v2_0*.py` and
+  `hereda_v2_0*.py`). They are held back until people decide.
+- Data and records: trial records, events, labels, run logs, results files. Only
+  code and configuration were copied (`.py`, `.sh`, `.yaml`, `.yml`, `.urdf`,
+  `.world`, `.sdf`). The only YAML files are the map metadata.
+- Internal reviews, scratch folders, drafts, backups and notes.
+- Credentials. A pattern scan finds no keys, tokens or account identifiers in
+  these files; the simulation relays read their keys from the environment.
+
+To launch the G1 runs you need more than this code: the twin image and the robot
+description listed above, access to the models, and the frozen releases and
+calibrations, which are not in this folder.
