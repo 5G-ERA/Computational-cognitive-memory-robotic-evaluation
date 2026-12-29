@@ -326,7 +326,7 @@ push to `main`.
 
 ## Status
 
-<sub>As of 16 December 2026.</sub>
+<sub>As of 29 December 2026.</sub>
 
 **In this repository now**
 
@@ -337,15 +337,25 @@ push to `main`.
   manifests:
   [`experiment2_current/summit_xl_physical_2026-11-10/`](experiment2_current/summit_xl_physical_2026-11-10/).
 - The material of the two earlier designs, kept for the audit trail.
+- The code that ran Experiment 2, copied from where it ran, with manifests of
+  hashes and origins: the physical Summit XL
+  ([`summit_xl/experiment2_real/`](summit_xl/experiment2_real/)), the simulated
+  Summit XL ([`summit_xl/experiment2_sim/`](summit_xl/experiment2_sim/)) and the
+  Unitree G1, simulated and physical ([`g1/experiment2/`](g1/experiment2/)).
+  None of it has been run from the repository.
+- The declarations of the physical Summit XL sessions, values only.
 
 **Not yet in this repository**
 
 - The trial records and labelled events behind the counts, so the counts cannot
   yet be recounted from here.
-- The release histories, the declarations and the amendments.
+- The release histories, the amendments, and the declarations other than those
+  of the physical Summit XL sessions.
 - The prompts and the frozen model configurations.
-- The code that counted from the records, and the construction counts of
-  Supplementary Table S12.
+- A map from each count to the script that produced it, and the construction
+  counts of Supplementary Table S12.
+- The G1 twin's container image and Unitree's G1 description (see
+  [`g1/experiment2/`](g1/experiment2/)).
 - The record of the two breaches of blindness that the paper mentions.
 - The records of the real crossings run after release (Supplementary Note 4.8).
 
