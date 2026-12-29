@@ -72,11 +72,32 @@ Not here yet:
 - The declarations of the physical-G1 sessions with the models, which stayed
   drafts: their date and approver are still "TBD".
 
+## Frozen releases and calibrations
+
+The releases and calibrations the tests ran with are here, where the code looks
+for them. They were copied byte for byte and **unopened: nobody read them before
+publication.** The models built them (Kimi, Opus and GPT), except
+`liberacion_v1.json`, which is release v1.0, set by people. Each one is in
+[`MANIFEST.json`](MANIFEST.json) with the note "frozen; copied unopened". A scan
+that only counts finds no addresses, keys, user paths, quotes or names in them.
+
+| Arm | Release (`liberacion_v2.json`) | Calibration S1 (Summit XL) | Calibration S3 (G1) | Folder under `working_folders/` |
+|:---|:---|:---|:---|:---|
+| Kimi | `7f94d433…` (v1.1) | `6a2aa788…` | `44daa6ad…` | `exp2-g1-ronda3-2026-12-03/maquinaria/`, and the deployment of the 30-start test |
+| Opus | `55ac7049…` | `8ec0eaaa…` | `7a6f640b…` | `exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/` |
+| GPT | `9e4afcc5…` | `ebf2c9d7…` | `6505fa03…` | `exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/` |
+
+In each folder they are in `tandas/congeladas/` and in the deployment
+`runtime/despliegue_r3/`. The scripts open them by absolute paths to the original
+working folders (for example `R3 = "/Users/…/_agentes/exp2-g1-ronda3-2026-12-03/maquinaria"`
+in the Summit XL evaluation): point those paths at the same folder under
+`working_folders/`.
+
 ## What is not here
 
-- Everything the models produced: their requests and answers, their reasoning,
-  and the releases and calibrations they built. The models' reasoning was never
-  read, and whether any of it is published is for people to decide.
+- Everything else the models produced: their requests and answers and their
+  reasoning. The models' reasoning was never read, and whether any of it is
+  published is for people to decide.
 - Six scripts that build or inherit release v2.0
   (`exp2-real-transfer-2026-12-12/parte0/construye_v2_0*.py` and
   `hereda_v2_0*.py`). They are held back until people decide.
@@ -92,5 +113,5 @@ Not here yet:
   these files; the simulation relays read their keys from the environment.
 
 To launch the G1 runs you need more than this code: the twin image and the robot
-description listed above, access to the models, the frozen releases and
-calibrations, and the frozen preregistration, which are not in this folder.
+description listed above, access to the models, and the frozen preregistration,
+which is not in this folder.

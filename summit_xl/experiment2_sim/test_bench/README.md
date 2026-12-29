@@ -25,6 +25,11 @@ To run the test you also need what is not in this repository:
 - ROS 2 Humble with Nav2, as on gpuedge. `banco.sh` also sources
   `~/summit_sim2d_v2/teb_ws/install/setup.bash`, a workspace on gpuedge that is
   not in this repository.
-- The frozen release v1.1 and calibration S1, which the evaluation
-  (`../working_folders/exp2-prueba-v11-summit-sim-2026-12-10/guiones/evalua_pa.py`)
-  reads. They were built by a model and are not published yet.
+
+The evaluation
+(`../working_folders/exp2-prueba-v11-summit-sim-2026-12-10/guiones/evalua_pa.py`)
+reads the frozen release v1.1 and calibration S1 from
+`R3 + "/tandas/congeladas/"`, an absolute path to the original working folder.
+In this repository they are in
+[`g1/experiment2/working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/tandas/congeladas/`](../../../g1/experiment2/working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/tandas/congeladas/),
+copied unopened.

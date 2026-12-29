@@ -57,10 +57,11 @@ are not here: they are not needed to rerun the tests.
 
 ## What is not here
 
-- Everything the models produced: their requests and answers, their reasoning,
-  and the releases they built. The models' reasoning was never read, and
-  whether any of it is published is for people to decide. Rerunning the tests
-  needs the frozen releases and calibrations, so they are the first to decide.
+- Everything else the models produced: their requests and answers and their
+  reasoning. The models' reasoning was never read, and whether any of it is
+  published is for people to decide. The frozen releases and calibrations the
+  tests ran with are in the G1 tree, copied unopened: see
+  [`../../g1/experiment2/`](../../g1/experiment2/README.md#frozen-releases-and-calibrations).
 - Records and data: raw run folders, events, labels, logs, results. In
   `working_folders/` only code and configuration were copied (`.py`, `.sh`,
   `.yaml`, `.yml`, `.urdf`, `.world`, `.sdf`); `test_bench/` also has its maps and

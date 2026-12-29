@@ -346,6 +346,8 @@ push to `main`.
   ([`summit_xl/experiment2_sim/test_bench/`](summit_xl/experiment2_sim/test_bench/)).
   None of it has been run from the repository.
 - The declarations of the physical Summit XL sessions, values only.
+- The frozen releases and calibrations the tests ran with, copied unopened (see
+  [`g1/experiment2/`](g1/experiment2/README.md#frozen-releases-and-calibrations)).
 
 **Not yet in this repository**
 
@@ -354,8 +356,8 @@ push to `main`.
 - The release histories, the amendments, and the declarations other than those
   of the physical Summit XL sessions.
 - The prompts and the frozen model configurations.
-- The frozen releases and calibrations, and the frozen preregistration of the
-  G1's third round. Rerunning the simulated tests needs them.
+- The frozen preregistration of the G1's third round, which the G1 runtime
+  requires.
 - A map from each count to the script that produced it, and the construction
   counts of Supplementary Table S12.
 - The G1 twin's container image and Unitree's G1 description (see
