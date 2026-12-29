@@ -1,7 +1,7 @@
 # Experiment 2 · counts and their verifier
 
-The figures of Experiment 2 as reported in the paper (manuscript V12.90: Table 3,
-Supplementary Tables S13 and S14, Supplementary Notes 4.4 and 4.7).
+The figures of Experiment 2 as reported in the paper (draft manuscript, 2026: Fig. 4,
+Supplementary Tables S14 and S15, Supplementary Notes 4.4 and 4.7).
 
 | File | What it is |
 |:---|:---|
@@ -52,4 +52,4 @@ The threshold, the level and the gap were declared by people before the trials
   repository, so `sources_sha256` names files you cannot yet open.
 - The counters worked from codes, counts and hashes, not from the models'
   answers.
-- The construction counts of Supplementary Table S12 are not in this file.
+- The construction counts of Supplementary Table S13 are not in this file.

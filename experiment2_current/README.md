@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **Superseded.** This page describes the design of 10 November 2026 and is kept
-> as written. Experiment 2 as reported in the paper (manuscript V12.90) is
+> as written. Experiment 2 as reported in the paper (draft manuscript, 2026) is
 > described in the [repository README](../README.md), with its figures in
 > [`experiment2_results/`](../experiment2_results/). Where this page says
 > "current", read "of 10 November 2026".

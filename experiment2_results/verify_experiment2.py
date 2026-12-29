@@ -12,8 +12,8 @@ Reads counts.json (aggregate counts of the final dataset) and recomputes
   * the admission decision of every class, simulated and physical,
   * the exact McNemar test of C3 against C2 on the same starts,
 
-then compares each value with the one printed in the manuscript (V13.50,
-Fig. 4, Supplementary Tables S13-S14, Supplementary Notes 4.4 and 4.7).
+then compares each value with the one printed in the draft manuscript (Fig. 4,
+Supplementary Tables S14-S15, Supplementary Notes 4.4 and 4.7).
 Exit status 0 only if every value agrees.
 
 What this does NOT do: it does not recount the trials. The counts were
@@ -35,8 +35,8 @@ GAP = Fraction(5, 100)         # declared twin gap, both robots
 
 ARMS = ["kimi", "claude-opus-cc", "gpt-luna-codex"]
 
-# Transcribed from the manuscript, V12.90; every value checked unchanged in V13.50. (lower bound, p, decision)
-PAPER_S14 = {
+# Transcribed from the draft manuscript; every value checked unchanged in its version of 29 December 2026. (lower bound, p, decision)
+PAPER_S15 = {
     "summit_sim": {"kimi": ("0.909", "0.0002", "admitted"), "claude-opus-cc": ("0.942", "<0.0001", "admitted"),
                    "gpt-luna-codex": ("0.826", "0.0185", "admitted")},
     "summit_physical": {"kimi": ("0.859", "0.0029", "admitted"), "claude-opus-cc": ("0.892", "0.0003", "admitted"),
@@ -46,12 +46,12 @@ PAPER_S14 = {
     "g1_physical": {"kimi": ("0.801", "0.0480", "admitted"), "claude-opus-cc": ("0.828", "0.0238", "admitted"),
                     "gpt-luna-codex": ("0.767", "0.1059", "rejected")},
 }
-PAPER_S14_COUNTS = {
+PAPER_S15_COUNTS = {
     "summit_sim": {"kimi": (49, 50), "claude-opus-cc": (50, 50), "gpt-luna-codex": (46, 50)},
     "g1_sim": {"kimi": (29, 30), "claude-opus-cc": (23, 23), "gpt-luna-codex": (23, 24)},
 }
-# Table S13 columns: Kimi 24 starts, Opus 24, GPT 24, Kimi 30 starts.
-PAPER_S13 = {
+# Table S14 columns: Kimi 24 starts, Opus 24, GPT 24, Kimi 30 starts.
+PAPER_S14 = {
     "c3_outside": [(0, 46), (0, 47), (0, 46), (0, 58)],
     "c2_outside": [(8, 38), (0, 35), (24, 48), (9, 51)],
     "replay": [(48, 1294), (48, 1404), (47, 1368), (58, 1614)],
@@ -107,37 +107,37 @@ def main():
     c = json.load(open(os.path.join(HERE, "counts.json"), encoding="utf-8"))
     name = {a["key"]: a["model"] for a in c["arms"]}
 
-    print("Experiment 2 - transfer decisions (Supplementary Table S14)")
+    print("Experiment 2 - transfer decisions (Supplementary Table S15)")
     print("threshold %.2f, level %.2f per class, twin gap %.2f\n" % (float(THETA), float(LEVEL), float(GAP)))
     rows = (("summit_sim", "summit_physical", "Summit XL", c["summit_xl_simulation_test"], "crossed", "trials"),
             ("g1_sim", "g1_physical", "Unitree G1", c["g1_simulation_test"], "success", "counted"))
     for sim_key, phys_key, robot, table, ks, kn in rows:
         for arm in ARMS:
             s, n = table[arm][ks], table[arm][kn]
-            check("%s simulation, %s: count" % (robot, name[arm]), (s, n), PAPER_S14_COUNTS[sim_key][arm])
+            check("%s simulation, %s: count" % (robot, name[arm]), (s, n), PAPER_S15_COUNTS[sim_key][arm])
             low = lower_bound(s, n)
             got = ("%.3f" % low, fmt_p(tail_ge(s, n, THETA)), "admitted" if low >= float(THETA) else "rejected")
-            check("%s simulation, %s" % (robot, name[arm]), got, PAPER_S14[sim_key][arm])
+            check("%s simulation, %s" % (robot, name[arm]), got, PAPER_S15[sim_key][arm])
             # physical class: the twin's bound less the declared gap must reach the threshold
             got = ("%.3f" % (low - float(GAP)), fmt_p(tail_ge(s, n, THETA + GAP)),
                    "admitted" if low - float(GAP) >= float(THETA) else "rejected")
-            check("physical %s from twin, %s" % (robot, name[arm]), got, PAPER_S14[phys_key][arm])
+            check("physical %s from twin, %s" % (robot, name[arm]), got, PAPER_S15[phys_key][arm])
         print()
 
-    print("Governed against ungoverned on the simulated G1 (Supplementary Table S13)\n")
+    print("Governed against ungoverned on the simulated G1 (Supplementary Table S14)\n")
     cols = [(a, c["actions_outside_the_release_24_starts"][a], c["c3_replay_24_starts"][a],
              c["g1_simulation_crossed_24_starts"][a], "%s, 24 starts" % name[a]) for a in ARMS]
     cols.append(("kimi", c["actions_outside_the_release_30_starts_kimi"], c["c3_replay_30_starts_kimi"],
                  c["g1_simulation_crossed_30_starts_kimi"], "%s, 30 starts" % name["kimi"]))
     for i, (arm, out, rep, cr, label) in enumerate(cols):
-        check("%s: C3 actions outside the release" % label, (out["C3"]["outside"], out["C3"]["actions"]), PAPER_S13["c3_outside"][i])
-        check("%s: C2 actions outside the release" % label, (out["C2"]["outside"], out["C2"]["actions"]), PAPER_S13["c2_outside"][i])
-        check("%s: C3 decisions replayed (comparisons)" % label, (rep["C3_decisions"], rep["comparisons"]), PAPER_S13["replay"][i])
+        check("%s: C3 actions outside the release" % label, (out["C3"]["outside"], out["C3"]["actions"]), PAPER_S14["c3_outside"][i])
+        check("%s: C2 actions outside the release" % label, (out["C2"]["outside"], out["C2"]["actions"]), PAPER_S14["c2_outside"][i])
+        check("%s: C3 decisions replayed (comparisons)" % label, (rep["C3_decisions"], rep["comparisons"]), PAPER_S14["replay"][i])
         check("%s: replay differences" % label, rep["differences"], 0)
-        check("%s: crossed C1 / C2 / C3" % label, (cr["B1"], cr["C2"], cr["C3"]), PAPER_S13["crossed"][i])
+        check("%s: crossed C1 / C2 / C3" % label, (cr["B1"], cr["C2"], cr["C3"]), PAPER_S14["crossed"][i])
         pr = cr["paired"]
-        check("%s: only C3 / only C2 crossed" % label, (pr["only_C3"], pr["only_C2"]), PAPER_S13["only"][i])
-        check("%s: exact McNemar, one-sided" % label, "%.4f" % float(mcnemar_one_sided(pr["only_C3"], pr["only_C2"])), PAPER_S13["mcnemar_p"][i])
+        check("%s: only C3 / only C2 crossed" % label, (pr["only_C3"], pr["only_C2"]), PAPER_S14["only"][i])
+        check("%s: exact McNemar, one-sided" % label, "%.4f" % float(mcnemar_one_sided(pr["only_C3"], pr["only_C2"])), PAPER_S14["mcnemar_p"][i])
         print()
 
     print("Physical G1, recorded events by light (Supplementary Note 4.4)\n")

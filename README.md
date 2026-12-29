@@ -7,7 +7,7 @@
 
 Qiu · Pham · Lendinez Ibanez · Li — University of Bedfordshire · University of
 Birmingham<br/>
-<sub>Manuscript V13.50, December 2026 · Experiment 1, the LLM evaluation, lives in
+<sub>Draft manuscript, 2026 · Experiment 1, the LLM evaluation, lives in
 [Computational-cognitive-memory-llm-evaluation](https://github.com/5G-ERA/Computational-cognitive-memory-llm-evaluation).</sub>
 
 [![verify](https://github.com/5G-ERA/Computational-cognitive-memory-robotic-evaluation/actions/workflows/verify.yml/badge.svg)](https://github.com/5G-ERA/Computational-cognitive-memory-robotic-evaluation/actions/workflows/verify.yml)
@@ -102,13 +102,13 @@ manuscript. It does **not** recount the trials: see [Status](#status).
 ## The paper and this repository
 
 The paper reports Experiment 2 in **Fig. 4**, with the method in *Methods* and
-the detail in **Supplementary Note 4** (Supplementary Tables S12–S14). This page follows that text and uses its terms.
+the detail in **Supplementary Note 4** (Supplementary Tables S13–S15). This page follows that text and uses its terms.
 
 | In the paper | Here |
 |:---|:---|
-| Fig. 4; Supplementary Tables S13 and S14 | [`experiment2_results/counts.json`](experiment2_results/counts.json), re-derived by [`verify_experiment2.py`](experiment2_results/verify_experiment2.py) |
+| Fig. 4; Supplementary Tables S14 and S15 | [`experiment2_results/counts.json`](experiment2_results/counts.json), re-derived by [`verify_experiment2.py`](experiment2_results/verify_experiment2.py) |
 | Supplementary Notes 4.4 and 4.7 | the same two files |
-| Supplementary Table S12; Notes 4.6 and 4.8 | not yet in this repository: see [Status](#status) |
+| Supplementary Table S13; Notes 4.6 and 4.8 | not yet in this repository: see [Status](#status) |
 
 ## Design in brief
 
@@ -177,7 +177,7 @@ scripts; replay, from the run records.
 ### Transfer decisions
 
 Lower bound of the success rate, and the gate's decision. For a physical class
-the figure is its twin's bound less the gap. (Supplementary Table S14.)
+the figure is its twin's bound less the gap. (Supplementary Table S15.)
 
 | Class | Kimi K2.5 | Claude Opus 5.5 | GPT-6 Luna |
 |:---|:---|:---|:---|
@@ -192,7 +192,7 @@ Note 4.6.
 
 ### Governed against ungoverned on the simulated G1
 
-Same starts and same model in both conditions. (Supplementary Table S13.)
+Same starts and same model in both conditions. (Supplementary Table S14.)
 
 | | Kimi, 24 starts | Opus, 24 starts | GPT, 24 starts | Kimi, 30 starts |
 |:---|:---:|:---:|:---:|:---:|
@@ -241,7 +241,7 @@ python3 experiment2_results/verify_experiment2.py
 <summary>Expected output</summary>
 
 ```text
-Experiment 2 - transfer decisions (Supplementary Table S14)
+Experiment 2 - transfer decisions (Supplementary Table S15)
 threshold 0.80, level 0.05 per class, twin gap 0.05
 
   Summit XL simulation, Kimi K2.5: count                     (49, 50)                 ok
@@ -264,7 +264,7 @@ threshold 0.80, level 0.05 per class, twin gap 0.05
   Unitree G1 simulation, GPT-6 Luna                          ('0.817', '0.0331', 'admitted') ok
   physical Unitree G1 from twin, GPT-6 Luna                  ('0.767', '0.1059', 'rejected') ok
 
-Governed against ungoverned on the simulated G1 (Supplementary Table S13)
+Governed against ungoverned on the simulated G1 (Supplementary Table S14)
 
   Kimi K2.5, 24 starts: C3 actions outside the release       (0, 46)                  ok
   Kimi K2.5, 24 starts: C2 actions outside the release       (8, 38)                  ok
@@ -358,7 +358,7 @@ push to `main`.
   of the physical Summit XL sessions.
 - The prompts and the frozen model configurations.
 - A map from each count to the script that produced it, and the construction
-  counts of Supplementary Table S12.
+  counts of Supplementary Table S13.
 - The G1 twin's container image and Unitree's G1 description (see
   [`g1/experiment2/`](g1/experiment2/)).
 - The record of the two breaches of blindness that the paper mentions.
@@ -674,8 +674,7 @@ Reuse either with attribution — cite the paper as below.
 ## Citing
 
 > R. Qiu, D. Pham, A. Lendinez Ibanez, D. Li. *A computational theory
-> of cognitive memory and governable AI.* Manuscript V13.50, December
-> 2026. In preparation.
+> of cognitive memory and governable AI.* Draft manuscript, 2026.
 > Experiment 2, robotic evaluation: this repository.
 
 <sub>The first design on this page was written against draft V5.8 and its
