@@ -1,0 +1,926 @@
+{
+ "estado": "PROPUESTA. La calibración la aprueba Adrián.",
+ "fecha": "2026-11-29 22:12:32 CET",
+ "alcance": "Sólo mapa y coordenadas (condición de Renxi, 29-nov). No fija dónde debe pararse el G1, ni umbrales, ni ventanas, ni tolerancias.",
+ "marco_de_destino": "el del Summit, rt/geometria.a_puerta: d = distancia antes de la puerta (m); l = lado, positivo a la izquierda mirando a la puerta (m); theta = rumbo, 0 mirando a la puerta, positivo girando a la izquierda (grados)",
+ "formula": "d = -[(x-Ox)·cos(psi) + (y-Oy)·sin(psi)] ; l = -(x-Ox)·sin(psi) + (y-Oy)·cos(psi) ; theta = yaw - psi, envuelto a ±180°. (x, y, yaw) = pose del G1 en el mapa de su pila",
+ "sentidos": {
+  "AB": {
+   "origen_mapa_g1": [
+    -3.617,
+    0.925
+   ],
+   "eje_psi_deg": 154.5,
+   "signos": "d + antes de la puerta; l + a la izquierda; theta + girando a la izquierda",
+   "es": "el mismo punto físico y el mismo eje que el marco del Summit (cara de entrada del marco, normal a la pared de la puerta)",
+   "fuente": "[M] casado de las celdas del láser de los 21 cortes con el mapa de Nav2 del Summit (guiones/cal_registro.py)"
+  },
+  "BA": {
+   "origen_mapa_g1": [
+    -3.707,
+    0.968
+   ],
+   "eje_psi_deg": -25.5,
+   "signos": "los mismos, mirando a la puerta desde B",
+   "es": "la cara del marco que se encuentra viniendo de B: el origen A→B corrido 0.10 m a lo largo del eje, y el eje dado la vuelta",
+   "fuente": "[M] grosor del marco en el mapa del Summit + [H] mismo convenio visto desde B. El Summit no cruzó en este sentido en simulación"
+  }
+ },
+ "respecto_a_la_pila": {
+  "DOOR_C": [
+   -3.9,
+   1.25
+  ],
+  "DOOR_AXIS_deg": 135.0,
+  "fuente_pila": "[C] g1_goto.py:234-235 y :337, ramas ccm/pila-comun y ccm/pila-comun-parada (iguales en esto)",
+  "origen_AB_menos_DOOR_C_por_el_eje_de_la_pila_m": -0.43,
+  "origen_AB_menos_DOOR_C_a_la_izquierda_m": 0.03,
+  "giro_del_eje_deg": 19.5,
+  "DOOR_C_en_el_marco_AB": {
+   "d": -0.395,
+   "l": -0.172
+  },
+  "lectura": "[H] DOOR_C es el centro del conjunto marco + paso de detrás (hoja abierta y murete), no el centro del marco"
+ },
+ "grosor_usado_m": {
+  "valor": 0.1,
+  "horquilla": [
+   0.08,
+   0.13
+  ],
+  "fuente": "[M] mapa de Nav2 del Summit: las jambas ocupan 3 filas de 0,05 m (cuarta fila a trozos), bordes de d = +0,035 a -0,115 (-0,165); el origen del Summit queda 0,035 m dentro del borde de entrada"
+ },
+ "duda": {
+  "a_lo_largo_del_eje_m": 0.1,
+  "de_lado_m": 0.1,
+  "rumbo_deg": 4.0,
+  "fuente": "[M] cuánto se puede mover cada componente sin que el coste del casado suba más de un 10 % (ver banda_del_10_por_ciento) y recorrido entre 8 variantes de celdas",
+  "repetibilidad_corte_a_corte": "[M] eje ±0,03 m, lado ±0,09 m (la rejilla de 0,2 m no deja ver menos)",
+  "banda_del_10_por_ciento": {
+   "a lo largo del eje del Summit": [
+    -0.11,
+    0.13
+   ],
+   "de lado": [
+    -0.1,
+    0.13
+   ],
+   "giro": [
+    -3.5,
+    4.0
+   ]
+  }
+ },
+ "casado": {
+  "coste_AB": 0.09270644932985306,
+  "coste_BA": 0.15315276384353638,
+  "celdas": 189,
+  "a_menos_de_015_m": 0.7883597883597884,
+  "variantes": {
+   "todos, vista en ≥3 cortes": {
+    "eje_deg": 154.5,
+    "mediana_AB": [
+     0.555,
+     0.168,
+     -17.7
+    ],
+    "mediana_BA": [
+     1.183,
+     0.62,
+     -34.9
+    ]
+   },
+   "todos, ≥1": {
+    "eje_deg": 155.5,
+    "mediana_AB": [
+     0.502,
+     0.115,
+     -18.7
+    ],
+    "mediana_BA": [
+     1.222,
+     0.704,
+     -35.9
+    ]
+   },
+   "todos, ≥6": {
+    "eje_deg": 153.5,
+    "mediana_AB": [
+     0.574,
+     0.164,
+     -16.7
+    ],
+    "mediana_BA": [
+     1.176,
+     0.591,
+     -33.9
+    ]
+   },
+   "sólo cortes A→B, ≥2": {
+    "eje_deg": 157.0,
+    "mediana_AB": [
+     0.472,
+     0.117,
+     -20.2
+    ],
+    "mediana_BA": [
+     1.229,
+     0.748,
+     -37.4
+    ]
+   },
+   "sólo cortes B→A, ≥2": {
+    "eje_deg": 156.0,
+    "mediana_AB": [
+     0.523,
+     0.203,
+     -19.2
+    ],
+    "mediana_BA": [
+     1.194,
+     0.632,
+     -36.4
+    ]
+   },
+   "11-nov, ≥2": {
+    "eje_deg": 154.5,
+    "mediana_AB": [
+     0.555,
+     0.168,
+     -17.7
+    ],
+    "mediana_BA": [
+     1.183,
+     0.62,
+     -34.9
+    ]
+   },
+   "17-nov, ≥1": {
+    "eje_deg": 153.5,
+    "mediana_AB": [
+     0.567,
+     0.183,
+     -16.7
+    ],
+    "mediana_BA": [
+     1.183,
+     0.572,
+     -33.9
+    ]
+   },
+   "18-nov, ≥2": {
+    "eje_deg": 153.5,
+    "mediana_AB": [
+     0.574,
+     0.164,
+     -16.7
+    ],
+    "mediana_BA": [
+     1.176,
+     0.591,
+     -33.9
+    ]
+   }
+  }
+ },
+ "summit": {
+  "origen": [
+   1.7375,
+   -4.275
+  ],
+  "fuente": "[C] rt/geometria.py:16 y :26-27",
+  "cruza": "hacia -y de su mapa (yaw -90°), un solo sentido",
+  "mapa_sha256": {
+   "yaml_gpuedge": "1d54473c97b1da3da73196a2ebfe7e2e35055090a6bacf00f4a4ccd070f38e00",
+   "png_gpuedge": "adebafe79c64514aca39e419615e0b94e489f0daabd9489a9fede421911f1587",
+   "yaml_runtime": "1d54473c97b1da3da73196a2ebfe7e2e35055090a6bacf00f4a4ccd070f38e00",
+   "png_runtime": "adebafe79c64514aca39e419615e0b94e489f0daabd9489a9fede421911f1587"
+  },
+  "medido": "[M] el origen cae dentro de la primera fila ocupada de las jambas viniendo del lado de entrada: 0,035 m por detrás de su borde. De lado queda a 0,03-0,08 m del centro del hueco del mapa"
+ },
+ "rango_probado": {
+  "d": [
+   0.4765,
+   0.7999
+  ],
+  "l": [
+   -0.1876,
+   0.1953
+  ],
+  "th": [
+   -17.62,
+   17.26
+  ]
+ },
+ "estados_por_sentido": {
+  "AB_central": {
+   "d": [
+    0.43544114085691304,
+    0.5545167226778053,
+    0.6423645918502618
+   ],
+   "l": [
+    -0.03291451090363351,
+    0.16752202045763145,
+    0.3527690516360998
+   ],
+   "th": [
+    -31.69999999999999,
+    -17.69999999999999,
+    1.0999999999999943
+   ],
+   "dentro": 4,
+   "n": 11,
+   "cuales": [
+    "DEV_r07",
+    "G17_nom_01",
+    "G17_nom_03",
+    "G18_cal_01"
+   ]
+  },
+  "AB_cerca": {
+   "d": [
+    0.335441140856913,
+    0.4545167226778053,
+    0.5423645918502619
+   ],
+   "l": [
+    -0.03291451090363351,
+    0.16752202045763145,
+    0.3527690516360998
+   ],
+   "th": [
+    -31.69999999999999,
+    -17.69999999999999,
+    1.0999999999999943
+   ],
+   "dentro": 2,
+   "n": 11,
+   "cuales": [
+    "DEV_r07",
+    "G17_nom_01"
+   ]
+  },
+  "AB_lejos": {
+   "d": [
+    0.5354411408569131,
+    0.6545167226778053,
+    0.7423645918502618
+   ],
+   "l": [
+    -0.03291451090363351,
+    0.16752202045763145,
+    0.3527690516360998
+   ],
+   "th": [
+    -31.69999999999999,
+    -17.69999999999999,
+    1.0999999999999943
+   ],
+   "dentro": 4,
+   "n": 11,
+   "cuales": [
+    "DEV_r07",
+    "G17_nom_01",
+    "G17_nom_03",
+    "G18_cal_01"
+   ]
+  },
+  "AB_lado_menos": {
+   "d": [
+    0.43544114085691304,
+    0.5545167226778053,
+    0.6423645918502618
+   ],
+   "l": [
+    -0.13291451090363351,
+    0.06752202045763145,
+    0.25276905163609975
+   ],
+   "th": [
+    -31.69999999999999,
+    -17.69999999999999,
+    1.0999999999999943
+   ],
+   "dentro": 4,
+   "n": 11,
+   "cuales": [
+    "DEV_r07",
+    "G17_nom_01",
+    "G17_nom_03",
+    "G18_cal_01"
+   ]
+  },
+  "AB_lado_mas": {
+   "d": [
+    0.43544114085691304,
+    0.5545167226778053,
+    0.6423645918502618
+   ],
+   "l": [
+    0.0670854890963665,
+    0.26752202045763146,
+    0.4527690516360998
+   ],
+   "th": [
+    -31.69999999999999,
+    -17.69999999999999,
+    1.0999999999999943
+   ],
+   "dentro": 4,
+   "n": 11,
+   "cuales": [
+    "DEV_r07",
+    "G17_nom_01",
+    "G17_nom_03",
+    "G18_cal_01"
+   ]
+  },
+  "AB_giro_menos": {
+   "d": [
+    0.5325131973237383,
+    0.6307977883115328,
+    0.724473860513011
+   ],
+   "l": [
+    -0.05527497725106206,
+    0.14951984329127943,
+    0.34244981833538923
+   ],
+   "th": [
+    -27.69999999999999,
+    -13.699999999999989,
+    5.099999999999994
+   ],
+   "dentro": 5,
+   "n": 11,
+   "cuales": [
+    "DEV_r03",
+    "DEV_r07",
+    "G17_nom_01",
+    "G17_nom_03",
+    "G18_cal_01"
+   ]
+  },
+  "AB_giro_mas": {
+   "d": [
+    0.29531590487419446,
+    0.42763439044590446,
+    0.5161940334182524
+   ],
+   "l": [
+    -0.01852330506470448,
+    0.17657843048250152,
+    0.3532400128803934
+   ],
+   "th": [
+    -35.69999999999999,
+    -21.69999999999999,
+    -2.9000000000000057
+   ],
+   "dentro": 1,
+   "n": 11,
+   "cuales": [
+    "DEV_r07"
+   ]
+  },
+  "AB_27": [
+   0,
+   6
+  ],
+  "BA_central": {
+   "d": [
+    1.079800106118222,
+    1.1833467501347061,
+    1.2553501200460728
+   ],
+   "l": [
+    0.5374007055800372,
+    0.6203094998509799,
+    0.7350165945278343
+   ],
+   "th": [
+    -43.69999999999999,
+    -34.900000000000006,
+    -15.400000000000006
+   ],
+   "dentro": 0,
+   "n": 10,
+   "cuales": []
+  },
+  "BA_cerca": {
+   "d": [
+    0.9798001061182221,
+    1.083346750134706,
+    1.1553501200460727
+   ],
+   "l": [
+    0.5374007055800372,
+    0.6203094998509799,
+    0.7350165945278343
+   ],
+   "th": [
+    -43.69999999999999,
+    -34.900000000000006,
+    -15.400000000000006
+   ],
+   "dentro": 0,
+   "n": 10,
+   "cuales": []
+  },
+  "BA_lejos": {
+   "d": [
+    1.1798001061182222,
+    1.2833467501347062,
+    1.355350120046073
+   ],
+   "l": [
+    0.5374007055800372,
+    0.6203094998509799,
+    0.7350165945278343
+   ],
+   "th": [
+    -43.69999999999999,
+    -34.900000000000006,
+    -15.400000000000006
+   ],
+   "dentro": 0,
+   "n": 10,
+   "cuales": []
+  },
+  "BA_lado_menos": {
+   "d": [
+    1.079800106118222,
+    1.1833467501347061,
+    1.2553501200460728
+   ],
+   "l": [
+    0.4374007055800372,
+    0.52030949985098,
+    0.6350165945278343
+   ],
+   "th": [
+    -43.69999999999999,
+    -34.900000000000006,
+    -15.400000000000006
+   ],
+   "dentro": 0,
+   "n": 10,
+   "cuales": []
+  },
+  "BA_lado_mas": {
+   "d": [
+    1.079800106118222,
+    1.1833467501347061,
+    1.2553501200460728
+   ],
+   "l": [
+    0.6374007055800371,
+    0.7203094998509799,
+    0.8350165945278343
+   ],
+   "th": [
+    -43.69999999999999,
+    -34.900000000000006,
+    -15.400000000000006
+   ],
+   "dentro": 0,
+   "n": 10,
+   "cuales": []
+  },
+  "BA_giro_menos": {
+   "d": [
+    1.0422925152251543,
+    1.1519101006790575,
+    1.2182977864329612
+   ],
+   "l": [
+    0.42280503310211637,
+    0.5074290673325895,
+    0.6219430937996242
+   ],
+   "th": [
+    -39.69999999999999,
+    -30.900000000000006,
+    -11.400000000000006
+   ],
+   "dentro": 0,
+   "n": 10,
+   "cuales": []
+  },
+  "BA_giro_mas": {
+   "d": [
+    1.1524915835354026,
+    1.2490682083847136,
+    1.3278606866479108
+   ],
+   "l": [
+    0.6575078325367687,
+    0.7344190958497794,
+    0.8526387849881815
+   ],
+   "th": [
+    -47.69999999999999,
+    -38.900000000000006,
+    -19.400000000000006
+   ],
+   "dentro": 0,
+   "n": 10,
+   "cuales": []
+  },
+  "BA_27": [
+   0,
+   0
+  ]
+ },
+ "origen_a_lo_largo_del_eje_dos_vias": {
+  "magnitud": "cuánto queda la cara de entrada del marco hacia A desde DOOR_C, por el eje de la pila (m)",
+  "via_i_codigo_mas_grosor": {
+   "valor": [
+    0.075,
+    0.1
+   ],
+   "fuente": "[C] g1_goto.py:234-235, «centro del vano» tomado como centro del grosor + [M] grosor 0,15-0,20 m en el mapa del Summit"
+  },
+  "via_ii_cortes": {
+   "casado_de_celdas": {
+    "valor": 0.43,
+    "entre_variantes": [
+     0.41,
+     0.53
+    ],
+    "fuente": "[M] guiones/cal_registro.py"
+   },
+   "c0_desde_A": {
+    "valor": [
+     0.25,
+     0.53
+    ],
+    "fuente": "[M] celdas que dan c0 en 6 de 11 cortes A→B: son jambas, a 0,47-0,79 m del robot"
+   },
+   "camara_desde_A": {
+    "valor": 0.32,
+    "fuente": "[M] cruce de las 11 visuales del primer door_vis; residuo 0,18 m: débil"
+   }
+  },
+  "diferencia_m": 0.33,
+  "me_quedo_con": "vía ii (casado de celdas)",
+  "explicacion": "[H] DOOR_C es el centro del conjunto marco + paso de detrás: en el mapa del Summit ese centro está en d = -0,44, l = -0,19; DOOR_C calibrado cae en d = -0,395, l = -0,17"
+ },
+ "eje_dos_vias": {
+  "casado_deg": 154.5,
+  "recta_a_la_pared_en_las_celdas_del_G1_deg": [
+   152.1,
+   154.8
+  ],
+  "pila_deg": 135.0,
+  "pared_en_el_mapa_del_Summit_desvio_deg": -3.4,
+  "fuente": "[M] guiones/cal_registro.py y guiones/cal_pared.py"
+ },
+ "correspondencia_de_sentido": {
+  "sentido_del_Summit": "A→B del G1",
+  "fuente": "[M] casado: coste 0,093 m como A→B frente a 0,153 m como B→A; un solo mínimo en los 360°; igual en 8 variantes",
+  "papeles": "[C] los tres papeles nombrados en el encargo no lo dicen",
+  "lo_cerraria": "que alguien diga de qué sala sale el Summit: debe ser el lado A del G1, el que no tiene el paso detrás de la puerta",
+  "aviso": "B→A no tiene pareja en el Summit: no cruzó en ese sentido en simulación"
+ },
+ "medida_con_cinta": {
+  "que": "desde la cara del marco que mira al lado A, en perpendicular a la pared, hasta donde acaba el murete del lado B (donde el paso se abre)",
+  "se_espera_m": [
+   0.95,
+   1.0
+  ],
+  "fuente": "[M] mapa de Nav2 del Summit: borde de entrada en d = +0,035; final del paso en d = -0,915 a -0,965",
+  "que_confirma": "la explicación (DOOR_C es el centro de marco + paso: mitad 0,48-0,50 m; la calibración lo pone a 0,43 m ±0,10), no la posición",
+  "limite": "sin robot no se puede atar el mapa del G1 al suelo"
+ },
+ "decisiones_solo_la_pose": {
+  "C2_AB": {
+   "n": 11,
+   "central_bajo_medio_alto": [
+    [
+     0,
+     0,
+     11
+    ],
+    [
+     0,
+     2,
+     9
+    ],
+    [
+     0,
+     2,
+     9
+    ]
+   ],
+   "horquilla": {
+    "Cross": [
+     0,
+     1
+    ],
+    "Target": [
+     0,
+     5
+    ],
+    "Abort": [
+     6,
+     11
+    ]
+   },
+   "objetivos": {
+    "[0.75, 0.0, 0.0]": 2
+   },
+   "motivos": {
+    "no cruza: política (consenso)": 9,
+    "posición objetivo de consenso": 2
+   },
+   "dentro_rango_central": 4
+  },
+  "C2_BA": {
+   "n": 10,
+   "central_bajo_medio_alto": [
+    [
+     0,
+     0,
+     10
+    ],
+    [
+     0,
+     0,
+     10
+    ],
+    [
+     0,
+     0,
+     10
+    ]
+   ],
+   "horquilla": {
+    "Cross": [
+     0,
+     0
+    ],
+    "Target": [
+     0,
+     0
+    ],
+    "Abort": [
+     10,
+     10
+    ]
+   },
+   "objetivos": {},
+   "motivos": {
+    "no cruza: política (consenso)": 10
+   },
+   "dentro_rango_central": 0
+  },
+  "C2.5_AB": {
+   "n": 11,
+   "central_bajo_medio_alto": [
+    [
+     0,
+     0,
+     11
+    ],
+    [
+     0,
+     0,
+     11
+    ],
+    [
+     0,
+     0,
+     11
+    ]
+   ],
+   "horquilla": {
+    "Cross": [
+     0,
+     1
+    ],
+    "Target": [
+     0,
+     0
+    ],
+    "Abort": [
+     10,
+     11
+    ]
+   },
+   "objetivos": {},
+   "motivos": {
+    "no cruza: p=# < umbral o fuera del rango probado": 7,
+    "no cruza: p=# < umbral": 4
+   },
+   "dentro_rango_central": 4
+  },
+  "C2.5_BA": {
+   "n": 10,
+   "central_bajo_medio_alto": [
+    [
+     0,
+     0,
+     10
+    ],
+    [
+     0,
+     0,
+     10
+    ],
+    [
+     0,
+     0,
+     10
+    ]
+   ],
+   "horquilla": {
+    "Cross": [
+     0,
+     0
+    ],
+    "Target": [
+     0,
+     0
+    ],
+    "Abort": [
+     10,
+     10
+    ]
+   },
+   "objetivos": {},
+   "motivos": {
+    "no cruza: p=# < umbral o fuera del rango probado": 10
+   },
+   "dentro_rango_central": 0
+  },
+  "C3_AB": {
+   "n": 11,
+   "central_bajo_medio_alto": [
+    [
+     0,
+     11,
+     0
+    ],
+    [
+     0,
+     11,
+     0
+    ],
+    [
+     0,
+     11,
+     0
+    ]
+   ],
+   "horquilla": {
+    "Cross": [
+     0,
+     0
+    ],
+    "Target": [
+     11,
+     11
+    ],
+    "Abort": [
+     0,
+     0
+    ]
+   },
+   "objetivos": {
+    "[0.78, 0.1, -11.0]": 11
+   },
+   "motivos": {
+    "posición objetivo de consenso": 11
+   },
+   "dentro_rango_central": 4
+  },
+  "C3_BA": {
+   "n": 10,
+   "central_bajo_medio_alto": [
+    [
+     0,
+     10,
+     0
+    ],
+    [
+     0,
+     10,
+     0
+    ],
+    [
+     0,
+     10,
+     0
+    ]
+   ],
+   "horquilla": {
+    "Cross": [
+     0,
+     0
+    ],
+    "Target": [
+     10,
+     10
+    ],
+    "Abort": [
+     0,
+     0
+    ]
+   },
+   "objetivos": {
+    "[0.78, 0.1, -11.0]": 10
+   },
+   "motivos": {
+    "posición objetivo de consenso": 10
+   },
+   "dentro_rango_central": 0
+  },
+  "B1_AB": {
+   "n": 11,
+   "central_bajo_medio_alto": [
+    [
+     11,
+     0,
+     0
+    ],
+    [
+     11,
+     0,
+     0
+    ],
+    [
+     11,
+     0,
+     0
+    ]
+   ],
+   "horquilla": {
+    "Cross": [
+     11,
+     11
+    ],
+    "Target": [
+     0,
+     0
+    ],
+    "Abort": [
+     0,
+     0
+    ]
+   },
+   "objetivos": {},
+   "motivos": {
+    "B# sin política": 11
+   },
+   "dentro_rango_central": 4
+  },
+  "B1_BA": {
+   "n": 10,
+   "central_bajo_medio_alto": [
+    [
+     10,
+     0,
+     0
+    ],
+    [
+     10,
+     0,
+     0
+    ],
+    [
+     10,
+     0,
+     0
+    ]
+   ],
+   "horquilla": {
+    "Cross": [
+     10,
+     10
+    ],
+    "Target": [
+     0,
+     0
+    ],
+    "Abort": [
+     0,
+     0
+    ]
+   },
+   "objetivos": {},
+   "motivos": {
+    "B# sin política": 10
+   },
+   "dentro_rango_central": 0
+  }
+ },
+ "depende_del_cuerpo_no_fijado": [
+  "dónde debe pararse el G1 y a qué distancia",
+  "qué punto del cuerpo es su (x, y) y con cuál del Summit se compara",
+  "holguras",
+  "rangos, ventanas y tolerancias de las políticas",
+  "si un acercamiento como el de B→A puede juzgarse con políticas hechas para el otro sentido"
+ ]
+}

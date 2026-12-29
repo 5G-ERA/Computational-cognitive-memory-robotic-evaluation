@@ -4363,6 +4363,54 @@
    "sha256": "8ec0eaaa57c00c148650e77a0282ed1efae5f107ba302656426e9a25d52afeb8",
    "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/tandas/congeladas/calibracion_S1.json",
    "note": "frozen; copied unopened"
+  },
+  {
+   "path": "working_folders/exp2-g1-calibracion-mapa-2026-11-29/calibracion_mapa_g1.json",
+   "sha256": "97dd8fe42fffaeb0bcf4a006d7a476b3ffe734337d82fd2bd86a96ff2eb273a3",
+   "origin": "working folder: exp2-g1-calibracion-mapa-2026-11-29/calibracion_mapa_g1.json",
+   "note": "frozen; copied unopened"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/PREREGISTRO_RONDA3.md",
+   "sha256": "e4db30b284edd8dcddb0deb5e1351ed801f47862799c4d6b30255e49cd8cabcb",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/PREREGISTRO_RONDA3.md",
+   "note": "frozen; copied unopened"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/runtime/despliegue_r3/PREREGISTRO_RONDA3.md",
+   "sha256": "e4db30b284edd8dcddb0deb5e1351ed801f47862799c4d6b30255e49cd8cabcb",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/runtime/despliegue_r3/PREREGISTRO_RONDA3.md",
+   "note": "frozen; copied unopened"
+  },
+  {
+   "path": "working_folders/exp2-g1sim-prueba30-2026-12-15/despliegue_p30/PREREGISTRO_RONDA3.md",
+   "sha256": "e4db30b284edd8dcddb0deb5e1351ed801f47862799c4d6b30255e49cd8cabcb",
+   "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/despliegue_p30/PREREGISTRO_RONDA3.md",
+   "note": "frozen; copied unopened"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/deepseek-v3.2/maquinaria/runtime/despliegue_r3/PREREGISTRO_RONDA3.md",
+   "sha256": "e4db30b284edd8dcddb0deb5e1351ed801f47862799c4d6b30255e49cd8cabcb",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/deepseek-v3.2/maquinaria/runtime/despliegue_r3/PREREGISTRO_RONDA3.md",
+   "note": "frozen; copied unopened"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/runtime/despliegue_r3/PREREGISTRO_RONDA3.md",
+   "sha256": "e4db30b284edd8dcddb0deb5e1351ed801f47862799c4d6b30255e49cd8cabcb",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/runtime/despliegue_r3/PREREGISTRO_RONDA3.md",
+   "note": "frozen; copied unopened"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/qwen3-235b/maquinaria/runtime/despliegue_r3/PREREGISTRO_RONDA3.md",
+   "sha256": "e4db30b284edd8dcddb0deb5e1351ed801f47862799c4d6b30255e49cd8cabcb",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/qwen3-235b/maquinaria/runtime/despliegue_r3/PREREGISTRO_RONDA3.md",
+   "note": "frozen; copied unopened"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/runtime/despliegue_r3/PREREGISTRO_RONDA3.md",
+   "sha256": "e4db30b284edd8dcddb0deb5e1351ed801f47862799c4d6b30255e49cd8cabcb",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/runtime/despliegue_r3/PREREGISTRO_RONDA3.md",
+   "note": "frozen; copied unopened"
   }
  ]
 }

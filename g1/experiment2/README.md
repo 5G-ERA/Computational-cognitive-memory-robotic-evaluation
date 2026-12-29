@@ -64,11 +64,8 @@ original.
 
 Not here yet:
 
-- The preregistration of the third round, frozen on 6 December (SHA-256
-  `e4db30b2…`). The runtime of the test on 30 new starts refuses a real run
-  without it (`fase13c_g1sim.py`, check (h), code 11), so rerunning the test
-  needs it. It has not been reviewed for publication. Its 25 amendments are not
-  needed to run the code.
+- The 25 amendments of the third round's preregistration. They are not needed to
+  run the code.
 - The declarations of the physical-G1 sessions with the models, which stayed
   drafts: their date and approver are still "TBD".
 
@@ -79,7 +76,8 @@ for them. They were copied byte for byte and **unopened: nobody read them before
 publication.** The models built them (Kimi, Opus and GPT), except
 `liberacion_v1.json`, which is release v1.0, set by people. Each one is in
 [`MANIFEST.json`](MANIFEST.json) with the note "frozen; copied unopened". A scan
-that only counts finds no addresses, keys, user paths, quotes or names in them.
+that only counts finds no addresses, keys, user paths, quotes or names in the
+releases or in calibrations S1 and S3.
 
 | Arm | Release (`liberacion_v2.json`) | Calibration S1 (Summit XL) | Calibration S3 (G1) | Folder under `working_folders/` |
 |:---|:---|:---|:---|:---|
@@ -87,11 +85,20 @@ that only counts finds no addresses, keys, user paths, quotes or names in them.
 | Opus | `55ac7049…` | `8ec0eaaa…` | `7a6f640b…` | `exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/` |
 | GPT | `9e4afcc5…` | `ebf2c9d7…` | `6505fa03…` | `exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/` |
 
-In each folder they are in `tandas/congeladas/` and in the deployment
+In each folder the releases and calibrations are in `tandas/congeladas/` and in the deployment
 `runtime/despliegue_r3/`. The scripts open them by absolute paths to the original
 working folders (for example `R3 = "/Users/…/_agentes/exp2-g1-ronda3-2026-12-03/maquinaria"`
 in the Summit XL evaluation): point those paths at the same folder under
 `working_folders/`.
+
+The preregistration of the third round, frozen on 6 December
+(`PREREGISTRO_RONDA3.md`, SHA-256 `e4db30b2…`), is in each deployment that checks
+it, also copied byte for byte and unopened, because the runtime checks its hash:
+without it, `fase13c_g1sim.py` refuses a real run (check (h), code 11). The
+runtime also wants it read-only, which git does not keep: run `chmod a-w` on it
+after checking out. The G1 map calibration
+(`exp2-g1-calibracion-mapa-2026-11-29/calibracion_mapa_g1.json`, `97dd8fe4…`),
+which the twin configuration cites, is here too.
 
 ## What is not here
 
@@ -113,5 +120,4 @@ in the Summit XL evaluation): point those paths at the same folder under
   these files; the simulation relays read their keys from the environment.
 
 To launch the G1 runs you need more than this code: the twin image and the robot
-description listed above, access to the models, and the frozen preregistration,
-which is not in this folder.
+description listed above, and access to the models.
