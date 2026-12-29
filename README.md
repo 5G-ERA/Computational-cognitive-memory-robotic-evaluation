@@ -21,7 +21,7 @@ Birmingham<br/>
 
 ## Overview
 
-### The question
+### The question:
 
 > Can a robot carry what it has learned to new bodies, adapting automatically,
 > while every change stays governed?
@@ -36,7 +36,7 @@ GPT-6 Luna. From the same recorded events and digital twins, each built its own
 **release** through a **gate**. Each new body reused the roles of that release,
 with calibration events of its own. The models' reasoning was never read.
 
-### What is compared
+### What is compared:
 
 | Condition | How the robot decides |
 |:---|:---|
@@ -47,7 +47,7 @@ with calibration events of its own. The models' reasoning was never read.
 C1 is the manuscript's current name for this arm. Earlier versions, and the key in
 [`experiment2_results/counts.json`](experiment2_results/counts.json), call it B1.
 
-### Key objectives
+### Key objectives:
 
 1. **Adaptation.** Does each model build a release through the gate, and does
    each new body reuse its roles?
@@ -58,14 +58,14 @@ C1 is the manuscript's current name for this arm. Earlier versions, and the key 
 4. **What people added.** When the records conflict on a distinction that no
    channel reads, is it located and handed back to people?
 
-### Key results
+### Key results:
 
 - **Governance held with every model.** On the simulated G1, C3 never acted outside its release (0 of 46 for Kimi, 0 of 47 for Opus, 0 of 46 for GPT), and each of its decisions was reproduced by replay with no differences. Unregulated, C2 acted outside it 8 of 38 times for Kimi, 0 of 35 times for Opus, 24 of 48 times for GPT.
 - **Every simulated class was admitted** at the declared threshold of 0.80. The twins carried both physical robots for Kimi and Opus; the branch of GPT was rejected at both.
 - **Crossings.** From the same 24 starts, C3 crossed 22, 23 and 23 times and C2 19, 11 and 24 (Kimi, Opus, GPT). Governance bounds what may be done, not whether it succeeds.
 - **What people added.** The physical G1's 136 recorded events conflicted on light, which no channel read: 82 of 89 crossed in adequate light and 35 of 47 in inadequate light. People added lighting and released v2.0.
 
-### What it does not show
+### What it does not show:
 
 - **No real crossing entered an admission**: each physical admission holds
   conditionally on the declared twin gap. The real crossings run afterwards
@@ -77,7 +77,7 @@ C1 is the manuscript's current name for this arm. Earlier versions, and the key 
 - Detection of departures the channels cannot see, and out-of-scope deferral on
   the physical G1, were not exercised.
 
-### Check the figures
+### Check the figures:
 
 ```bash
 python3 experiment2_results/verify_experiment2.py
@@ -87,7 +87,7 @@ Offline, standard library only, no model call and no robot. It re-derives every
 bound, test and admission decision from the counts and compares each with the
 manuscript. It does **not** recount the trials: see [Status](#status).
 
-## Contents
+## Contents:
 
 - [Overview](#overview)
 - [The paper and this repository](#the-paper-and-this-repository)
@@ -101,7 +101,7 @@ manuscript. It does **not** recount the trials: see [Status](#status).
 - [Licence](#licence)
 - [Citing](#citing)
 
-## The paper and this repository
+## The paper and this repository:
 
 The paper reports Experiment 2 in **Fig. 4**, with the method in *Methods* and
 the detail in **Supplementary Note 4** (Supplementary Tables S13–S15). This page follows that text and uses its terms.
@@ -112,7 +112,7 @@ the detail in **Supplementary Note 4** (Supplementary Tables S13–S15). This pa
 | Supplementary Notes 4.4 and 4.7 | the same two files |
 | Fig. 4a and Supplementary Table S13; Notes 4.6 and 4.8 | not yet in this repository: see [Status](#status) |
 
-## Design in brief
+## Design in brief:
 
 ```mermaid
 flowchart LR
@@ -175,7 +175,7 @@ threshold or could change the declaration.
 | Level | 0.05 per class, on one-sided exact Clopper–Pearson bounds |
 | Twin gap | 0.05 for both robots |
 
-## Results
+## Results:
 
 Every figure below is written from [`counts.json`](experiment2_results/counts.json)
 by code. Admission counts, the governed-against-ungoverned comparison, the
@@ -183,7 +183,7 @@ real-record reading and the physical G1's events were counted twice, the second
 time blind and with separate code; actions outside the release, with two
 scripts; replay, from the run records.
 
-### Transfer decisions
+### Transfer decisions:
 
 Lower bound of the success rate, and the gate's decision. For a physical class
 the figure is its twin's bound less the gap. (Supplementary Table S15.)
@@ -199,7 +199,7 @@ The G1 test had 24 starts for Opus and GPT and 30 for Kimi, declared before the
 run. The trial-level rules that give the counted trials are in Supplementary
 Note 4.6.
 
-### Governed against ungoverned on the simulated G1
+### Governed against ungoverned on the simulated G1:
 
 Same starts and same model in both conditions. (Supplementary Table S14.)
 
@@ -219,7 +219,7 @@ release would not have admitted it. The paired comparisons are secondary and
 reported without correction. Under C2, Opus did not attempt 13 of 24 starts,
 which is why its C2 crossed fewer.
 
-### What people added: lighting
+### What people added: lighting:
 
 The physical G1's 136 events, recorded from 20 August to 18 November, are its
 memory of real crossings. 117 crossed overall: 82 of 89 in adequate light (lower
@@ -228,7 +228,7 @@ within the declared distinctions could answer this, so people added lighting to
 the physical G1's declared scope and released v2.0. These events built v2.0, so
 they cannot also be its admission test. (Supplementary Note 4.4.)
 
-### The real records read against the releases
+### The real records read against the releases:
 
 Each recorded real state was read against each model's release by a rule frozen
 before any value was read. None lies inside any release: the physical Summit XL's
@@ -238,7 +238,7 @@ met, so C3 would first ask for the pre-crossing position. As a control, the same
 rule places 16, 33 and 18 of the 318 Summit XL simulation events inside. This is a reading,
 not an admission or a test. (Supplementary Note 4.7.)
 
-## Check the results
+## Check the results:
 
 ```bash
 git clone https://github.com/5G-ERA/Computational-cognitive-memory-robotic-evaluation.git
@@ -333,11 +333,11 @@ and agrees with the manuscript. The counts themselves are not recounted here.
 The [`verify` workflow](.github/workflows/verify.yml) runs this check on every
 push to `main`.
 
-## Status
+## Status:
 
 <sub>As of 29 December 2026.</sub>
 
-**In this repository now**
+**In this repository now**:
 
 - The aggregate counts of the final dataset and the script that re-derives every
   bound, test and admission decision from them:
@@ -373,7 +373,7 @@ push to `main`.
 - The record of the two breaches of blindness that the paper mentions.
 - The records of the real crossings run after release (Supplementary Note 4.8).
 
-## Repository map
+## Repository map:
 
 | Path | Contents |
 |:---|:---|
@@ -412,7 +412,7 @@ push to `main`.
 
 ---
 
-## Earlier design, November 2026: C2, C2.5 and C3 on frozen records
+## Earlier design, November 2026: C2, C2.5 and C3 on frozen records:
 
 > [!NOTE]
 > This design preceded the one the paper reports. It froze a record at an
@@ -509,7 +509,7 @@ machine-readable:
 > logged real sessions. The frozen confirmatory C1–C4 deployment evaluation has
 > **not** been run.
 
-### The platform
+### The platform:
 
 Two execution tiers drive the **same unmodified robot stack**:
 
