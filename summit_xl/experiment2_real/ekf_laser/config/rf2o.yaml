@@ -1,0 +1,26 @@
+# Odometria por laser (rf2o con el nodo reescrito de rf2o_parche/) para el Summit XL.
+# Se lanza como /robot/rf2o_laser_odometry. NO publica TF (el nodo no sabe hacerlo).
+/**:
+  ros__parameters:
+    laser_scan_topic: /robot/top_laser/scan     # 723 rayos, 360 grados, ~10 Hz, BEST_EFFORT (leido de las bolsas del 22-sep)
+    odom_topic: /robot/laser_odom               # nav_msgs/Odometry; la pose va en su propio marco y el EKF NO la usa
+    base_frame_id: robot_base_footprint
+    odom_frame_id: robot_odom_laser             # solo es el rotulo de la pose integrada; no existe en TF
+
+    # Un par de scans se descarta (no se integra ni se publica) si:
+    min_dt: 0.02            # s  sellos repetidos o desordenados
+    max_dt: 0.8             # s  hueco entre scans. Navegando, el scan llega a 2-9 Hz con huecos (bolsas del 22-sep).
+                            #    Banco: con 0,45 se descartaba el 4,3 % (recto_1) y el 7,2 % (base_1) de los pares y la
+                            #    distancia salia corta; con 0,8, el 1,3 % y el 3,0 %
+    max_lin_speed: 1.5      # m/s   el controlador limita a 1,0 y Nav2 a 0,25
+    max_ang_speed: 2.0      # rad/s el controlador limita a 1,0 y Nav2 a 0,6
+
+    # Varianzas que viajan en el mensaje (robot_localization las usa tal cual).
+    # twist: lo que fusiona el EKF. Ver PLAN.md, apartado "Covarianzas".
+    twist_var_vx: 0.001     # (m/s)^2   sigma 0,03 m/s
+    twist_var_vy: 0.001     # (m/s)^2
+    twist_var_wz: 0.2       # 22-dic: la IMU del robot declara 0,02 (rad/s)^2 (H3, leido): regla del plan = 10 veces. Antes 0.0025. # (rad/s)^2 sigma 0,05 rad/s. Debe quedar >= 10 veces la de la IMU (hecho H3 del plan)
+    pose_var_xy: 0.01       # el EKF no fusiona la pose; van por si alguien la mira
+    pose_var_yaw: 0.01
+
+    stats_period: 30.0      # s entre lineas de resumen en el log (0 = ninguna)

@@ -1,0 +1,2 @@
+class GoalStatusArray(object):
+    pass

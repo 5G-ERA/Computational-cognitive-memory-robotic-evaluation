@@ -1,0 +1,109 @@
+# Filtro de Kalman (robot_localization, ekf_node) para el Summit XL: LASER + IMU.
+# Se lanza como /robot/ekf_filter_node. Preparado el 22-dic-2026; NO desplegado.
+#
+# DISENO "marco intermedio" (ver PLAN.md): el controlador sigue publicando
+#   robot_odom -> robot_base_footprint   (no se toca ni se reinicia)
+# y este filtro publica POR ENCIMA la correccion
+#   robot_odom_ekf -> robot_odom
+# de modo que robot_odom_ekf -> robot_base_footprint es la estimacion fusionada.
+# Es el mismo mecanismo con el que robot_localization publica map->odom cuando
+# world_frame == map_frame: aqui "map_frame" es robot_odom_ekf.
+# AMCL pasa a usar odom_frame_id = robot_odom_ekf y publica robot_map -> robot_odom_ekf.
+#
+# publish_tf: false = MODO SOMBRA (solo publica /robot/odometry/filtered; no toca TF).
+# instala.sh lo deja en false; activa.sh lo pone a true al cambiar AMCL de marco.
+/**:
+  ros__parameters:
+    frequency: 30.0               # Hz de salida (TF y odometry/filtered). AMCL corre a ~10 Hz
+    sensor_timeout: 0.2
+    two_d_mode: true
+    transform_time_offset: 0.0
+    transform_timeout: 0.05       # espera maxima de la TF robot_odom->base al componer la correccion
+    print_diagnostics: true       # /diagnostics a 1 Hz: barato y dice si falta una fuente
+    debug: false
+    permit_corrected_publication: false
+    publish_acceleration: false
+    reset_on_time_jump: false
+    smooth_lagged_data: false     # solo se fusionan velocidades: un retraso de decenas de ms no compensa el historial
+    predict_to_current_time: false
+
+    publish_tf: false             # <<< SOMBRA. activa.sh lo cambia a true
+
+    map_frame: robot_odom_ekf     # marco nuevo, padre de robot_odom
+    odom_frame: robot_odom        # el del controlador (leido de summit_controllers.yaml)
+    base_link_frame: robot_base_footprint
+    world_frame: robot_odom_ekf   # == map_frame -> publica robot_odom_ekf -> robot_odom
+
+    # --- Fuente 1: odometria por laser. Solo VELOCIDADES en el marco de la base (vx, vy, wz).
+    #     La pose integrada de rf2o no se fusiona: seria contar dos veces lo mismo.
+    odom0: /robot/laser_odom
+    odom0_config: [false, false, false,
+                   false, false, false,
+                   true,  true,  false,
+                   false, false, true,
+                   false, false, false]
+    odom0_queue_size: 5
+    odom0_differential: false
+    odom0_relative: false
+    # sin umbrales de rechazo: un rechazo por Mahalanobis al frenar en seco deja al filtro
+    # deslizando solo. Los limites fisicos los pone el nodo de rf2o (max_lin_speed, max_ang_speed).
+
+    # --- Fuente 2: IMU VectorNav. Solo la velocidad angular en yaw (igual que el yaml de Robotnik).
+    imu0: /robot/imu/data
+    imu0_config: [false, false, false,
+                  false, false, false,
+                  false, false, false,
+                  false, false, true,
+                  false, false, false]
+    imu0_queue_size: 15           # 200 Hz de IMU / 30 Hz de filtro = 7 mensajes por ciclo
+    imu0_differential: false
+    imu0_relative: false
+    imu0_remove_gravitational_acceleration: false
+
+    # --- La odometria del controlador QUEDA FUERA como medida: publica covarianza cero
+    #     (leido de la bolsa del 17-sep) y su twist es la velocidad ORDENADA (medido el 11-sep).
+    #     Lo ordenado entra solo como termino de control: gobierna la prediccion ENTRE medidas
+    #     y es a lo que cae el filtro si el laser enmudece (hoy la odometria es exactamente eso).
+    use_control: false            # 22-dic: la robot_localization 3.5.2 del robot NO conoce stamped_control (leido en la imagen); la orden es TwistStamped. En el banco, sin control llega igual. Antes: true #
+    stamped_control: true         # /robot/robotnik_base_control/cmd_vel_limited es TwistStamped (remapeado en arranca.sh)
+    control_timeout: 0.3
+    control_config: [true, true, false, false, false, true]       # vx, vy, vz, vroll, vpitch, vyaw
+    acceleration_limits: [1.0, 1.0, 0.0, 0.0, 0.0, 2.0]           # los del controlador (summit_controllers.yaml)
+    deceleration_limits: [1.0, 1.0, 0.0, 0.0, 0.0, 2.0]
+    acceleration_gains:  [0.5, 0.5, 0.0, 0.0, 0.0, 0.5]           # tau = 2 s hacia lo ordenado cuando falta el laser (ver PLAN, covarianzas)
+    deceleration_gains:  [2.0, 2.0, 0.0, 0.0, 0.0, 2.0]           # fuerte: si se ordena parar y no hay laser, se para
+
+    # Ruido de proceso (por segundo). Orden: x y z roll pitch yaw vx vy vz vroll vpitch vyaw ax ay az
+    process_noise_covariance: [
+      0.001 , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.001 , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 1e-06 , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 1e-06 , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 1e-06 , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.001 , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.05  , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.05  , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 1e-06 , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 1e-06 , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 1e-06 , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.1   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 1e-06 , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 1e-06 , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 1e-06 ]
+
+    initial_estimate_covariance: [
+      1e-09 , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 1e-09 , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 1e-09 , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 1e-09 , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 1e-09 , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 1e-09 , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.01  , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.01  , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 1e-09 , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 1e-09 , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 1e-09 , 0.0   , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.01  , 0.0   , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 1e-09 , 0.0   , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 1e-09 , 0.0   ,
+      0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 0.0   , 1e-09 ]

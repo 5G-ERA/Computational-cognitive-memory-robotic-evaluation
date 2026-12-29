@@ -1,0 +1,24 @@
+rf2o_install_humble_x86_64.tar.gz  (246135 bytes)
+sha256 e07d6b8d33c164cdb3af6477ba64951fda354f160ce539df9712c3bc96b201dc
+
+QUE ES
+  El `install/` de colcon del paquete rf2o_laser_odometry (rama ros2 de MAPIRlab, commit b38c68e, GPL v3) con el
+  nodo reescrito de ../rf2o_parche/. Compilado en gpuedge el 22-dic-2026: Ubuntu 22.04, ROS 2 Humble (rclcpp 16.0.21),
+  g++ 11.4, Release. Un solo ejecutable:
+    rf2o_install/rf2o_laser_odometry/lib/rf2o_laser_odometry/rf2o_laser_odometry_node
+    sha256 42c43930495e2bdabe250c226fa143c1ad8de0d8277276911b8f218d67b15aa1
+
+COMO SE MONTA (lo hace guiones/instala.sh; a mano seria esto)
+  1. tar xzf rf2o_install_humble_x86_64.tar.gz -C ~/deploy/config/override/ekf-laser/
+  2. esa carpeta se monta de solo lectura en /ekf_laser del contenedor (compose/ekf-laser.yaml)
+  3. dentro: source /opt/ros/humble/setup.bash  y se ejecuta el binario por su ruta (config/arranca.sh).
+     No hace falta `source` de su setup.bash: no trae librerias propias, solo enlaza con las de /opt/ros/humble
+     (rclcpp, tf2_ros, tf2_geometry_msgs, nav_msgs, sensor_msgs) y con Eigen, que es solo de cabeceras.
+
+SI NO ENLAZA en la imagen del robot (instala.sh lo comprueba con `ldd -r` antes de arrancar nada y PARA)
+  Recompilar dentro de una imagen del propio robot. El codigo va en ../rf2o_parche/ (dos ficheros del nodo + el diff
+  completo sobre b38c68e). En el robot esta `robotnik/ros:humble-builder-0.6.1` (docker_images.txt del 2-sep):
+    git clone -b ros2 https://github.com/MAPIRlab/rf2o_laser_odometry && cd rf2o_laser_odometry && git checkout b38c68e
+    git apply rf2o_parche_sobre_b38c68e.diff
+    colcon build --packages-select rf2o_laser_odometry --cmake-args -DCMAKE_BUILD_TYPE=Release   (12 s en gpuedge)
+  Esto NO se ha probado en esa imagen. Compilar en el robot carga su CPU: con el robot parado y sin sesion en vivo.

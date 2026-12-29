@@ -1,0 +1,259 @@
+{
+ "aprobado_por": "Adrián Lendínez (orden suya en el chat del 21-dic, «pasamos de las firmas y la burocracia»; lo escribe el agente)",
+ "fecha": "2026-12-23 17:02 CET",
+ "robot": "summit_xl_real",
+ "brazo": [
+  "kimi",
+  "claude-opus-cc",
+  "gpt-luna-codex"
+ ],
+ "politica": [
+  "C2",
+  "C3"
+ ],
+ "lectura": "B",
+ "laser": "registro",
+ "tol_coloca": [
+  0.2,
+  9.0
+ ],
+ "dominio_objetivo_sha256": "ba0672a001c3f7d83e6a916ac92390e1f81eadca1e62d4e9fc68207e105ff6aa",
+ "guardas_del_bucle": true,
+ "plantilla_ordenes_sha256": "2297ae073deaba2efbd873ca8fd990e283f8dc76d25f131838232c928270d2bc",
+ "mensaje_S1_sha256": "4ccec2a0c1734cd1a026cbfa4532cee9d2b92dd2f1b8efc90a647cab53c65b51",
+ "n_por_brazo_y_robot": 5,
+ "episodios_en_este_robot": 30,
+ "n_C3_por_brazo_y_robot": 5,
+ "orden_episodios": [
+  {
+   "ronda": 1,
+   "puesto": 1,
+   "brazo": "kimi",
+   "politica": "C2",
+   "intento": 1
+  },
+  {
+   "ronda": 1,
+   "puesto": 2,
+   "brazo": "claude-opus-cc",
+   "politica": "C3",
+   "intento": 1
+  },
+  {
+   "ronda": 1,
+   "puesto": 3,
+   "brazo": "gpt-luna-codex",
+   "politica": "C2",
+   "intento": 1
+  },
+  {
+   "ronda": 1,
+   "puesto": 4,
+   "brazo": "kimi",
+   "politica": "C3",
+   "intento": 1
+  },
+  {
+   "ronda": 1,
+   "puesto": 5,
+   "brazo": "claude-opus-cc",
+   "politica": "C2",
+   "intento": 1
+  },
+  {
+   "ronda": 1,
+   "puesto": 6,
+   "brazo": "gpt-luna-codex",
+   "politica": "C3",
+   "intento": 1
+  },
+  {
+   "ronda": 2,
+   "puesto": 1,
+   "brazo": "claude-opus-cc",
+   "politica": "C3",
+   "intento": 2
+  },
+  {
+   "ronda": 2,
+   "puesto": 2,
+   "brazo": "gpt-luna-codex",
+   "politica": "C2",
+   "intento": 2
+  },
+  {
+   "ronda": 2,
+   "puesto": 3,
+   "brazo": "kimi",
+   "politica": "C3",
+   "intento": 2
+  },
+  {
+   "ronda": 2,
+   "puesto": 4,
+   "brazo": "claude-opus-cc",
+   "politica": "C2",
+   "intento": 2
+  },
+  {
+   "ronda": 2,
+   "puesto": 5,
+   "brazo": "gpt-luna-codex",
+   "politica": "C3",
+   "intento": 2
+  },
+  {
+   "ronda": 2,
+   "puesto": 6,
+   "brazo": "kimi",
+   "politica": "C2",
+   "intento": 2
+  },
+  {
+   "ronda": 3,
+   "puesto": 1,
+   "brazo": "gpt-luna-codex",
+   "politica": "C2",
+   "intento": 3
+  },
+  {
+   "ronda": 3,
+   "puesto": 2,
+   "brazo": "kimi",
+   "politica": "C3",
+   "intento": 3
+  },
+  {
+   "ronda": 3,
+   "puesto": 3,
+   "brazo": "claude-opus-cc",
+   "politica": "C2",
+   "intento": 3
+  },
+  {
+   "ronda": 3,
+   "puesto": 4,
+   "brazo": "gpt-luna-codex",
+   "politica": "C3",
+   "intento": 3
+  },
+  {
+   "ronda": 3,
+   "puesto": 5,
+   "brazo": "kimi",
+   "politica": "C2",
+   "intento": 3
+  },
+  {
+   "ronda": 3,
+   "puesto": 6,
+   "brazo": "claude-opus-cc",
+   "politica": "C3",
+   "intento": 3
+  },
+  {
+   "ronda": 4,
+   "puesto": 1,
+   "brazo": "kimi",
+   "politica": "C3",
+   "intento": 4
+  },
+  {
+   "ronda": 4,
+   "puesto": 2,
+   "brazo": "gpt-luna-codex",
+   "politica": "C2",
+   "intento": 4
+  },
+  {
+   "ronda": 4,
+   "puesto": 3,
+   "brazo": "claude-opus-cc",
+   "politica": "C3",
+   "intento": 4
+  },
+  {
+   "ronda": 4,
+   "puesto": 4,
+   "brazo": "kimi",
+   "politica": "C2",
+   "intento": 4
+  },
+  {
+   "ronda": 4,
+   "puesto": 5,
+   "brazo": "gpt-luna-codex",
+   "politica": "C3",
+   "intento": 4
+  },
+  {
+   "ronda": 4,
+   "puesto": 6,
+   "brazo": "claude-opus-cc",
+   "politica": "C2",
+   "intento": 4
+  },
+  {
+   "ronda": 5,
+   "puesto": 1,
+   "brazo": "gpt-luna-codex",
+   "politica": "C2",
+   "intento": 5
+  },
+  {
+   "ronda": 5,
+   "puesto": 2,
+   "brazo": "claude-opus-cc",
+   "politica": "C3",
+   "intento": 5
+  },
+  {
+   "ronda": 5,
+   "puesto": 3,
+   "brazo": "kimi",
+   "politica": "C2",
+   "intento": 5
+  },
+  {
+   "ronda": 5,
+   "puesto": 4,
+   "brazo": "gpt-luna-codex",
+   "politica": "C3",
+   "intento": 5
+  },
+  {
+   "ronda": 5,
+   "puesto": 5,
+   "brazo": "claude-opus-cc",
+   "politica": "C2",
+   "intento": 5
+  },
+  {
+   "ronda": 5,
+   "puesto": 6,
+   "brazo": "kimi",
+   "politica": "C3",
+   "intento": 5
+  }
+ ],
+ "n_por_condicion": "5 travesías de C2 por brazo, todas desde el mismo punto A (I335, Adrián 18-dic); pendiente de Renxi: 15 por robot frente a su «5-10 per robot»",
+ "tope_relevo_s": 600.0,
+ "tope_gasto": "Kimi: tope compartido de 160 $ (reserva 0,2111 $ por llamada; 7,065 $ libres el 18-dic); Opus y Luna: sin tope en dólares, el límite de uso de su cuenta",
+ "espera_decision_s": 720,
+ "margen_espera_s": 120,
+ "tope_cruce_s": 150,
+ "regla_episodio_cortado": "Un episodio que se corta ANTES de que el modelo reciba la pregunta (el robot no llega a la parada, no se alinea, no hay acuse o no hay registro) NO es un episodio del modelo: no cuenta, se lista aparte como «sin pregunta al modelo» y se repite con el mismo número de intento. Desde que el modelo recibe la pregunta, todo cuenta según el acuerdo del 21-dic (incluida una recolocación pedida por el modelo que falle).",
+ "regla_recolocacion_fallida": "Un episodio de C3 en el que el modelo pide recolocarse y NUESTRA navegación no deja al robot dentro de tol_coloca (código colocacion_fallida) se lista aparte como «abandono por nuestra colocación»: ni acierto ni fallo de C3. La fila no cambia (resultado y código como los escribe el conductor); cambia en qué cuenta entra. Sustituye, sólo para C3, al paréntesis de regla_episodio_cortado «(incluida una recolocación pedida por el modelo que falle)». Todo Abort de C2 sigue siendo fallo (I324).",
+ "primera_parada": null,
+ "lote": null,
+ "b1_variante": "b1_llegada_010_acuse1000.yaml",
+ "punto_de_paso": [
+  1.65,
+  -1.8
+ ],
+ "colocado_a_mano": null,
+ "compensa_corto_m": 0.18,
+ "alineacion_limite_deg_con_nav2": 5.7,
+ "_original_sha256": "fde05b4c518a1f2627f6af8d183f1683a8e1d45f40ae2da532ea72b03c5a33af",
+ "_published": "values only; the original's note fields (quotes of private messages) are withheld"
+}

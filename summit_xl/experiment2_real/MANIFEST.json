@@ -1,0 +1,1142 @@
+[
+ {
+  "path": "ekf_laser/banco2d/corre_ekf.sh",
+  "sha256": "7ea84e99c339cff1d64cdb34bb18842f5a7ddb41e77e8680404f8d9d441b9fee",
+  "source": "summit-ekf-laser-2026-12-22/banco2d/corre_ekf.sh"
+ },
+ {
+  "path": "ekf_laser/banco2d/latido_nuevo.py",
+  "sha256": "312f9b098ca2c723cd5ef967ddf5fe942feeae1a5682cd57d8f93f6e1a39b0e6",
+  "source": "summit-ekf-laser-2026-12-22/banco2d/latido_nuevo.py"
+ },
+ {
+  "path": "ekf_laser/banco2d/latido_viejo.py",
+  "sha256": "264f6270bd23cf25e173d188b7652e74aa6970ae1da992b92dacd4601211e7d4",
+  "source": "summit-ekf-laser-2026-12-22/banco2d/latido_viejo.py"
+ },
+ {
+  "path": "ekf_laser/banco2d/lee_estado.py",
+  "sha256": "cc7cab7fb54f395d875d3d1d76cd60fe3263a8ee3c87c21167f33b1debf3835b",
+  "source": "summit-ekf-laser-2026-12-22/banco2d/lee_estado.py"
+ },
+ {
+  "path": "ekf_laser/banco2d/monta_ekf.sh",
+  "sha256": "7c59d187157028d9587477a84983098a5cae349141cf29b08dd5927bffeb7f5b",
+  "source": "summit-ekf-laser-2026-12-22/banco2d/monta_ekf.sh"
+ },
+ {
+  "path": "ekf_laser/banco2d/padres_tf.py",
+  "sha256": "092482b382817cfe5957d81eb1cc5deba6883e8f50701c82a59164e10350cd6d",
+  "source": "summit-ekf-laser-2026-12-22/banco2d/padres_tf.py"
+ },
+ {
+  "path": "ekf_laser/banco2d/resume_ekf.py",
+  "sha256": "55d03da0a91495a31ba850daf21efdbe45067d54a829dc9b326c6e1b9de03212",
+  "source": "summit-ekf-laser-2026-12-22/banco2d/resume_ekf.py"
+ },
+ {
+  "path": "ekf_laser/banco2d/sim2d_ekf.py",
+  "sha256": "1185db1909350556552d202f4b9d53873ebc1b6a3b0026ecddbcf085bfd1479b",
+  "source": "summit-ekf-laser-2026-12-22/banco2d/sim2d_ekf.py"
+ },
+ {
+  "path": "ekf_laser/banco2d/sim2d_ekf_v1_sobre_el_original_sin_usar.py",
+  "sha256": "4d344d550ba16c950ed2e3efd24d46bef139975a07871878bb2c46e637fefff8",
+  "source": "summit-ekf-laser-2026-12-22/banco2d/sim2d_ekf_v1_sobre_el_original_sin_usar.py"
+ },
+ {
+  "path": "ekf_laser/banco2d/tras_caida.sh",
+  "sha256": "6acb5efd0910ac49d9f3e1763bb9d0fb4651134ec3b356d15dbb246aeede54a2",
+  "source": "summit-ekf-laser-2026-12-22/banco2d/tras_caida.sh"
+ },
+ {
+  "path": "ekf_laser/banco2d/tras_ekf.sh",
+  "sha256": "e9705be648b3f054578a0947b44aa672c05f561020020f76479746e1e5c291f8",
+  "source": "summit-ekf-laser-2026-12-22/banco2d/tras_ekf.sh"
+ },
+ {
+  "path": "ekf_laser/binario_MONTAJE.txt",
+  "sha256": "a75d401c218fbcfae1d318c50be3b40d0e522e3c572c5440808834d0abc15512",
+  "source": "summit-ekf-laser-2026-12-22/binario/MONTAJE.txt"
+ },
+ {
+  "path": "ekf_laser/compose/compose.yaml",
+  "sha256": "c1cc856ae07fab05f75c6eefe9830be47f43a649c12c2f08de933c0f95f3b77f",
+  "source": "summit-ekf-laser-2026-12-22/compose/compose.yaml"
+ },
+ {
+  "path": "ekf_laser/compose/ekf-laser.yaml",
+  "sha256": "bb43d4828686d2e63702b26b7f635979debbaf93ce0bc6f9125e741ad65f4d40",
+  "source": "summit-ekf-laser-2026-12-22/compose/ekf-laser.yaml"
+ },
+ {
+  "path": "ekf_laser/compose/nav-loc.compose.override.yaml",
+  "sha256": "cb1645a37ab35c4408bc7a13beec548719dcbbb4f0c319581719bc4beec81ec7",
+  "source": "summit-ekf-laser-2026-12-22/compose/nav-loc.compose.override.yaml"
+ },
+ {
+  "path": "ekf_laser/config/arranca.sh",
+  "sha256": "cd2dfaa04b76f8184f46aa3bed1a64157f894bd0ff09cf2ecff921ad7f42d297",
+  "source": "summit-ekf-laser-2026-12-22/config/arranca.sh"
+ },
+ {
+  "path": "ekf_laser/config/ekf_laser.yaml",
+  "sha256": "c8a2e118d724859bd9f54cab2580a68d31db56b9cbc3f582239262c14e27b272",
+  "source": "summit-ekf-laser-2026-12-22/config/ekf_laser.yaml"
+ },
+ {
+  "path": "ekf_laser/config/rf2o.yaml",
+  "sha256": "672d33c401b2ca463e215888979a55d4f9f0d219059cb4ac0b260c59bfb00932",
+  "source": "summit-ekf-laser-2026-12-22/config/rf2o.yaml"
+ },
+ {
+  "path": "ekf_laser/guiones/activa.sh",
+  "sha256": "f9453326f83c4c8bb608e6a6a91fdb5be5fdd5665d7ec7d5e07fea106124026d",
+  "source": "summit-ekf-laser-2026-12-22/guiones/activa.sh"
+ },
+ {
+  "path": "ekf_laser/guiones/comun.sh",
+  "sha256": "e1240702990f02112b5b36e3cabc9c919002df21f26bc8d80c710d3165dcddda",
+  "source": "summit-ekf-laser-2026-12-22/guiones/comun.sh"
+ },
+ {
+  "path": "ekf_laser/guiones/instala.sh",
+  "sha256": "59183bce0ba393bc8ff63c092192f9e5032d2c0a28c96ad12f0410b44b0041f1",
+  "source": "summit-ekf-laser-2026-12-22/guiones/instala.sh"
+ },
+ {
+  "path": "ekf_laser/guiones/lee.sh",
+  "sha256": "51b80185b2460275afac54c758239b38c247d7cfc65770d3642dc19603cda866",
+  "source": "summit-ekf-laser-2026-12-22/guiones/lee.sh"
+ },
+ {
+  "path": "ekf_laser/guiones/lee_filtrada.py",
+  "sha256": "c0ea18e09ce84a27c45fdf58b7a6c4befac4c460625bb54ccda5255d85283809",
+  "source": "summit-ekf-laser-2026-12-22/guiones/lee_filtrada.py"
+ },
+ {
+  "path": "ekf_laser/guiones/mira.sh",
+  "sha256": "8ad8c608c512937980eebacabce6f9d68ac29d22277c0ef7d0502bf6cc172aa0",
+  "source": "summit-ekf-laser-2026-12-22/guiones/mira.sh"
+ },
+ {
+  "path": "ekf_laser/guiones/padres_tf.py",
+  "sha256": "092482b382817cfe5957d81eb1cc5deba6883e8f50701c82a59164e10350cd6d",
+  "source": "summit-ekf-laser-2026-12-22/guiones/padres_tf.py"
+ },
+ {
+  "path": "ekf_laser/guiones/quita.sh",
+  "sha256": "a8afe95493452d9ca937fee7b554c46bc5fbf8b810c638da093e59398f9a583c",
+  "source": "summit-ekf-laser-2026-12-22/guiones/quita.sh"
+ },
+ {
+  "path": "ekf_laser/latido/scan_latido.py",
+  "sha256": "312f9b098ca2c723cd5ef967ddf5fe942feeae1a5682cd57d8f93f6e1a39b0e6",
+  "source": "summit-ekf-laser-2026-12-22/latido/scan_latido.py"
+ },
+ {
+  "path": "ekf_laser/latido/scan_latido_gpuedge_original.py",
+  "sha256": "264f6270bd23cf25e173d188b7652e74aa6970ae1da992b92dacd4601211e7d4",
+  "source": "summit-ekf-laser-2026-12-22/latido/scan_latido_gpuedge_original.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/banco_17dic_repetido.sh",
+  "sha256": "41137be4c90745a1b86a68f1d7219021a06ab27eb8247fe47db8749017b64fe1",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/banco_17dic_repetido.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/banco_20261218.sh",
+  "sha256": "e596761027256813cae95f3f0d65dd7b2d717245931cba207fafe3d852198488",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/banco_20261218.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/comun.sh",
+  "sha256": "07c05872a6579a298e3725f8cd96ec7dcbbf2e16b7d49556decc4936429c8675",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/comun.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/corre_sombra_robot.py",
+  "sha256": "1740225b43e8c20472fb8507bf0d9cbffca5bdebd517990ed9e7c310a4d9f6bc",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/corre_sombra_robot.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/cruza_palo.py",
+  "sha256": "5715af0fa23902fbf8e8fd144e2b7ec791d654fdef670e4dca56ba09b6b29e99",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/cruza_palo.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/ordenes_17dic_repetido.sh",
+  "sha256": "4e2b2ead048167b5b62d3a58aae94ea5aec720dc9eba27bdd85bb59b946b2f24",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/ordenes_17dic_repetido.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/palo_R/F34/manifiesto_corte.py",
+  "sha256": "1b51c201c48c267be1b5bcf5488f8d04b4afaf41acbbe71126e242ea323580e7",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/palo_R/F34/manifiesto_corte.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/pty_palo.py",
+  "sha256": "677080c5be9bdb65faf37952cf7d2f5905ca187b458174a0171e7d48da5b5803",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/pty_palo.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/scan_latido.py",
+  "sha256": "c9afcc605e0313a3589c794a8332530c432bb0bd57b01539403df906cc0c7a7b",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/scan_latido.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/sombra_en_robot.sh",
+  "sha256": "140b5f33878ebfa7bea6f95f260878d736791f5b6d2ef0b5dd487bd06d4c927f",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/sombra_en_robot.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/sombra_palo17.sh",
+  "sha256": "5282ca584f08ad59d86dbdfa7f73864ab1b7c84d54f33a5f8ee90eac403ddcd7",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/sombra_palo17.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/sombra_palo18.sh",
+  "sha256": "bd9c737a7bf5ca936dd4b40f0389948b3785c4940bdb038d8bb81f25c0fb8763",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/sombra_palo18.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/action_msgs/__init__.py",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/action_msgs/__init__.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/action_msgs/msg.py",
+  "sha256": "74d1f38a0434bd1138c1b72e7bba4f47852d204592b8605909fd175d812eb958",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/action_msgs/msg.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/geometry_msgs/__init__.py",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/geometry_msgs/__init__.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/geometry_msgs/msg.py",
+  "sha256": "0e195365f2052b9e981f97e7c9d6dcce2cfb8853aa850dab0e7479dab81edc3a",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/geometry_msgs/msg.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/nav_msgs/__init__.py",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/nav_msgs/__init__.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/nav_msgs/msg.py",
+  "sha256": "fabceae1db2f37d967aca5cabb06ab849b910f3d3f3596c088c412737920b5d9",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/nav_msgs/msg.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/rclpy/__init__.py",
+  "sha256": "fb8e0e65a4828bb2d3542995e2861c55bce2169ef5864c10078e1df6d51a0a26",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/rclpy/__init__.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/rclpy/node.py",
+  "sha256": "a321449371514a1f60e1bd12b9a50552cd5239a84ea0dec808e577dc079c7c72",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/rclpy/node.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/rclpy/qos.py",
+  "sha256": "2b94a16d9cd5d3dc3acb14b69936256f1f7cd260e705a1a69478bac845385b0d",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/rclpy/qos.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/sensor_msgs/__init__.py",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/sensor_msgs/__init__.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/sensor_msgs/msg.py",
+  "sha256": "94bad9f2d8908f0806d6f7a28216fcd06545c4e7351c3484f2cc9ed0b7a7a9d1",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/stubs_py/sensor_msgs/msg.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/summit_ab_palo.sh",
+  "sha256": "7e6be5e61302e3074f1f29e69ccd87f15971822ae48d5e7ccbe0f696ad60c007",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/summit_ab_palo.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/banco_stub/summit_ab_real_copia_banco.sh",
+  "sha256": "cb300b5c633255eae5f80c211776ef47fdfeaaa737905786d3770a551b4d14a7",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/banco_stub/summit_ab_real_copia_banco.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit/ayudante_ros.py",
+  "sha256": "9bcd876648fe79134c8480abe8fe4ccdeaff8181d84c74ab6c56aae11665aa35",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit/ayudante_ros.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit/b1_llegada_010_acuse1000.yaml",
+  "sha256": "698a2defd6106934f3c38a8b3e7e652fe475de8afe8f570f7ad205a5ea453495",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit/b1_llegada_010_acuse1000.yaml"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit/b1_nav2_params.yaml",
+  "sha256": "49f9eac43769dde82addae1f85aae1651164ed53351d04120e9366020078c8a8",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit/b1_nav2_params.yaml"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit/cruza_vano_v2.py",
+  "sha256": "1571ecbc82ab4cdfe03f2549876116999b2292accb2ec19b9bced59327cd26a4",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit/cruza_vano_v2.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit/despliega.sh",
+  "sha256": "1e90a3887dae80cc495f81c74858ccfafb4c8b4f3cc60f8048163be6a2d6ee0b",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit/despliega.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit/ficha_travesia.py",
+  "sha256": "5c8d6a4979ff4082936def3cfb6e7bc3bf09495919c60c989dd04d0b3c92a6b5",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit/ficha_travesia.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit/foto_costmap_puerta.py",
+  "sha256": "8832c5add6056158e55b2077679a8af09118994c4304e915c43c156c09e44208",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit/foto_costmap_puerta.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit/foto_params.sh",
+  "sha256": "3fee8c453ca638479a7d19e2f0caaedee8afd3ce723bb924e9a5926923803701",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit/foto_params.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit/parchea_b1.py",
+  "sha256": "d980678bfd1c3e23d0d20e1bfb64471d7e347fe1f7d34eb446503c7dfcb50f28",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit/parchea_b1.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit/pre_cruce_a_pose.py",
+  "sha256": "455f7ef25614148893aad8f54a56278e0681aed8f0c11fa2c03c210b55670979",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit/pre_cruce_a_pose.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit/prueba_b1.sh",
+  "sha256": "6049ca30c3a161a1f53e5da507b1fb21026fa727acc61bfaf117cc294ff91825",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit/prueba_b1.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit/que_hay_cargado.py",
+  "sha256": "42e35b0e31a40096b7fd487ae9ed54e90bf975036f2973337b953386b57d972c",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit/que_hay_cargado.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit/sesion.sh",
+  "sha256": "3d9eb4808dd1f0b1a4c8d9cc10c15c7c5e255dcf4e6e39827528b9c994e9b18d",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit/sesion.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit/summit_ab_robusto.sh",
+  "sha256": "ba22d894ba245bb6fd401d6af88ddeb0af57c79dd63061055bbd8366b8a4724c",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit/summit_ab_robusto.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit/tras_travesia.sh",
+  "sha256": "f50f2b30f26a192e63c3da0b8adc0d9f2537059bc6de4f5708ee3c34c8ac4295",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit/tras_travesia.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/b1_nav2_params.yaml",
+  "sha256": "49f9eac43769dde82addae1f85aae1651164ed53351d04120e9366020078c8a8",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/b1_nav2_params.yaml"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/cruza_vano_v2.py",
+  "sha256": "1571ecbc82ab4cdfe03f2549876116999b2292accb2ec19b9bced59327cd26a4",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/cruza_vano_v2.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/despliega.sh",
+  "sha256": "ac1f9710f094f3f82bb9a19a3f2b8ec277be8ab25f5ed1e58d2d3f9615169bc2",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/despliega.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/ficha_travesia.py",
+  "sha256": "38850b52789c670a4866796f7e6ba9bc5441f0528a9ff33b4e3fd6a37cbb6f1c",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/ficha_travesia.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/foto_costmap_puerta.py",
+  "sha256": "0d24cccebdc0ecb51c7fa61e0c80b0c018647048fb1d2ddef08d734927a71e57",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/foto_costmap_puerta.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/foto_params.sh",
+  "sha256": "b87e306fb47e2146e90ded686567dd9956ba80af34d888bd3a366130574b2797",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/foto_params.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/parchea_b1.py",
+  "sha256": "b737362a0d3b5a288f7bd0501c6eebe0e99e3d9ed3e3e5f461ed31ed57bb6b49",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/parchea_b1.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/pre_cruce_a_pose.py",
+  "sha256": "455f7ef25614148893aad8f54a56278e0681aed8f0c11fa2c03c210b55670979",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/pre_cruce_a_pose.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/prueba_b1.sh",
+  "sha256": "85fa8543ed5493c63fbf4255eb07442874dbdc3276ac7fe16a8f42ab41da2403",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/prueba_b1.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/sesion.sh",
+  "sha256": "fab835bcab948d027ef762ecc511ba1196386bd46a3ddfc972cb71a7b05ef487",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/sesion.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/summit_ab_robusto.sh",
+  "sha256": "c92d877772737bb04ab14f3dae303595189a6d66e60b29ba2076caba67748f40",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/summit_ab_robusto.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/tras_travesia.sh",
+  "sha256": "5c50c95648540b289118785dc9cc479591652cd42cecf0ebea38f844fe013f79",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_20261223/kit_20261217_llm_original/tras_travesia.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kit_B/banco_20261223_B.sh",
+  "sha256": "5fb43b1d61bbd70563c11177e3346055270a1a5e387fb0cb63137b4c6d66e1ba",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kit_B/banco_20261223_B.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kw/edita_tras_kit.py",
+  "sha256": "13abc12bec1ca756bd1c737bfa741aa361fc247a490be2781d0a70d64614dbeb",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kw/edita_tras_kit.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kw/mide_kw.py",
+  "sha256": "e098408775539b96b4f710329db80c3326258819a438477247ad685ccd08e046",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kw/mide_kw.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kw/pon_ajuste.py",
+  "sha256": "ad8b68c5860b182d9b9def4031c4b454a4fc39f3b8c8c6c58ab8837a8821fc69",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kw/pon_ajuste.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kw/resume_tanda.py",
+  "sha256": "fbbb88193b1752483e54a92031634953838d62972fcd7ec33f70db684db4da82",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kw/resume_tanda.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kw/sim2d_skid.py",
+  "sha256": "9730937131bc7844785948d7899275db15f599e70685fc239d46a2da9afc42c9",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kw/sim2d_skid.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kw/tanda_kw.sh",
+  "sha256": "4ed358f8da87eb75be0dec8fd8dc766095f5343704068b87996dbd10c63f3394",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kw/tanda_kw.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kw/tanda_laser.sh",
+  "sha256": "806af5285a17489f2e713480dbb6d611992477d32f943d11938ebbffd0610e1a",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kw/tanda_laser.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kw/tanda_reinicio.sh",
+  "sha256": "3472aa0b2c9a4e628a50cdcb77f3abe1c648e7e675cf7a85030f3a89852a9b80",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kw/tanda_reinicio.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/banco_kw/tras_reinicio.sh",
+  "sha256": "8002551ac5d1349faa21f0d01b21c9b7bf7ee327c5b3cae0b9b24cb9ffcebe78",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/banco_kw/tras_reinicio.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/corre_ekf.sh",
+  "sha256": "7ea84e99c339cff1d64cdb34bb18842f5a7ddb41e77e8680404f8d9d441b9fee",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/corre_ekf.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/corre_zm.sh",
+  "sha256": "9440bdbfa9af196403210bf427e1647e10f056924479a295e62d4b5aea654ff8",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/corre_zm.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/ensayo_llegada.py",
+  "sha256": "aad31ae180cec21fc0551aea9487e90b6f844795e44f5d0232fc8ba056b50289",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/ensayo_llegada.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/ensayo_llegada_zm.py",
+  "sha256": "60b53250ce2c6ec17d74c50bb322e838abcdb9d21528e5580c147350c14bec21",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/ensayo_llegada_zm.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/giro_real/ajusta_skid.py",
+  "sha256": "3f1b6fbd271ddbfe77d765a866071db06f282f1e11cc82c46e71e49abb165f8d",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/giro_real/ajusta_skid.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/giro_real/giro_arcos.py",
+  "sha256": "0761aae9b827157383cc72cf7a5373b6d091d4cd143c880aaa587ca1dcf9ae90",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/giro_real/giro_arcos.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/giro_real/giro_real.py",
+  "sha256": "324b10c4403de24f0b59a80554c87acd818d88d469deb5679434cf9395c71544",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/giro_real/giro_real.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/ajuste_parada.py",
+  "sha256": "b07d7d136959a2e5ae83fcad2421aebfe0e9cc8287ca065c3eeb8229d7a94335",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/ajuste_parada.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/banco2d_C/original_tras_kit_kw_gpuedge.sh",
+  "sha256": "0091844c4fa118da9cefb364b8dfd66bc6f6b122ba03e84cb1527605796e3e8c",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/banco2d_C/original_tras_kit_kw_gpuedge.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/banco2d_C/resume_C.py",
+  "sha256": "aa13612b9eb66cc8ee0ac797f2b119a0a8748b2041b9943802e1060ca71e40dc",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/banco2d_C/resume_C.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/banco2d_C/tanda_C.sh",
+  "sha256": "fcf9e8b2e196ff1b09bfffc19f8952832b1882750cb444aa756c2a7f73753555",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/banco2d_C/tanda_C.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/banco2d_C/tras_C.sh",
+  "sha256": "e9b8c3973fda8eb8d8dfcd1799c009afba4a8cc2efa53c9ce5523a45f030dbc3",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/banco2d_C/tras_C.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/banco2d_C/verdad_log.py",
+  "sha256": "d3d406f59b745c819bfcffd4b6a3290c115ee18b806ddec952d2b9095a183751",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/banco2d_C/verdad_log.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/banco2d_C2/mata_C2.py",
+  "sha256": "461fceb6d34257b3897ef177291bffb3883d00ce4c4454e6e10aa6ac0ecf89ad",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/banco2d_C2/mata_C2.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/banco2d_C2/tanda_C2.sh",
+  "sha256": "6742ec998ed04133c371f533f37c98e0eb252fcb5eb8e6936b2dfcd33fc2e636",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/banco2d_C2/tanda_C2.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/banco2d_C2/tras_C2.sh",
+  "sha256": "d706325ef91d1edcfae0abd852f659af9ecbd64334ea6c5e149353aab5ead474",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/banco2d_C2/tras_C2.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/banco_palo_C/ajuste_palo.py",
+  "sha256": "52b6c8780106061c24640414afb30bd375900dbdd0658dd1419480a141bb1dc6",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/banco_palo_C/ajuste_palo.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/banco_palo_C/banco_C_despachador.sh",
+  "sha256": "32b2cf65a33006b17a5145aa4ae2d2c5e8178d537378b56ad155460ca76561da",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/banco_palo_C/banco_C_despachador.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/banco_palo_C/ref_a6000/ajuste_palo.py",
+  "sha256": "52b6c8780106061c24640414afb30bd375900dbdd0658dd1419480a141bb1dc6",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/banco_palo_C/ref_a6000/ajuste_palo.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/banco_palo_C/ref_a6000/banco_20261223_B.sh",
+  "sha256": "5fb43b1d61bbd70563c11177e3346055270a1a5e387fb0cb63137b4c6d66e1ba",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/banco_palo_C/ref_a6000/banco_20261223_B.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/banco_palo_C/ref_a6000/banco_C_despachador.sh",
+  "sha256": "32b2cf65a33006b17a5145aa4ae2d2c5e8178d537378b56ad155460ca76561da",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/banco_palo_C/ref_a6000/banco_C_despachador.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/banco_palo_C/ref_a6000/comun.sh",
+  "sha256": "07c05872a6579a298e3725f8cd96ec7dcbbf2e16b7d49556decc4936429c8675",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/banco_palo_C/ref_a6000/comun.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/banco_palo_C/ref_a6000/cruza_palo.py",
+  "sha256": "5715af0fa23902fbf8e8fd144e2b7ec791d654fdef670e4dca56ba09b6b29e99",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/banco_palo_C/ref_a6000/cruza_palo.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/banco_palo_C/ref_a6000/scan_latido.py",
+  "sha256": "c9afcc605e0313a3589c794a8332530c432bb0bd57b01539403df906cc0c7a7b",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/banco_palo_C/ref_a6000/scan_latido.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/banco_palo_C2/ajuste_palo.py",
+  "sha256": "7f13de38d4e2972600461c04dd6d2c5bbe37ac0ca939105ea6f3b613fe2360d8",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/banco_palo_C2/ajuste_palo.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/banco_palo_C2/banco_C_despachador.sh",
+  "sha256": "6ab10c0dfaf96a93d671224cadcc6bc5ae7673f2ec6f7dd80aa951b0162f0595",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/banco_palo_C2/banco_C_despachador.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/banco_palo_C2/banco_C_sesion.sh",
+  "sha256": "26ecbd5bd358c4df4ca87d2d7f3b3efa099f28d089bdfe9f9a31235b9d7a79a5",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/banco_palo_C2/banco_C_sesion.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/hace_kit_C.py",
+  "sha256": "6bd8a38a9aca1ad1954102af1004c5339612746584baf39038a580f065be8be9",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/hace_kit_C.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/kit_C/summit_ab_robusto.sh",
+  "sha256": "0c617380476957d3cacbc1a147ef2c36922ae5052b43385a1d13cb1cb66fbb9b",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/kit_C/summit_ab_robusto.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/kit_C2/summit_ab_robusto.sh",
+  "sha256": "9bb92a997edef9c711db872245297f15b529a2cdaeffae01fd58f7794817c0b6",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/kit_C2/summit_ab_robusto.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/mutantes_ajuste.py",
+  "sha256": "521edc7fea5e02174ac796c7af79877b298a88dfb73c18635d9eb0fa82f18cc5",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/mutantes_ajuste.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/prueba_ajuste.py",
+  "sha256": "87270641614854c3bcd3806539b7da98be0549ad420c4bdb4a23a5cc86949e71",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/prueba_ajuste.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/v1/ajuste_palo.py",
+  "sha256": "52b6c8780106061c24640414afb30bd375900dbdd0658dd1419480a141bb1dc6",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/v1/ajuste_palo.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/v1/ajuste_parada.py",
+  "sha256": "04944a9bb8de6369cd8888f6168c551253faef42a4e4941c19c7239b7c0a356a",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/v1/ajuste_parada.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/v1/banco_C_despachador.sh",
+  "sha256": "32b2cf65a33006b17a5145aa4ae2d2c5e8178d537378b56ad155460ca76561da",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/v1/banco_C_despachador.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/v1/hace_kit_C.py",
+  "sha256": "07e2021bef5a0440b83b2ad3e1036c898bbd630f0f1f5c034de93f8239a47ddb",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/v1/hace_kit_C.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/v1/mutantes_ajuste.py",
+  "sha256": "efe663e5232ba021c5ab3aac54c015dad8f63abaf3ff9830c00247cfe373563e",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/v1/mutantes_ajuste.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/v1/prueba_ajuste.py",
+  "sha256": "551ff008b71e04f6aa000926d24938981ea2c2d75462eaea278d6ef7aea2a727",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/v1/prueba_ajuste.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/guion_C_24dic/v1/summit_ab_robusto.sh",
+  "sha256": "0c617380476957d3cacbc1a147ef2c36922ae5052b43385a1d13cb1cb66fbb9b",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/guion_C_24dic/v1/summit_ab_robusto.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/kitbanco/ayudante_ros.py",
+  "sha256": "9bcd876648fe79134c8480abe8fe4ccdeaff8181d84c74ab6c56aae11665aa35",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/kitbanco/ayudante_ros.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/kitbanco/kit_nuevo.sh",
+  "sha256": "ba22d894ba245bb6fd401d6af88ddeb0af57c79dd63061055bbd8366b8a4724c",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/kitbanco/kit_nuevo.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/kitbanco/kit_nuevo2.sh",
+  "sha256": "caf3ed1ceede4a3d84e247063cce0b719182e57b341f5d5f95dccb446fc34ab4",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/kitbanco/kit_nuevo2.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/kitbanco/kit_viejo.sh",
+  "sha256": "7282dcfa96bba2a1546d283eeafc92e18d0702be5a8d2939d3785a5a854c3619",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/kitbanco/kit_viejo.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/kitbanco/tanda_kit.sh",
+  "sha256": "aa39062a33789978d01f17efa3d27c8f13ade4dbaeceb19b18a6ce126b69bd36",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/kitbanco/tanda_kit.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/kitbanco/tanda_kit2.sh",
+  "sha256": "80960eb5669669eee27b31d5708b89575fec662dca5f41bfafefb7b169930f64",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/kitbanco/tanda_kit2.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/kitbanco/tras_kit.sh",
+  "sha256": "e993d1eb254aff8def6591f87cebbb3488208696bdfa7cb1908069757fa05231",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/kitbanco/tras_kit.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/lanza_banco.sh",
+  "sha256": "89a8be5e9e1b6bd9141bedf91af8307ec016537731360cbfe2d8c628f38b13c6",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/lanza_banco.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/salto_reloj/salto_reloj.py",
+  "sha256": "2f7a379e0479989526feccef03823aca8c9d1676ed7fcda9c758f055efdc5366",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/salto_reloj/salto_reloj.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/salto_reloj/salto_reloj.sh",
+  "sha256": "6d10a7404cce8da09fc9b5737e542d6bdce52941b2f24aa6c943a0deb9856723",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/salto_reloj/salto_reloj.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/salto_reloj/salto_reloj_var.sh",
+  "sha256": "fea59c38f4ed471d3cea8a5018f9f661a60ad1d499c18f0757495c0b11c3a95d",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/salto_reloj/salto_reloj_var.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_23dic/amcl_alfa5.sh",
+  "sha256": "f53286a21c14e51542d83f57d6d55dbb5fcf5d429e68f819a8fcda23c11e240f",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_23dic/amcl_alfa5.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_23dic/amcl_modelo.sh",
+  "sha256": "61460df757dd7a0f4b37b5c806ff7745be576b83ee7452b2751ba38af7839d1a",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_23dic/amcl_modelo.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_23dic/arranque_bloque.sh",
+  "sha256": "a697d00abe428498e54d9fa9c487dc5c4e5b6f1fe67079069dbebff867e8b53c",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_23dic/arranque_bloque.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_23dic/arranque_mira.sh",
+  "sha256": "d46c70ae007526721e1eb03b902e837cc0f984b0a3b6a4d38361f781e2948999",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_23dic/arranque_mira.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_23dic/carga_enter.sh",
+  "sha256": "93feb7806c3f16eac2a28ce052d846ead3143d463190a6ab5efde1e7dd40556c",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_23dic/carga_enter.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_23dic/cpu_durante.sh",
+  "sha256": "63345019fa4925a733c9b5bc18a896211ec7fd5be8c5e0d9e9aabd8fc109ff37",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_23dic/cpu_durante.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_23dic/filtro_bloque.sh",
+  "sha256": "4b36437d46d587061420abca4ab9c6d82485c64ab09839869a5a2ab805f60c00",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_23dic/filtro_bloque.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_23dic/filtro_tras_reloj.sh",
+  "sha256": "f9da7cf077c157d2d37ece0deb3eb5f83db82126273a2bc8cc5f3188fd5ddd50",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_23dic/filtro_tras_reloj.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_23dic/lee_travesia.sh",
+  "sha256": "fc8eeb3e8fdcf263bed0888ed36c9b25466fde7cc98e6d621a36bd36043ccc11",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_23dic/lee_travesia.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_23dic/paso.sh",
+  "sha256": "b29f5f91da32d7b147f48b272436626a2bcf7a7a3da62af37938115cab7a07af",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_23dic/paso.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_23dic/prueba/casa/summit_ab_robusto.sh",
+  "sha256": "caf3ed1ceede4a3d84e247063cce0b719182e57b341f5d5f95dccb446fc34ab4",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_23dic/prueba/casa/summit_ab_robusto.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_23dic/prueba/corre_pruebas.sh",
+  "sha256": "08c737652f6ff0e9644b37216940a3d34a336cf6cbed3d92fefcb798d71f7005",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_23dic/prueba/corre_pruebas.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_23dic/prueba/kit_ekf/guiones/lee.sh",
+  "sha256": "2b68570fea85093f742e4f9834da38ff4a4cd61098a461013e27bf9b0745f45f",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_23dic/prueba/kit_ekf/guiones/lee.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_23dic/prueba/nav2_formas.sh",
+  "sha256": "fed9f30e33cb0922a13be6b742130289baed8aed90bafa5ad77baa91f5119f79",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_23dic/prueba/nav2_formas.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_23dic/robot_salud_22dic.sh",
+  "sha256": "e26f9a12662019a7b8e8ad53f140e27172dc119386c4f713474024b00de0f5c1",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_23dic/robot_salud_22dic.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_24dic/arranca.sh",
+  "sha256": "9cb2c9f4ccfa438feda6fe3d89e516c2cd5492b507083b4f6a6aed79ca4216ac",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_24dic/arranca.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_24dic/bloques/camaras_bloque.sh",
+  "sha256": "d10e1b31bb1d607b70db0b5cd0c065c59ea2e39758ae9a13002be4caf9d6d922",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_24dic/bloques/camaras_bloque.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_24dic/bloques/loc_bloque.sh",
+  "sha256": "a758921efbc6fbd16e959d76a358403e04ecea0f3dc616a042ba3f47dffb3ceb",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_24dic/bloques/loc_bloque.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_24dic/prueba_arranca/corre_pruebas.sh",
+  "sha256": "0c7862a708809e9a200738725ec39da3b5a0ec488cc7537d011c00358464ac01",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_24dic/prueba_arranca/corre_pruebas.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sesion_24dic/prueba_arranca/prueba_bloques.sh",
+  "sha256": "5f64cdbbe04c9e42cf107f3e598bfb2d345f7c66f661eab6842f08a7a7fd4cb2",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sesion_24dic/prueba_arranca/prueba_bloques.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sim2d_ekf.py",
+  "sha256": "1185db1909350556552d202f4b9d53873ebc1b6a3b0026ecddbcf085bfd1479b",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sim2d_ekf.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/sim2d_zm.py",
+  "sha256": "f063377e5311bdf1c10601b1274d33637db84de5b2275bb88aa849d46995606b",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/sim2d_zm.py"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/tanda_zm.sh",
+  "sha256": "8e49a748d607d1ab867cb387684a518f8984265f1020546d31e7e2ffc208e6ff",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/tanda_zm.sh"
+ },
+ {
+  "path": "ekf_laser/offline_23dic/tanda_zm2.sh",
+  "sha256": "aed69d9795d3832d39e2873c237c2545b5361d7fa1241299b80c06625e81b36c",
+  "source": "summit-ekf-laser-2026-12-22/offline_23dic/tanda_zm2.sh"
+ },
+ {
+  "path": "kit/ajuste_parada.py",
+  "sha256": "b07d7d136959a2e5ae83fcad2421aebfe0e9cc8287ca065c3eeb8229d7a94335",
+  "source": "exp2-summit-real-llm-2026-12-17/kit_20261218/kit/ajuste_parada.py"
+ },
+ {
+  "path": "kit/ayudante_ros.py",
+  "sha256": "9bcd876648fe79134c8480abe8fe4ccdeaff8181d84c74ab6c56aae11665aa35",
+  "source": "exp2-summit-real-llm-2026-12-17/kit_20261218/kit/ayudante_ros.py"
+ },
+ {
+  "path": "kit/b1_llegada_010_acuse1000.yaml",
+  "sha256": "698a2defd6106934f3c38a8b3e7e652fe475de8afe8f570f7ad205a5ea453495",
+  "source": "exp2-summit-real-llm-2026-12-17/kit_20261218/kit/b1_llegada_010_acuse1000.yaml"
+ },
+ {
+  "path": "kit/b1_nav2_params.yaml",
+  "sha256": "49f9eac43769dde82addae1f85aae1651164ed53351d04120e9366020078c8a8",
+  "source": "exp2-summit-real-llm-2026-12-17/kit_20261218/kit/b1_nav2_params.yaml"
+ },
+ {
+  "path": "kit/cruza_vano_v2.py",
+  "sha256": "1571ecbc82ab4cdfe03f2549876116999b2292accb2ec19b9bced59327cd26a4",
+  "source": "exp2-summit-real-llm-2026-12-17/kit_20261218/kit/cruza_vano_v2.py"
+ },
+ {
+  "path": "kit/despliega.sh",
+  "sha256": "631920267bb735cd17b039e6c323db388166591415b428daaf07acdc66c6ed4f",
+  "source": "exp2-summit-real-llm-2026-12-17/kit_20261218/kit/despliega.sh"
+ },
+ {
+  "path": "kit/ficha_travesia.py",
+  "sha256": "5c8d6a4979ff4082936def3cfb6e7bc3bf09495919c60c989dd04d0b3c92a6b5",
+  "source": "exp2-summit-real-llm-2026-12-17/kit_20261218/kit/ficha_travesia.py"
+ },
+ {
+  "path": "kit/foto_costmap_puerta.py",
+  "sha256": "8832c5add6056158e55b2077679a8af09118994c4304e915c43c156c09e44208",
+  "source": "exp2-summit-real-llm-2026-12-17/kit_20261218/kit/foto_costmap_puerta.py"
+ },
+ {
+  "path": "kit/foto_params.sh",
+  "sha256": "3fee8c453ca638479a7d19e2f0caaedee8afd3ce723bb924e9a5926923803701",
+  "source": "exp2-summit-real-llm-2026-12-17/kit_20261218/kit/foto_params.sh"
+ },
+ {
+  "path": "kit/parchea_b1.py",
+  "sha256": "d980678bfd1c3e23d0d20e1bfb64471d7e347fe1f7d34eb446503c7dfcb50f28",
+  "source": "exp2-summit-real-llm-2026-12-17/kit_20261218/kit/parchea_b1.py"
+ },
+ {
+  "path": "kit/pre_cruce_a_pose.py",
+  "sha256": "455f7ef25614148893aad8f54a56278e0681aed8f0c11fa2c03c210b55670979",
+  "source": "exp2-summit-real-llm-2026-12-17/kit_20261218/kit/pre_cruce_a_pose.py"
+ },
+ {
+  "path": "kit/prueba_b1.sh",
+  "sha256": "6049ca30c3a161a1f53e5da507b1fb21026fa727acc61bfaf117cc294ff91825",
+  "source": "exp2-summit-real-llm-2026-12-17/kit_20261218/kit/prueba_b1.sh"
+ },
+ {
+  "path": "kit/que_hay_cargado.py",
+  "sha256": "42e35b0e31a40096b7fd487ae9ed54e90bf975036f2973337b953386b57d972c",
+  "source": "exp2-summit-real-llm-2026-12-17/kit_20261218/kit/que_hay_cargado.py"
+ },
+ {
+  "path": "kit/script_versions/summit_ab_robusto_6894bbfff808bea4.sh",
+  "sha256": "6894bbfff808bea4f900b823fc3efcb003ca5f700febec4f05e8d0ce199a9887",
+  "source": "kit_20261218/antes_22dic/summit_ab_robusto.sh"
+ },
+ {
+  "path": "kit/script_versions/summit_ab_robusto_7282dcfa96bba2a1.sh",
+  "sha256": "7282dcfa96bba2a1546d283eeafc92e18d0702be5a8d2939d3785a5a854c3619",
+  "source": "kit_20261218/antes_23dic/summit_ab_robusto.sh"
+ },
+ {
+  "path": "kit/script_versions/summit_ab_robusto_9bb92a997edef9c7.sh",
+  "sha256": "9bb92a997edef9c711db872245297f15b529a2cdaeffae01fd58f7794817c0b6",
+  "source": "kit_20261218/kit/summit_ab_robusto.sh"
+ },
+ {
+  "path": "kit/script_versions/summit_ab_robusto_ba22d894ba245bb6.sh",
+  "sha256": "ba22d894ba245bb6fd401d6af88ddeb0af57c79dd63061055bbd8366b8a4724c",
+  "source": "kit_20261218/antes_23dic_B/summit_ab_robusto.sh"
+ },
+ {
+  "path": "kit/script_versions/summit_ab_robusto_caf3ed1ceede4a3d.sh",
+  "sha256": "caf3ed1ceede4a3d84e247063cce0b719182e57b341f5d5f95dccb446fc34ab4",
+  "source": "kit_20261218/antes_24dic_C/summit_ab_robusto.sh"
+ },
+ {
+  "path": "kit/sesion.sh",
+  "sha256": "15751dad6fbb740e7c3dc2bd9f44ccd6d5c87d62cbf1e11a6826b1e5aeca5be0",
+  "source": "exp2-summit-real-llm-2026-12-17/kit_20261218/kit/sesion.sh"
+ },
+ {
+  "path": "kit/summit_ab_robusto.sh",
+  "sha256": "9bb92a997edef9c711db872245297f15b529a2cdaeffae01fd58f7794817c0b6",
+  "source": "exp2-summit-real-llm-2026-12-17/kit_20261218/kit/summit_ab_robusto.sh"
+ },
+ {
+  "path": "kit/tras_travesia.sh",
+  "sha256": "f50f2b30f26a192e63c3da0b8adc0d9f2537059bc6de4f5708ee3c34c8ac4295",
+  "source": "exp2-summit-real-llm-2026-12-17/kit_20261218/kit/tras_travesia.sh"
+ },
+ {
+  "path": "session/analisis_23dic/cp_guarda.py",
+  "sha256": "7d2bca2ff518d9e7941ce9d59c466f98e8bda6e4774bbe776eb6688b46d704de",
+  "source": "exp2-summit-real-llm-2026-12-17/analisis_23dic/cp_guarda.py"
+ },
+ {
+  "path": "session/analisis_23dic/d2a_nube.py",
+  "sha256": "56a50e902dd53ed32fb4bfcfbcb742f6e1bafbb2b37f836d6c5ed697d60fc7e0",
+  "source": "exp2-summit-real-llm-2026-12-17/analisis_23dic/d2a_nube.py"
+ },
+ {
+  "path": "session/analisis_23dic/genera_pagina.py",
+  "sha256": "1d57c9ce646d0e7dc59792433bb2efbd611b155832169fc21e641f92e97deffd",
+  "source": "exp2-summit-real-llm-2026-12-17/analisis_23dic/genera_pagina.py"
+ },
+ {
+  "path": "session/analisis_23dic/junta_datos.py",
+  "sha256": "b53aa8bfb3a23f57bd55fa3507a44bf98c00d6c930da345c94e147c60070dd8f",
+  "source": "exp2-summit-real-llm-2026-12-17/analisis_23dic/junta_datos.py"
+ },
+ {
+  "path": "session/analisis_23dic/nav2_tramos.py",
+  "sha256": "42bbaf52e8909102b7b960ba1a8851237d180e9c2ddfb904b3d07a9b498de068",
+  "source": "exp2-summit-real-llm-2026-12-17/analisis_23dic/nav2_tramos.py"
+ },
+ {
+  "path": "session/analisis_24dic/linea_tiempo.py",
+  "sha256": "b24fb58beb33e72971a4eceebc67c1c04409752b031a4aa6ddbd447b65cf34d4",
+  "source": "exp2-summit-real-llm-2026-12-17/analisis_24dic/linea_tiempo.py"
+ },
+ {
+  "path": "session/analisis_24dic/linea_tiempo2.py",
+  "sha256": "6220a92c549572c7e703ddc9139bed1150a6094517eab726a9c08e68ed1601b4",
+  "source": "exp2-summit-real-llm-2026-12-17/analisis_24dic/linea_tiempo2.py"
+ },
+ {
+  "path": "session/analisis_24dic/llegada_agregada.py",
+  "sha256": "c706824cd544f314ac8e8dce4fddaa95d17d974c63f64a937d8740c4c34c07c7",
+  "source": "exp2-summit-real-llm-2026-12-17/analisis_24dic/llegada_agregada.py"
+ },
+ {
+  "path": "session/analisis_24dic/tiempos_parada.py",
+  "sha256": "f4f685173a885f19fb1a60583630aba715554c24fa9fe3c3147b10b279aa5538",
+  "source": "exp2-summit-real-llm-2026-12-17/analisis_24dic/tiempos_parada.py"
+ },
+ {
+  "path": "session/conductor/corre_episodio.sh",
+  "sha256": "41d9cc13db555f3af7ef89379f42f5a4539427c4db092082079b74bf4bd75693",
+  "source": "exp2-summit-real-llm-2026-12-17/corre_episodio.sh"
+ },
+ {
+  "path": "session/conductor/mensaje_s1.py",
+  "sha256": "4051c92f66453a595420d1396225061c9b8a64f8a537df06834b581bf8b5da31",
+  "source": "exp2-summit-real-llm-2026-12-17/mensaje_s1.py"
+ },
+ {
+  "path": "session/conductor/ordenes_kit_20261218.json",
+  "sha256": "2297ae073deaba2efbd873ca8fd990e283f8dc76d25f131838232c928270d2bc",
+  "source": "exp2-summit-real-llm-2026-12-17/ordenes_kit_20261218.json"
+ },
+ {
+  "path": "session/conductor/relevo_s1.py",
+  "sha256": "37b20a62e172eb19a24ba45a82fb1d3d14b2e8f20dfc7fe151e36f35f69d164f",
+  "source": "exp2-summit-real-llm-2026-12-17/relevo_s1.py"
+ },
+ {
+  "path": "session/conductor/relevo_s1_kimi.py",
+  "sha256": "c8f3e13bee3c33b9aee79d4a37fbbfa7528e5a726cf85aede95aacf6a7e40c5f",
+  "source": "exp2-summit-real-llm-2026-12-17/relevo_s1_kimi.py"
+ },
+ {
+  "path": "session/conductor/relevo_s1_luna.py",
+  "sha256": "c445fae6a9bdb7ccc0117a0e3c49e0289021e987de64ffb0fc39f6f5124150ab",
+  "source": "exp2-summit-real-llm-2026-12-17/relevo_s1_luna.py"
+ },
+ {
+  "path": "session/conductor/relevo_s1_opus.py",
+  "sha256": "247ea390ef1863be826ee6c4dcffab20195f155408435dee47712bf6bbc07da7",
+  "source": "exp2-summit-real-llm-2026-12-17/relevo_s1_opus.py"
+ },
+ {
+  "path": "session/conductor/repite_summit.py",
+  "sha256": "13970a7e5a9691901fe16ae1f52b4b8d3533c450e2c3ac4922ee7221d21d408f",
+  "source": "exp2-summit-real-llm-2026-12-17/repite_summit.py"
+ },
+ {
+  "path": "session/conductor/summit_estado.py",
+  "sha256": "b7fd17a0fe7f6e395694b69a56a0515ce365561de7c3a80769e905e1b1ba3502",
+  "source": "exp2-summit-real-llm-2026-12-17/summit_estado.py"
+ },
+ {
+  "path": "session/declarations/DECLARACION_20261221.json",
+  "sha256": "ed260377e8123fea14f50ab5be68e6c7f06f28e20ec5a74354493a5d52640abf",
+  "source": "sesion_20261221/DECLARACION_20261221.json (sin notas)"
+ },
+ {
+  "path": "session/declarations/DECLARACION_20261222.json",
+  "sha256": "7541c7b4991ee2ab17c2ef5a48d950720cb6434683d041ea65007112abb42a13",
+  "source": "sesion_20261221/DECLARACION_20261222.json (sin notas)"
+ },
+ {
+  "path": "session/declarations/DECLARACION_20261223.json",
+  "sha256": "5b479183e87328b453bedfc7468d941af196fba34e8051e95a070ce419c7c1be",
+  "source": "sesion_20261221/DECLARACION_20261223.json (sin notas)"
+ },
+ {
+  "path": "session/declarations/DECLARACION_20261223_b.json",
+  "sha256": "fde05b4c518a1f2627f6af8d183f1683a8e1d45f40ae2da532ea72b03c5a33af",
+  "source": "sesion_20261221/DECLARACION_20261223_b.json (sin notas)"
+ },
+ {
+  "path": "session/declarations/DECLARACION_20261223_c.json",
+  "sha256": "8ec42747714663549118b196bd4c0442bce9aba3765c6751e433ec5f7c554384",
+  "source": "sesion_20261221/DECLARACION_20261223_c.json (sin notas)"
+ },
+ {
+  "path": "session/puerta/carga_robot.sh",
+  "sha256": "5d769e63747cb6518039e353233b79bec974ef8968421c82ce1a3f4e8c36a411",
+  "source": "exp2-real-decisiones-2026-12-21/carga_robot.sh"
+ },
+ {
+  "path": "session/puerta/chat_eventos.py",
+  "sha256": "3b3a9fec8d5f89964814447d26b5e187562f0622d00347deb44c998eb182b206",
+  "source": "exp2-real-decisiones-2026-12-21/chat_eventos.py"
+ },
+ {
+  "path": "session/puerta/comprueba_ordenes_relevos.py",
+  "sha256": "d2ca9ee7d77eced1a57d6b8113822be162a65c24ef89676a8849b3cc0aba8389",
+  "source": "exp2-real-decisiones-2026-12-21/comprueba_ordenes_relevos.py"
+ },
+ {
+  "path": "session/puerta/comprueba_ordenes_relevos_g1.py",
+  "sha256": "89a82edace3fc4ee3a9939c39d8b55fd24650506b10c96b79e0837a455907674",
+  "source": "exp2-real-decisiones-2026-12-21/comprueba_ordenes_relevos_g1.py"
+ },
+ {
+  "path": "session/puerta/cov_registro.py",
+  "sha256": "09d52264123c89e9594a39e543ae39e9e03f1484ccce69e2a3675158ac22c55b",
+  "source": "exp2-real-decisiones-2026-12-21/cov_registro.py"
+ },
+ {
+  "path": "session/puerta/cruza_natan.sh",
+  "sha256": "9e6af04e453db418e3303230101ff5ced508054b1c50e9f0c2e3d5f4055798d1",
+  "source": "exp2-real-decisiones-2026-12-21/cruza_natan.sh"
+ },
+ {
+  "path": "session/puerta/en_a.sh",
+  "sha256": "53681e8afe7b78c245eddff2b5346b1ccf8465e6f746115a09c066e641b31b8c",
+  "source": "exp2-real-decisiones-2026-12-21/en_a.sh"
+ },
+ {
+  "path": "session/puerta/ep.sh",
+  "sha256": "576ec262c88cc85d644cdecf1b46848b879f9237f7369d9906947e38dc1bc68f",
+  "source": "exp2-real-decisiones-2026-12-21/ep.sh"
+ },
+ {
+  "path": "session/puerta/go_orden.sh",
+  "sha256": "d1992b23964b83b0af5afcad82d20810a00dc39d3669c1bbf8c9921de1eb9623",
+  "source": "exp2-real-decisiones-2026-12-21/go_orden.sh"
+ },
+ {
+  "path": "session/puerta/prueba_puerta_a/prueba_chat_eventos.py",
+  "sha256": "23e3133bd1d158074a9f0d54aceb70c78c1b2b0c591292840b82ec5eb8bdf638",
+  "source": "exp2-real-decisiones-2026-12-21/prueba_puerta_a/prueba_chat_eventos.py"
+ },
+ {
+  "path": "session/puerta/prueba_puerta_a/prueba_puerta_a.sh",
+  "sha256": "f9b9f38846cce1a02a3a2aabd5cbe5a67178f53b09076b46597be4135405d506",
+  "source": "exp2-real-decisiones-2026-12-21/prueba_puerta_a/prueba_puerta_a.sh"
+ },
+ {
+  "path": "session/puerta/relevo_g1.sh",
+  "sha256": "82fd798a6aada13496d83b65a854f7399b88499daa97d4ebd0aaeb0b1f5ee01f",
+  "source": "exp2-real-decisiones-2026-12-21/relevo_g1.sh"
+ },
+ {
+  "path": "session/puerta/relevo_summit.sh",
+  "sha256": "96931c46f7386c306cf094367aad6a4b32e715c49f28afd6a59cca443a92b77c",
+  "source": "exp2-real-decisiones-2026-12-21/relevo_summit.sh"
+ },
+ {
+  "path": "session/puerta/resp.sh",
+  "sha256": "25ca1e42af304138be849f1d313553976ec418e9f0a123e9a2e9ad05a6204086",
+  "source": "exp2-real-decisiones-2026-12-21/resp.sh"
+ },
+ {
+  "path": "session/puerta/salida.sh",
+  "sha256": "25bdd72062e8aa9691adc74a8449205cc84eda2c5ef63aedde00f63d34f3b624",
+  "source": "exp2-real-decisiones-2026-12-21/salida.sh"
+ },
+ {
+  "path": "session/puerta/vigila_travesia.sh",
+  "sha256": "5d9648f29f567572e52b249edf41fc7584381f99caf02c88780bfe655703fe0d",
+  "source": "exp2-real-decisiones-2026-12-21/vigila_travesia.sh"
+ },
+ {
+  "path": "session/sesion_20261221/coloca_declaracion_23dic.py",
+  "sha256": "0795ac4808b8c918e9b2aba46b0cdb39ab52640ccb46421db8e53f42fc3e3cf3",
+  "source": "exp2-summit-real-llm-2026-12-17/sesion_20261221/coloca_declaracion_23dic.py"
+ },
+ {
+  "path": "session/sesion_20261221/coloca_declaracion_23dic_b.py",
+  "sha256": "e8deaa0478e5431b0864717be2af3d48e7f3d3b64bf0d5c807da09aa00963631",
+  "source": "exp2-summit-real-llm-2026-12-17/sesion_20261221/coloca_declaracion_23dic_b.py"
+ },
+ {
+  "path": "session/sesion_20261221/coloca_declaracion_23dic_c.py",
+  "sha256": "cace1732ef84539c669fb34b62af6b7e30a180fc5541454f2d7e3cb6922aeb1d",
+  "source": "exp2-summit-real-llm-2026-12-17/sesion_20261221/coloca_declaracion_23dic_c.py"
+ },
+ {
+  "path": "session/sesion_20261221/robot_salud_22dic.sh",
+  "sha256": "e26f9a12662019a7b8e8ad53f140e27172dc119386c4f713474024b00de0f5c1",
+  "source": "exp2-summit-real-llm-2026-12-17/sesion_20261221/robot_salud_22dic.sh"
+ }
+]

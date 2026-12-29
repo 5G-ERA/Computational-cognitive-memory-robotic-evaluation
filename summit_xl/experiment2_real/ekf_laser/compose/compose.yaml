@@ -1,0 +1,11 @@
+---
+name: ekf-laser
+include:
+  - path:
+      - ./ekf-laser.yaml
+    project_directory: .
+    env_file:
+      - ../config/environment/images.env
+      - ../config/environment/ros_config.env
+      - ../config/environment/ros_domain_id.env
+      - ./ekf-laser.env

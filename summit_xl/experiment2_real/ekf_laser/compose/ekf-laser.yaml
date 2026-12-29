@@ -1,0 +1,42 @@
+---
+# Odometria por laser + filtro de Kalman para el Summit XL. Preparado el 22-dic-2026.
+# Va en ~/deploy/ekf-laser/ del robot, junto a compose.yaml. NO toca ningun otro perfil.
+#
+# Variables (de ../config/environment/*.env por el include de compose.yaml, y de .env de esta carpeta):
+#   IMAGE_EKF, ROS_DOMAIN_ID, ROBOT_ID, LOG_LEVEL   -> las de Robotnik
+#   EKF_PUBLISH_TF  false = sombra (por defecto) | true = activo
+#   EKF_RESTART     no (por defecto) | always (solo en activo, para que vuelva tras un reinicio del robot)
+name: ekf-laser
+services:
+  ekf-laser:
+    image: ${IMAGE_EKF}
+    network_mode: host
+    init: true
+    restart: ${EKF_RESTART:-no}
+    entrypoint: ["/bin/bash", "/ekf_laser/arranca.sh"]
+    command: []
+    # la imagen trae un HEALTHCHECK que lanza `ros2 node list` cada 5 s: fuera
+    healthcheck:
+      disable: true
+    environment:
+      ROS_DOMAIN_ID: ${ROS_DOMAIN_ID}
+      RMW_IMPLEMENTATION: rmw_cyclonedds_cpp
+      ROBOT_ID: ${ROBOT_ID}
+      EKF_PUBLISH_TF: ${EKF_PUBLISH_TF:-false}
+      RCUTILS_LOGGING_USE_STDOUT: "1"
+      RCUTILS_LOGGING_BUFFERED_STREAM: "1"
+    # techo de CPU: tres cuartos de un nucleo, y peso bajo si hay disputa.
+    # Medido en el banco (otra maquina): rf2o ~3 % y ekf ~4 % de un nucleo. Dentro van con nice 10.
+    cpus: "0.75"
+    cpu_shares: 256
+    mem_limit: 256m
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+    volumes:
+      - type: bind
+        source: ../config/override/ekf-laser
+        target: /ekf_laser
+        read_only: true

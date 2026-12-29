@@ -1,0 +1,2 @@
+class JointState(object):
+    pass

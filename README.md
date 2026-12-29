@@ -138,7 +138,8 @@ flowchart LR
 - **Two ways through the door on the Summit XL.** The Summit carries two
   navigation algorithms for the crossing: Nav2 (ROS 2, with the map and AMCL),
   and a laser-guided door crossing written for this project by Claude
-  ([`cruza_vano.py`](summit_xl/controlador/cruza_vano.py)), which finds the
+  ([`cruza_vano.py`](summit_xl/controlador/cruza_vano.py); the version that ran
+  is in [`summit_xl/experiment2_real/`](summit_xl/experiment2_real/)), which finds the
   doorway in the laser scan and steers along its axis without the map or AMCL.
   In the kit's laser mode, Nav2 drives the robot to the stop in front of the door
   and the kit then hands over to the laser crossing automatically. The scored
@@ -354,6 +355,7 @@ push to `main`.
 | [`experiment2_results/`](experiment2_results/) | **Start here.** Counts of Experiment 2 as reported in the paper, and their verifier |
 | [`experiment2_current/`](experiment2_current/) | The design of 10 November 2026 and the physical Summit XL frozen records acquired under it |
 | [`summit_xl/`](summit_xl/) | Summit XL instrumentation, controllers, 2D bench and pilot sessions |
+| [`summit_xl/experiment2_real/`](summit_xl/experiment2_real/) | Code that ran the physical Summit XL episodes of Experiment 2: kit with both crossing algorithms, Kalman filter with laser odometry, session conductor, declarations |
 | [`src/`](src/) | The G1 stack and the evaluation runtime of the first design: navigation, staging, certificates, C1–C4 conditions, role resolver |
 | [`analysis/`](analysis/) | Scorers, negative controls, variance and realism batteries of the first design |
 | [`dataset/`](dataset/) | G1 runs: per-tick samples, laser snapshots, camera frames, reference certificates |

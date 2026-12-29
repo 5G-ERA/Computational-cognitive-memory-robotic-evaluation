@@ -1,0 +1,9 @@
+# Override de nav-loc para el filtro de Kalman con laser (22-dic-2026).
+# Hace que AMCL use como marco de odometria robot_odom_ekf, el que publica el contenedor
+# ekf-laser (robot_odom_ekf -> robot_odom). Mismo mecanismo que mapping/compose.override.yaml.
+# Lo coloca activa.sh como ~/deploy/nav-loc/compose.override.yaml y lo retira quita.sh.
+# Para volver al robot de siempre: borrar este fichero y recrear `localization`.
+services:
+  localization:
+    environment:
+      ODOM_FRAME: robot_odom_ekf

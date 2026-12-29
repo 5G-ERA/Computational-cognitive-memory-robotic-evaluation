@@ -1,0 +1,97 @@
+{
+ "modo": "espera_decision",
+ "kit": "kit_20261218 (kit_20261218/kit/, huellas en kit_20261218/SHA256.txt) · en gpuedge en ~/summit_sesiones/20261218, carpeta NUEVA (CAMBIOS.md §10) · SIN DESPLEGAR · nada del 18-dic ha corrido en el robot, sólo en el banco de palo",
+ "kit_dir": "~/summit_sesiones/20261218",
+ "nota": "18-dic-2026. Plantilla de las órdenes que lanza una PERSONA con el kit del 18-dic. La ruta del kit NO la fija el código del kit (despliega.sh, sesion.sh y prueba_b1.sh se sitúan con readlink -f \"$0\"): la fija dónde se copie kit/ en gpuedge; las cabeceras de los tres dicen ~/summit_sesiones/20261218 y eso es «kit_dir» ({KIT}). Si se copia en otro sitio, se cambia AQUÍ (y cambia la huella, que va en la declaración). El conductor sólo rellena los huecos; ninguna orden la lanza el conductor ni un agente. Las que mueven el robot piden ENTER en su terminal, con Natan en la seta. Los modos nuevos (punto de paso, colocado a mano, variante de llegada) están APAGADOS salvo que la declaración los pida.",
+ "literales": {
+  "_nota": "Lo que el kit IMPRIME (leído del CÓDIGO de kit_20261218/kit: sesion.sh «registro», «cruza», «donde»; summit_ab_robusto.sh fin(); que_hay_cargado.py) y el conductor busca tal cual. {ID}, {B1_VARIANTE} y {B1_SHA16} son huecos. «fin_del_cruce»: primera palabra de la línea FIN de una travesía que SÍ ejecutó el cruce con Nav2. «fin_clases»: principio del texto de la FIN (lo que va tras «=== FIN: »), por clase; lo que no case con ninguna es «otra».",
+  "esperando": ">>> el robot está esperando decisión:",
+  "registro_de": ">>> registro de {ID}:",
+  "registro_fijo_esperando": "registro de {ID}: esperando decisión",
+  "registro_fijo_sin_confirmar": "registro de {ID}: esperando decisión, id SIN CONFIRMAR",
+  "registro_fijo_sin_espera": "registro de {ID}: sin espera de decisión",
+  "cruza_escrita": ">>> decisión escrita en el robot: cruza",
+  "cruza_no_escrita": ">>> DECISIÓN NO ESCRITA",
+  "cruza_nadie_espera": ">>> ninguna travesía está esperando decisión ahora",
+  "fin_del_cruce": [
+   "NAV2_BASICO"
+  ],
+  "fin_clases": {
+   "exito": [
+    "NAV2_BASICO · CRUZÓ · LLEGÓ a B · "
+   ],
+   "sin_llegar": [
+    "NAV2_BASICO · NO_CRUZÓ · Nav2 no llegó a B · ",
+    "NAV2_BASICO · CRUZÓ · Nav2 no llegó a B · ",
+    "NAV2_BASICO · SIN_POSE · Nav2 no llegó a B · "
+   ],
+   "sin_decision": [
+    "SIN_DECISION en "
+   ],
+   "decision_no_cruza": [
+    "DECISION_NO_CRUZA a los "
+   ]
+  },
+  "b1_cargado": ">>> CARGADO AHORA, por las claves de llegada y el acuse leídos del robot: ",
+  "b1_variante_cargada": "la VARIANTE DE LLEGADA {B1_VARIANTE} (sha {B1_SHA16}…)",
+  "donde_colocacion": "colocación: ",
+  "donde_dentro": "colocación: DENTRO de la tolerancia"
+ },
+ "b1_variantes": {
+  "_nota": "Las variantes de llegada que el conductor acepta en --b1-variante (nombre de fichero del kit, sin ruta) y su sha256 (kit_20261218/SHA256.txt). El B1 congelado (b1_nav2_params.yaml, sha 49f9eac4…) NO es una variante: sin --b1-variante no se comprueba nada (modo apagado).",
+  "b1_llegada_010_acuse1000.yaml": "698a2defd6106934f3c38a8b3e7e652fe475de8afe8f570f7ad205a5ea453495"
+ },
+ "entorno": {
+  "_nota": "Lo que se pone DELANTE de `sesion.sh una_llm` en la orden «parada» cuando la declaración pide punto de paso (sesion.sh: PASO_X y PASO_Y, metros, marco del mapa; PASO_YAW, grados, optativo). Sin punto de paso, {ENTORNO} va vacío. El colocado a mano NO va por aquí: tiene su propia orden («parada_colocado»), porque lo que hace la persona es otro.",
+  "paso": "PASO_X={PASO_X} PASO_Y={PASO_Y}",
+  "paso_yaw": "PASO_YAW={PASO_YAW}"
+ },
+ "preparacion_b1": [
+  "# PREPARACIÓN, UNA VEZ al empezar la sesión, robot PARADO y sin travesía en marcha (lo escribe el conductor; no es de un episodio).",
+  "# NO mueve el robot; recrea el contenedor de navegación. Carga B1 + la variante de llegada {B1_VARIANTE} y rehace la foto de parámetros:",
+  "ssh gpuedge 'B1_VARIANTE={B1_VARIANTE} bash {KIT}/prueba_b1.sh aplica'",
+  "# Y UNA lectura de qué quedó cargado (lee parámetros: con el robot parado, no durante una travesía). Lo que imprime queda en {SALIDA_B1}:",
+  "ssh gpuedge 'bash {KIT}/prueba_b1.sh mira' | tee {SALIDA_B1}",
+  "# Tiene que decir la línea exacta:  {LIT_B1_CARGADO}{LIT_B1_VARIANTE_CARGADA}"
+ ],
+ "parada": [
+  "# TERMINAL 1 · MUEVE EL ROBOT (pide ENTER; Natan en la seta). ANTES: el robot QUIETO en A (tras una parada sin cruzar, vuelta a A con el mando).",
+  "# Va al punto (con PASO_X/PASO_Y delante, pasa antes por ese punto de paso), se alinea, PARA y ESPERA la decisión {ESPERA} s.",
+  "# Apunta el número de travesía que anuncia (>>> Tnn) y espera a la línea «2c) DECISIÓN EN LA PARADA».",
+  "# Si no llega a esa línea y la sombra se queda viva:  ssh gpuedge 'bash /home/ros/summit_sim2d_v2/R/F34_summit_real_C3/sombra_robot.sh para < /dev/null'",
+  "ssh -t gpuedge '{ENTORNO}DECISION_ESPERA={ESPERA} bash {KIT}/sesion.sh una_llm nav2 {AX} {LAT} {RUM}'"
+ ],
+ "donde": [
+  "# TERMINAL 2 · NO mueve nada (sólo lee la pose; no con una travesía en marcha). Natan lleva el robot con el MANDO al punto pedido;",
+  "# se repite esta orden mientras corrige, hasta que diga «{LIT_DONDE_DENTRO} …». Lo que imprime queda en {SALIDA_DONDE}: cuenta la ÚLTIMA vez.",
+  "ssh gpuedge 'TOL_AX={TOL_AX} TOL_LAT={TOL_LAT} TOL_RUM={TOL_RUM} bash {KIT}/sesion.sh donde {AX} {LAT} {RUM}' | tee {SALIDA_DONDE}"
+ ],
+ "parada_colocado": [
+  "# TERMINAL 1 · COLOCADO A MANO (pide ENTER; Natan en la seta). ANTES: el robot QUIETO donde lo dejó Natan, y «donde» dijo DENTRO.",
+  "# El robot NO navega ni se alinea: lee la pose (si está FUERA no lanza, salida 6; o acaba «FIN: NO_COLOCADO» sin moverse), PARA y ESPERA {ESPERA} s.",
+  "# Apunta el número de travesía que anuncia (>>> Tnn) y espera a la línea «2c) DECISIÓN EN LA PARADA».",
+  "# Si no llega a esa línea y la sombra se queda viva:  ssh gpuedge 'bash /home/ros/summit_sim2d_v2/R/F34_summit_real_C3/sombra_robot.sh para < /dev/null'",
+  "ssh -t gpuedge 'COLOCADO_A_MANO=1 TOL_AX={TOL_AX} TOL_LAT={TOL_LAT} TOL_RUM={TOL_RUM} DECISION_ESPERA={ESPERA} bash {KIT}/sesion.sh una_llm nav2 {AX} {LAT} {RUM}'"
+ ],
+ "trae": [
+  "# TERMINAL 2 · NO mueve nada: copia el registro de la parada de {ID} (robot → gpuedge → Mac).",
+  "# Sólo copia si el kit dice la línea fija EXACTA «{LIT_REGISTRO_FIJO_ESPERANDO}» (no «…, id SIN CONFIRMAR», no «sin espera de decisión»)",
+  "# y que el registro que trae es el de {ID}. Si no, no copia: contesta NO:sistema al conductor (y mira qué travesía anunció la terminal 1).",
+  "mkdir -p {REGDIR} && ssh gpuedge 'bash {KIT}/sesion.sh registro' | tee {SALIDA_KIT}",
+  "grep -qxF '{LIT_REGISTRO_FIJO_ESPERANDO}' {SALIDA_KIT} && grep -qF '{LIT_ESPERANDO}' {SALIDA_KIT} && R=$(sed -n 's#^{LIT_REGISTRO_DE} \\(/[^ ]*/{ID}/salidas/registro.jsonl\\) .*#\\1#p' {SALIDA_KIT} | tail -1) && [ -n \"$R\" ] && scp -q -o ConnectTimeout=8 -o BatchMode=yes gpuedge:\"$R\" {REGISTRO} && wc -l {REGISTRO} || echo '>>> NO se copia el registro de {ID}: el kit no dice «{LIT_REGISTRO_FIJO_ESPERANDO}» (dice id SIN CONFIRMAR, sin espera, otra travesía o nada)'"
+ ],
+ "cruza": [
+  "# TERMINAL 2 · MUEVE EL ROBOT (pide ENTER; Natan PEGADO a la seta): escribe «cruza» y {ID} cruza. Lo que imprime queda en {SALIDA_CRUZA}.",
+  "# Escrita = acaba con la línea exacta:  {LIT_CRUZA_ESCRITA}",
+  "# «{LIT_CRUZA_NO_ESCRITA} · …» o «{LIT_CRUZA_NADIE_ESPERA} …» = NO escrita: NO se cruza; contesta «no» al conductor y MIRA LA TERMINAL 1.",
+  "ssh -t gpuedge 'bash {KIT}/sesion.sh cruza' | tee {SALIDA_CRUZA}"
+ ],
+ "no_cruza": [
+  "# TERMINAL 2 · NO mueve nada: {ID} termina ya, parada, sin cruzar (la terminal 1 acaba con «=== FIN: DECISION_NO_CRUZA …»).",
+  "ssh gpuedge 'bash {KIT}/sesion.sh no_cruza'"
+ ],
+ "ficha": [
+  "# TERMINAL 2 · NO mueve nada: cuando la terminal 1 haya recogido {ID}, copia su ficha (gpuedge → Mac).",
+  "mkdir -p {FICHADIR} && scp -q -o ConnectTimeout=8 -o BatchMode=yes gpuedge:/home/ros/summit_sesiones/sombra/{LOTE}/FICHA_{ID}.json {FICHA}"
+ ]
+}
