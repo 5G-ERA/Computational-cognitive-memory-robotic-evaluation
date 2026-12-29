@@ -7,7 +7,7 @@
 
 Qiu · Pham · Lendinez Ibanez · Li — University of Bedfordshire · University of
 Birmingham<br/>
-<sub>Manuscript V12.90, December 2026 · Experiment 1, the LLM evaluation, lives in
+<sub>Manuscript V13.50, December 2026 · Experiment 1, the LLM evaluation, lives in
 [Computational-cognitive-memory-llm-evaluation](https://github.com/5G-ERA/Computational-cognitive-memory-llm-evaluation).</sub>
 
 [![verify](https://github.com/5G-ERA/Computational-cognitive-memory-robotic-evaluation/actions/workflows/verify.yml/badge.svg)](https://github.com/5G-ERA/Computational-cognitive-memory-robotic-evaluation/actions/workflows/verify.yml)
@@ -101,13 +101,12 @@ manuscript. It does **not** recount the trials: see [Status](#status).
 
 ## The paper and this repository
 
-The paper reports Experiment 2 as **Evidence 2** (Table 3 and Extended Data
-Fig. 2), with the method in *Methods* and the detail in **Supplementary Note 4**
-(Supplementary Tables S12–S14). This page follows that text and uses its terms.
+The paper reports Experiment 2 in **Fig. 4**, with the method in *Methods* and
+the detail in **Supplementary Note 4** (Supplementary Tables S12–S14). This page follows that text and uses its terms.
 
 | In the paper | Here |
 |:---|:---|
-| Table 3; Supplementary Tables S13 and S14 | [`experiment2_results/counts.json`](experiment2_results/counts.json), re-derived by [`verify_experiment2.py`](experiment2_results/verify_experiment2.py) |
+| Fig. 4; Supplementary Tables S13 and S14 | [`experiment2_results/counts.json`](experiment2_results/counts.json), re-derived by [`verify_experiment2.py`](experiment2_results/verify_experiment2.py) |
 | Supplementary Notes 4.4 and 4.7 | the same two files |
 | Supplementary Table S12; Notes 4.6 and 4.8 | not yet in this repository: see [Status](#status) |
 
@@ -348,8 +347,7 @@ push to `main`.
 - The code that counted from the records, and the construction counts of
   Supplementary Table S12.
 - The record of the two breaches of blindness that the paper mentions.
-- Real crossings under the admitted releases (Supplementary Note 4.8): the final
-  dataset has none.
+- The records of the real crossings run after release (Supplementary Note 4.8).
 
 ## Repository map
 
@@ -659,7 +657,7 @@ Reuse either with attribution — cite the paper as below.
 ## Citing
 
 > R. Qiu, D. Pham, A. Lendinez Ibanez, D. Li. *A computational theory
-> of cognitive memory and governable AI.* Manuscript V12.90, December
+> of cognitive memory and governable AI.* Manuscript V13.50, December
 > 2026. In preparation.
 > Experiment 2, robotic evaluation: this repository.
 

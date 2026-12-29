@@ -12,8 +12,8 @@ Reads counts.json (aggregate counts of the final dataset) and recomputes
   * the admission decision of every class, simulated and physical,
   * the exact McNemar test of C3 against C2 on the same starts,
 
-then compares each value with the one printed in the manuscript (V12.90,
-Table 3, Supplementary Tables S13-S14, Supplementary Notes 4.4 and 4.7).
+then compares each value with the one printed in the manuscript (V13.50,
+Fig. 4, Supplementary Tables S13-S14, Supplementary Notes 4.4 and 4.7).
 Exit status 0 only if every value agrees.
 
 What this does NOT do: it does not recount the trials. The counts were
@@ -35,7 +35,7 @@ GAP = Fraction(5, 100)         # declared twin gap, both robots
 
 ARMS = ["kimi", "claude-opus-cc", "gpt-luna-codex"]
 
-# Transcribed from the manuscript, V12.90. (lower bound, p, decision)
+# Transcribed from the manuscript, V12.90; every value checked unchanged in V13.50. (lower bound, p, decision)
 PAPER_S14 = {
     "summit_sim": {"kimi": ("0.909", "0.0002", "admitted"), "claude-opus-cc": ("0.942", "<0.0001", "admitted"),
                    "gpt-luna-codex": ("0.826", "0.0185", "admitted")},
