@@ -24,7 +24,7 @@ import rclpy.executors
 from rclpy.node import Node
 from rclpy.qos import QoSProfile, ReliabilityPolicy, DurabilityPolicy
 from rclpy.time import Time
-from geometry_msgs.msg import Twist, PoseWithCovarianceStamped
+from geometry_msgs.msg import Twist, TwistStamped, PoseWithCovarianceStamped
 from nav_msgs.msg import OccupancyGrid
 from rcl_interfaces.msg import Log
 from sensor_msgs.msg import LaserScan, JointState
@@ -73,8 +73,12 @@ class Registro(Node):
         self.create_subscription(JointState, ns + a.joints, self.on_js, be)
         self.create_subscription(PoseWithCovarianceStamped, ns + "/amcl_pose", self.on_amcl, 10)
         self.create_subscription(OccupancyGrid, ns + a.mapa, self.on_mapa, lat)
-        for tp in a.cmd + [a.cmd_efectivo]:
+        for tp in a.cmd:
             self.create_subscription(Twist, ns + tp, lambda m, tp=tp: self.on_cmd(tp, m), 10)
+        # La orden efectiva es TwistStamped en el robot y Twist en el banco. Con el tipo equivocado no hay error,
+        # hay SILENCIO, y con él el detector de contactos no se arma nunca (robot, 22-sep): el tipo se lee del grafo.
+        self.sub_ef = None; self.t_busca = time.time()
+        self.create_timer(0.5, self.busca_efectivo)
         self.create_subscription(Log, "/rosout", self.on_rosout, 50)
         self.create_subscription(Empty, ns + "/run/colision", lambda m: self.pend.append(("collision", {"src": "human"})), 10)
         self.create_subscription(String, ns + "/run/fase", lambda m: setattr(self, "fase_ext", m.data.strip() or None), 10)
@@ -125,7 +129,24 @@ class Registro(Node):
     def on_cmd(self, tp, m):
         self.cmd[tp] = (time.time(), m.linear.x, m.angular.z); self.oido.add("cmd:" + tp)
 
+    def busca_efectivo(self):
+        if self.sub_ef is not None:
+            return
+        tp = self.a.cmd_efectivo; nombre = self.a.ns.rstrip("/") + tp
+        tipos = dict(self.get_topic_names_and_types()).get(nombre, [])
+        if "geometry_msgs/msg/Twist" in tipos:
+            self.sub_ef = self.create_subscription(Twist, nombre, lambda m: self.on_cmd(tp, m), 10); tipo = "Twist"
+        elif "geometry_msgs/msg/TwistStamped" in tipos or time.time() - self.t_busca > 10.0:
+            self.sub_ef = self.create_subscription(TwistStamped, nombre, lambda m: self.on_cmd(tp, m.twist), 10)
+            tipo = "TwistStamped" if tipos else "TwistStamped (sin descubrir a los 10 s)"
+        else:
+            return
+        self.notas.append("cmd_efectivo como " + tipo)
+
     def on_rosout(self, m):
+        # antes de clasificar: con el robot quieto no sale nada clasificable y, sin esto, `oido`
+        # no distinguía «no llega /rosout» de «llega pero no pasa nada» (22-sep)
+        self.oido.add("rosout")
         kind = core.clasifica_rosout(m.msg)
         if not kind:
             return
@@ -308,6 +329,10 @@ def main():
             rclpy.spin_once(n, timeout_sec=0.2)
     except (KeyboardInterrupt, rclpy.executors.ExternalShutdownException):
         pass                                  # en Humble el Ctrl+C llega como ExternalShutdownException, no como KeyboardInterrupt
+    except Exception:
+        if rclpy.ok():
+            raise                             # un error de verdad
+        # si no: el Ctrl+C cerró el contexto a mitad de spin_once (robot, 22-sep); la run se guarda igual abajo
     finally:
         n.cierra(None if n.fin in (None, "sigterm") else n.fin)
         n.destroy_node()

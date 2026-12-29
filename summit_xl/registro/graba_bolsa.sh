@@ -18,9 +18,12 @@
 # comprobador depende del padding, de la resolución y del `simulate_ahead_time`
 # que estuvieran puestos ESE día, y los contenedores se recrean. Por eso la
 # cabecera se escribe primero y la grabación no arranca si falla.
+# El setup de ROS se carga ANTES de `set -u`: con -u puesto aborta el script en
+# silencio por una variable sin definir (pasó el 10-sep con la captura persistente).
+source /opt/ros/humble/setup.bash 2>/dev/null
 set -u
 export ROS_DOMAIN_ID=${ROS_DOMAIN_ID:-39} RMW_IMPLEMENTATION=${RMW_IMPLEMENTATION:-rmw_cyclonedds_cpp}
-source /opt/ros/humble/setup.bash 2>/dev/null
+command -v ros2 >/dev/null || { echo "no hay ros2 en este shell: no grabo"; exit 1; }
 
 NS=${NS:-/robot}
 BASE=${BASE:-$HOME/bolsas}
@@ -40,6 +43,8 @@ ETIQUETA=${1:-}
 
 DIR="$BASE/$(date +%Y%m%d_%H%M%S)_$ETIQUETA"
 mkdir -p "$DIR"
+LIBRE=$(df -Pm "$DIR" | awk 'NR==2{print $4}')
+[ "${LIBRE:-0}" -ge 2000 ] || echo "AVISO: sólo ${LIBRE:-?} MB libres en $BASE"
 CAB="$DIR/cabecera.txt"
 
 say() { echo "$*" | tee -a "$CAB"; }
@@ -57,11 +62,23 @@ say "--- nodos vivos ---"
 timeout 15 ros2 node list 2>/dev/null | sed 's/^/    /' | tee -a "$CAB" >/dev/null
 
 # --- 2 · los parámetros EFECTIVOS, no los del fichero ----------------------
+FALTA=""
 for N in behavior_server local_costmap/local_costmap global_costmap/global_costmap controller_server planner_server amcl; do
     F="$DIR/param_$(echo "$N" | tr '/' '_').yaml"
-    timeout 20 ros2 param dump "$NS/$N" > "$F" 2>/dev/null && say "param  $N -> $(basename "$F") ($(wc -l < "$F") líneas)" \
-        || say "param  $N -> NO CONTESTA"
+    if timeout 20 ros2 param dump "$NS/$N" > "$F" 2>/dev/null && [ -s "$F" ]; then
+        say "param  $N -> $(basename "$F") ($(wc -l < "$F") líneas)"
+    else
+        say "param  $N -> NO CONTESTA"
+        case $N in behavior_server|local_costmap/local_costmap) FALTA="$FALTA $N";; esac
+    fi
 done
+# Sin estos dos no hay reconstrucción: fijan huella, padding, resolución y
+# simulate_ahead_time. Se para aquí en vez de grabar una bolsa que no servirá.
+if [ -n "$FALTA" ] && [ "${FORZAR:-0}" != 1 ]; then
+    echo "NO GRABO: no contestan$FALTA. Repite (a veces es el descubrimiento DDS),"
+    echo "o graba sin ellos sabiendo que la bolsa no reconstruye:  FORZAR=1 bash $0 $ETIQUETA"
+    exit 1
+fi
 
 # --- 3 · quién publica y con qué QoS ---------------------------------------
 # Importa para la reconstrucción y para la propia grabación: un topic
@@ -82,9 +99,9 @@ for P in nav2_behaviors nav2_costmap_2d nav2_controller; do
 done
 
 # --- 5 · la grabación -------------------------------------------------------
-# costmap_raw, published_footprint y tf_static son transient_local: sin el
-# override, `ros2 bag record` los abre como volátiles y se pierde el mensaje
-# latcheado, que es justo el que hace falta para el primer tick.
+# costmap_raw y tf_static son transient_local (medido en el banco el 22-sep):
+# sin el override, `ros2 bag record` puede abrirlos como volátiles y perder el
+# mensaje latcheado, que es justo el que hace falta para el primer tick.
 cat > "$DIR/qos.yaml" <<'YAML'
 /tf_static:
   reliability: reliable
@@ -92,15 +109,15 @@ cat > "$DIR/qos.yaml" <<'YAML'
   history: keep_last
   depth: 100
 YAML
-for T in local_costmap/costmap_raw local_costmap/published_footprint; do
-    cat >> "$DIR/qos.yaml" <<YAML
-$NS/$T:
+# published_footprint NO va aquí: su publicador es VOLÁTIL, y pedirle
+# transient_local lo deja incompatible y graba 0 mensajes (banco, 22-sep).
+cat >> "$DIR/qos.yaml" <<YAML
+$NS/local_costmap/costmap_raw:
   reliability: reliable
   durability: transient_local
   history: keep_last
   depth: 1
 YAML
-done
 
 TOPICS=(
   "$NS/local_costmap/costmap_raw"            # el costmap que el comprobador consulta
@@ -120,10 +137,21 @@ cd "$DIR" && exec ros2 bag record -o bolsa --qos-profile-overrides-path qos.yaml
 SH
 setsid nohup bash "$DIR/arranca.sh" > "$DIR/bag.log" 2>&1 < /dev/null &
 echo $! > "$PIDF"
-sleep 4
-if kill -0 "$(cat "$PIDF")" 2>/dev/null; then
-    echo "grabando (pid $(cat "$PIDF")) · para con:  bash $0 para"
-    echo "  $DIR"
-else
+sleep 6
+if ! kill -0 "$(cat "$PIDF")" 2>/dev/null; then
     echo "LA GRABACIÓN NO ARRANCÓ. Mira $DIR/bag.log"; rm -f "$PIDF"; exit 1
 fi
+# Que el proceso viva no dice que grabe lo que hace falta: rosbag2 sólo se
+# suscribe a lo que ya ha descubierto. Se mira topic a topic en su propio log.
+N_OK=0
+for T in "${TOPICS[@]}"; do
+    if grep -q "Subscribed to topic '$T'" "$DIR/bag.log"; then N_OK=$((N_OK+1))
+    else case $T in */costmap_raw|*/published_footprint|/tf) echo "  AVISO: aún sin suscribir $T (imprescindible)";;
+                    *) echo "  aún sin suscribir $T";; esac
+    fi
+done
+say "suscritos $N_OK de ${#TOPICS[@]} a los 6 s"
+# Suscrito no es recibiendo: con la QoS cruzada rosbag2 se suscribe y graba 0.
+grep -o "topic '[^']*', offering incompatible QoS" "$DIR/bag.log" | sort -u | sed 's/^/  AVISO: QoS INCOMPATIBLE, ese topic graba 0 · /'
+echo "grabando (pid $(cat "$PIDF")) · para con:  bash $0 para"
+echo "  $DIR"

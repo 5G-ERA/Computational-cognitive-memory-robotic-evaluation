@@ -1,0 +1,84 @@
+# Fichas de capacidad del Summit XL (v5.4 §3, §7 y §11; respuestas de Renxi del 30-sep). Versión 0.2, 3-oct-2026 (la 0.1 es del 2-oct).
+# El estado de disponibilidad es el de HOY, con su criterio: AVAILABLE sólo si existe en el robot, deja
+# evidencia verificable por máquina, cumple su contrato, pasa regresión, validador y puerta de seguridad.
+# Ninguna lo cumple todavía. Sin la decisión de cruzar dentro de ninguna (Renxi, 30-sep).
+version: "0.2"
+fecha: "2026-10-03"
+habilidades:
+  constrained_traversal:
+    proposito: "avanzar por el pasillo de la puerta hasta el lado opuesto"
+    realizador: "Nav2 (planificador local TEB, configuración real del robot)"
+    observaciones_requeridas: ["pose", "barrido del láser"]
+    precondiciones: ["localización activa", "seta libre"]
+    consecuencia_esperada: "estado cruzado"
+    limitaciones: ["Collision Ahead del behavior_server en la puerta (19-sep)", "TEB infactible junto a B"]
+    parametros: {max_speed_mps: {tipo: float, min: 0.0, max: 0.30}}
+    meta_roles: [progress]
+    autoridad: "operador presente"
+    seguridad: "parada por seta e independiente del controlador"
+    disponibilidad: PARTIALLY_AVAILABLE
+  guided_doorway_traversal:
+    proposito: "cruzar el vano centrándose en su eje visto en el láser, despacio; sin decidir si se cruza"
+    realizador: "ccm/habilidad_cruce.py (la rutina de cruza_vano.py sin sus paradas, 3-oct)"
+    observaciones_requeridas: ["barrido del láser", "odometría"]
+    precondiciones: ["vano visible a más de 0,6 m en los primeros 6 s (si no, SIN_VANO)"]
+    consecuencia_esperada: "recorre `metros` por el eje del vano"
+    limitaciones: ["no esquiva: obstáculos y holgura los vigila la capa de seguridad común", "sin AMCL ni mapa: sólo láser y odometría"]
+    parametros: {max_speed_mps: {tipo: float, min: 0.01, max: 0.10}, metros: {tipo: float, min: 0.5, max: 2.0}}
+    meta_roles: [progress]
+    autoridad: "operador presente"
+    seguridad: "seguridad_comun.py (OBSTACULO, SIN_HOLGURA) y seta"
+    disponibilidad: REQUIRES_VALIDATION
+  protective_stop:
+    proposito: "parar y quedarse en un estado estable"
+    realizador: "cancelar el objetivo de Nav2 y velocidad cero por el multiplexor"
+    observaciones_requeridas: []
+    precondiciones: []
+    consecuencia_esperada: "robot parado, sin progreso"
+    limitaciones: ["la base frena a 0,5 rad/s² en giro"]
+    parametros: {}
+    meta_roles: [protect]
+    autoridad: "ninguna"
+    seguridad: "-"
+    disponibilidad: PARTIALLY_AVAILABLE
+  controlled_retreat:
+    proposito: "volver a una fase anterior marcha atrás"
+    realizador: "BackUp del behavior_server de Nav2"
+    observaciones_requeridas: ["barrido trasero"]
+    precondiciones: ["holgura trasera"]
+    consecuencia_esperada: "fase anterior recuperable"
+    limitaciones: ["sin validar en la puerta"]
+    parametros: {distancia_m: {tipo: float, min: 0.05, max: 0.50}, max_speed_mps: {tipo: float, min: 0.0, max: 0.10}}
+    meta_roles: [recover]
+    autoridad: "operador presente"
+    seguridad: "parada por seta"
+    disponibilidad: PARTIALLY_AVAILABLE
+  observation_repositioning:
+    proposito: "moverse a una pose desde la que la puerta se observa mejor"
+    realizador: "ninguno implementado"
+    parametros: {}
+    meta_roles: [observe]
+    disponibilidad: UNAVAILABLE
+  alternative_route:
+    proposito: "rodear la puerta por otra ruta"
+    realizador: "no hay ruta alternativa autorizada en el laboratorio"
+    parametros: {}
+    meta_roles: [recover]
+    disponibilidad: UNAVAILABLE
+evidencia:
+  doorway_geometry:     {realizador: "puerta_en_mapa.py sobre el mapa; en vivo, evidencia_vano.detecta_vano", disponibilidad: REQUIRES_VALIDATION}
+  pose_status:          {realizador: "AMCL + tf, sigma xy publicada", disponibilidad: PARTIALLY_AVAILABLE}
+  clearance_all_around: {realizador: "geometria.holgura_todas_direcciones", disponibilidad: REQUIRES_VALIDATION}
+  swept_path_clearance: {realizador: "evidencia_vano.holgura_barrido (huella barrida por el eje del vano, 3-oct)", disponibilidad: REQUIRES_VALIDATION}
+  side_body_clearance:  {realizador: "evidencia_vano.holgura_lado (la de cruza_vano.py)", disponibilidad: REQUIRES_VALIDATION}
+  crossing_phase:       {realizador: "geometria.fase_cruce, umbrales v0", disponibilidad: REQUIRES_VALIDATION}
+  navigation_evidence_status: {realizador: "ninguno implementado", disponibilidad: UNAVAILABLE}
+contratos:
+  inflation_validity: "contrato de configuración congelado (Renxi, 30-sep): huella ±0,361 × ±0,3065 m, padding 0,02, inflado del costmap del 18-sep"
+fuera_de_alcance:
+  wheel_slip: "sólo si el piloto muestra que cambia la factibilidad (Renxi, 30-sep)"
+seguridad_comun:
+  realizador: "ccm/seguridad_comun.py: OBSTACULO (≥5 retornos frontales en 2 barridos) y SIN_HOLGURA (<15 mm en 2 barridos), los umbrales de cruza_vano.py"
+  igual_para: [C1, C2, C3]
+  registra: "cada intervención (SMGD exige NoSafetyShieldRescue)"
+  pendiente: "hoy en el mismo proceso que la habilidad; independencia de verdad (otro proceso, seta por hardware) en el robot"

@@ -1,0 +1,31 @@
+# Configuración por encarnación para bolsa_a_fronteras.py. 2-oct-2026.
+# Las puertas salen de puerta_en_mapa.py sobre el mapa de cada robot (sin usar ninguna corrida).
+summit:
+  embodiment: "Summit XL"
+  marco_mapa: robot_map
+  marco_centro: robot_base_footprint
+  scan: /robot/top_laser/scan
+  amcl: /robot/amcl_pose
+  # Huella del costmap local (param_local_costmap.yaml del 18-sep): ±0,361 × ±0,3065 m alrededor del centro.
+  huella: [-0.361, 0.361, -0.3065, 0.3065]
+  puerta:   # mapa rbk_2026_09_17_16_23_20 remuestreado a 25 mm (gpuedge ~/summit_sim2d/mapa_fino/mapa_25mm.yaml)
+    cx: 1.779
+    cy: -4.217
+    eje_deg: -96.6      # de A hacia B; el eje de las marcas vano_antes → vano_despues
+    s_entrada: 0.10
+    s_salida: 0.25
+    ancho_min_m: 0.65   # en el mapa; la cinta dice 0,742 (el barrido engorda las jambas)
+waffle:
+  embodiment: "TurtleBot3 Waffle"
+  marco_mapa: map
+  marco_centro: base_scan   # centro del chasis = láser, 0,064 m por detrás del eje (URDF; sesión del Waffle)
+  scan: /scan
+  amcl: /amcl_pose
+  huella: [-0.133, 0.133, -0.153, 0.153]
+  puerta:   # gpuedge ~/tb3_slam/lab.yaml; centro de puerta.yaml (1-oct), eje buscado en el mapa
+    cx: 0.589
+    cy: -6.003
+    eje_deg: -111.0
+    s_entrada: 0.0
+    s_salida: 0.05
+    ancho_min_m: 0.69

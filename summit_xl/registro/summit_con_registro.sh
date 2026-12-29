@@ -7,6 +7,8 @@
 #
 # DESTINO es un nombre de ~/ab/marcas.txt. BRAZO es la etiqueta de la condicion (va a la columna 'arm').
 # El registro es pasivo: si muere o no arranca, la travesia sigue igual. Deja la run en ~/dataset/.
+# ROS se carga aquí y no se da por hecho: por ssh sin shell interactiva no hay .bashrc y rclpy no existe (22-sep).
+source /opt/ros/humble/setup.bash 2>/dev/null
 export ROS_DOMAIN_ID=${ROS_DOMAIN_ID:-39} RMW_IMPLEMENTATION=${RMW_IMPLEMENTATION:-rmw_cyclonedds_cpp}
 DEST=$1; BRAZO=$2; shift 2; [ "$1" = "--" ] && shift
 [ -n "$DEST" ] && [ -n "$BRAZO" ] && [ $# -gt 0 ] || { sed -n '2,9p' "$0"; exit 2; }
