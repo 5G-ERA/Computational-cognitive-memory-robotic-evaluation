@@ -1,0 +1,31 @@
+/robot/velocity_smoother:
+  ros__parameters:
+    /bond_disable_heartbeat_timeout: true
+    deadband_velocity:
+    - 0.0
+    - 0.0
+    - 0.0
+    feedback: OPEN_LOOP
+    max_accel:
+    - 0.5
+    - 0.0
+    - 1.0
+    max_decel:
+    - -0.5
+    - 0.0
+    - -1.0
+    max_velocity:
+    - 0.25
+    - 0.0
+    - 0.6
+    min_velocity:
+    - -0.25
+    - 0.0
+    - -0.6
+    odom_duration: 0.1
+    odom_topic: /robot/robotnik_base_control/odom
+    scale_velocities: false
+    smoothing_frequency: 20.0
+    use_sim_time: false
+    velocity_timeout: 0.2
+

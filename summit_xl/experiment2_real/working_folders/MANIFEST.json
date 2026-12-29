@@ -1,0 +1,250 @@
+{
+ "note": "Each file is a copy of the file that was in the working folder on 29 December 2026; sha256 is of the file published here. Files with original_sha256 had local-network addresses replaced by <lan-ip>; otherwise the copy is byte for byte. Identical files are stored once; same_file_also_at lists the other places the same file was.",
+ "files": [
+  {
+   "path": "summit-real-backlog-2026-12-10/cotas/cotas.py",
+   "sha256": "4a582c81f7e6c4d8041937d675c5a5875247234ed9a67b1a54dd02db34a1ecda",
+   "origin": "working folder: summit-real-backlog-2026-12-10/cotas/cotas.py"
+  },
+  {
+   "path": "summit-real-backlog-2026-12-10/recuento_b/rc.py",
+   "sha256": "06aca36bbdc2925725404e21bc7944c022c8df7bc4825c85315d90beb491c6c0",
+   "origin": "working folder: summit-real-backlog-2026-12-10/recuento_b/rc.py"
+  },
+  {
+   "path": "summit-real-b1-2026-12-11/rviz_renxi/cuenta1_muestra.py",
+   "sha256": "41dbbb3d90fc4b53606ca17b0930a334bcf29376b2dc69601e415bef3a81a7f7",
+   "origin": "working folder: summit-real-b1-2026-12-11/rviz_renxi/cuenta1_muestra.py"
+  },
+  {
+   "path": "summit-real-b1-2026-12-11/rviz_renxi/graba_muestra.py",
+   "sha256": "44fba0988681734021dd2a13c586e73e74317490dd84f9e556c4eee144203760",
+   "origin": "working folder: summit-real-b1-2026-12-11/rviz_renxi/graba_muestra.py"
+  },
+  {
+   "path": "summit-real-b1-2026-12-11/rviz_renxi/mide_localizacion.py",
+   "sha256": "fe6137a761ae1f79cb255872deecbf778bd3ddae9987cc7bc5f68b7946e0e58f",
+   "origin": "working folder: summit-real-b1-2026-12-11/rviz_renxi/mide_localizacion.py"
+  },
+  {
+   "path": "summit-real-b1-2026-12-11/rviz_renxi/modo_foto_robot.sh",
+   "sha256": "fa565d469030ef0c79ea6e058a3892ada54b6301cf88a9afc9ec40b403b41834",
+   "origin": "working folder: summit-real-b1-2026-12-11/rviz_renxi/modo_foto_robot.sh"
+  },
+  {
+   "path": "summit-real-b1-2026-12-11/rviz_renxi/puente_estacion.py",
+   "sha256": "41a991e58daa07a6b2f26727b15c538b107c6870e80f55d6485398a4c11ceb77",
+   "origin": "working folder: summit-real-b1-2026-12-11/rviz_renxi/puente_estacion.py"
+  },
+  {
+   "path": "summit-real-b1-2026-12-11/rviz_renxi/puente_rviz_robot.py",
+   "sha256": "c4f803d33bc3b8d0b1b6f9c359fd4a3d7826c22b0e5ab763221195a22cba3c64",
+   "origin": "working folder: summit-real-b1-2026-12-11/rviz_renxi/puente_rviz_robot.py"
+  },
+  {
+   "path": "summit-real-b1-2026-12-11/rviz_renxi/robot_amcl_params.sh",
+   "sha256": "2c90bdf872fc8744d385fbccd35cbba0ac3ea8ec23228eca5c1f320bdb158700",
+   "origin": "working folder: summit-real-b1-2026-12-11/rviz_renxi/robot_amcl_params.sh"
+  },
+  {
+   "path": "summit-real-b1-2026-12-11/rviz_renxi/robot_laser.sh",
+   "sha256": "03492b7b28bfd0cc7487bd2b52f0ba8dda51c849308e0a12fe0c513309de1ea6",
+   "origin": "working folder: summit-real-b1-2026-12-11/rviz_renxi/robot_laser.sh"
+  },
+  {
+   "path": "summit-real-b1-2026-12-11/rviz_renxi/robot_laser2.sh",
+   "sha256": "76663ee751ab9ae265ac148a0932d521fbaf9f1153b5c68bfa5c9ce652627318",
+   "origin": "working folder: summit-real-b1-2026-12-11/rviz_renxi/robot_laser2.sh"
+  },
+  {
+   "path": "summit-real-b1-2026-12-11/rviz_renxi/robot_laser3.sh",
+   "sha256": "19808a8128cb091abb02891f08e2679b4d345e1423201e7d91506aa31b15b963",
+   "origin": "working folder: summit-real-b1-2026-12-11/rviz_renxi/robot_laser3.sh"
+  },
+  {
+   "path": "summit-real-b1-2026-12-11/rviz_renxi/robot_pad.sh",
+   "sha256": "389a3cfa2ad08d6227f128dbf9a6c4ba17b9fa140b4d774e8e541d20b15add88",
+   "origin": "working folder: summit-real-b1-2026-12-11/rviz_renxi/robot_pad.sh"
+  },
+  {
+   "path": "summit-real-b1-2026-12-11/rviz_renxi/robot_teleop_mira.sh",
+   "sha256": "cb8ce03283b46f8e550cd37c0b2d4d2387ed9775a19fd354dc7451f22619227b",
+   "origin": "working folder: summit-real-b1-2026-12-11/rviz_renxi/robot_teleop_mira.sh"
+  },
+  {
+   "path": "summit-real-b1-2026-12-11/rviz_renxi/robot_tras_reloj.sh",
+   "sha256": "80b6d9eff5a2abe6ff6a11445264af888b577b5b74dc7a23bec8dc98f5ce25b5",
+   "origin": "working folder: summit-real-b1-2026-12-11/rviz_renxi/robot_tras_reloj.sh"
+  },
+  {
+   "path": "summit-real-b1-2026-12-11/rviz_renxi/rviz_renxi.sh",
+   "sha256": "2a2d25110820d22af7b41fb64908f40e502e334380ca1c3eb86543e95b023a73",
+   "origin": "working folder: summit-real-b1-2026-12-11/rviz_renxi/rviz_renxi.sh"
+  },
+  {
+   "path": "summit-real-b1-2026-12-11/rviz_renxi/summit_listo_gpuedge.sh",
+   "sha256": "a1c31a65667be9fa7d7a0411e6b363b948eac385146a3dd19f00c35051891395",
+   "origin": "working folder: summit-real-b1-2026-12-11/rviz_renxi/summit_listo_gpuedge.sh"
+  },
+  {
+   "path": "summit-real-b1-2026-12-11/rviz_renxi/segundo_recuento_b/recuento_b.py",
+   "sha256": "5831f9e590a87f849b98dfe91d5c61fad5ecb05bf22db196e10b6520d3710c8b",
+   "origin": "working folder: summit-real-b1-2026-12-11/rviz_renxi/segundo_recuento_b/recuento_b.py"
+  },
+  {
+   "path": "summit-real-b1-2026-12-11/kit/parchea_b1.py",
+   "sha256": "b737362a0d3b5a288f7bd0501c6eebe0e99e3d9ed3e3e5f461ed31ed57bb6b49",
+   "origin": "working folder: summit-real-b1-2026-12-11/kit/parchea_b1.py"
+  },
+  {
+   "path": "summit-real-b1-2026-12-11/kit/prueba_b1.sh",
+   "sha256": "85fa8543ed5493c63fbf4255eb07442874dbdc3276ac7fe16a8f42ab41da2403",
+   "origin": "working folder: summit-real-b1-2026-12-11/kit/prueba_b1.sh"
+  },
+  {
+   "path": "summit-real-b1-2026-12-11/lectura_localizacion/robot_lee.sh",
+   "sha256": "bc009fe68308dad893454594a2a06d353b425148ea0d7b3b27fded9fef2598b3",
+   "origin": "working folder: summit-real-b1-2026-12-11/lectura_localizacion/robot_lee.sh"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/sesion/record_gen.py",
+   "sha256": "224c39e43200715f64b6cae612807a6cd625230accc9cb4d73fa7f9dd9e53865",
+   "origin": "working folder: exp2-real-session-2026-12-17/sesion/record_gen.py"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/sesion/renxi_gen.py",
+   "sha256": "402e3f6ae55e2512f1c8051ac7dab7232632bc5d2073ff3a76b6c7f124a44d51",
+   "origin": "working folder: exp2-real-session-2026-12-17/sesion/renxi_gen.py"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/sesion/summit_decide.sh",
+   "sha256": "13a6e6534826380af639c7916d2a4ec05b03e770a7119ed1dfd114c175110dbc",
+   "origin": "working folder: exp2-real-session-2026-12-17/sesion/summit_decide.sh"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/sesion/summit_una.sh",
+   "sha256": "14556085cabb5dae119ad94c031e8607ac9189cb64d66c4fa38d304515cdedbb",
+   "origin": "working folder: exp2-real-session-2026-12-17/sesion/summit_una.sh"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/analisis_summit/compara_params.py",
+   "sha256": "85f3b1e67a1c84b4e3a22c059781ebfa1bc6e093adf226bf6714202b292b01db",
+   "origin": "working folder: exp2-real-session-2026-12-17/analisis_summit/compara_params.py"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/analisis_summit/gemelo_en_estados_reales.py",
+   "sha256": "5bf50e323a1cef474e7d729830b5adcf7ecb34b9af77d1e4b6c19634a6abb668",
+   "origin": "working folder: exp2-real-session-2026-12-17/analisis_summit/gemelo_en_estados_reales.py"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/analisis_summit/hist_nav2.py",
+   "sha256": "2bdeef1eb3d9e70aa71d3437a54e79f7b3a46ef0385cf756e3d17d1b3be4e0f8",
+   "origin": "working folder: exp2-real-session-2026-12-17/analisis_summit/hist_nav2.py"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/analisis_summit/por_travesia_nav2.py",
+   "sha256": "0a72c8770544eca52baf7d941e435f3df94e2e342c051d9f210244f1e526660e",
+   "origin": "working folder: exp2-real-session-2026-12-17/analisis_summit/por_travesia_nav2.py"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/analisis_summit/ritmo.py",
+   "sha256": "79b056befb1d71fac80e3cbe7a5c85b55224509262f16ecf52bec31d649562bc",
+   "origin": "working folder: exp2-real-session-2026-12-17/analisis_summit/ritmo.py"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/analisis_summit/saltos_pose.py",
+   "sha256": "fce1373b4bd183fa8c0585df1d9604f627bda1cb7d92a93479ed72f83ef0af56",
+   "origin": "working folder: exp2-real-session-2026-12-17/analisis_summit/saltos_pose.py"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/analisis_summit/secuencias.py",
+   "sha256": "6e33a33a26d5b8a0fa79d1d623def70877c0b94f9fc6a2cc6790426d9565d14b",
+   "origin": "working folder: exp2-real-session-2026-12-17/analisis_summit/secuencias.py"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/analisis_summit/tiempos.py",
+   "sha256": "3c6873653d66c7d4e995020a2048747a6bf0b1158ff2dee1e8540996bfc41fa5",
+   "origin": "working folder: exp2-real-session-2026-12-17/analisis_summit/tiempos.py"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/recuento_b/recuento_b.py",
+   "sha256": "3508deb2918d03f6323cf891bdf22fcb765c8451d2d454e56865e474a3e93ef7",
+   "origin": "working folder: exp2-real-session-2026-12-17/recuento_b/recuento_b.py"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/cuentas/regla_hueco.py",
+   "sha256": "4557a0e3cfbe483d7e539d5f411bcac8bed92b87496ae573a43e20a3a48a6b35",
+   "origin": "working folder: exp2-real-session-2026-12-17/cuentas/regla_hueco.py"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/gate/gate_check.sh",
+   "sha256": "87a6a6bf3d8978a840d9c9f2b5a3d652d07621eae8fd90287526433ea2d9c1ba",
+   "origin": "working folder: exp2-real-session-2026-12-17/gate/gate_check.sh"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/gate/motivo_summit_brazo.py",
+   "sha256": "aa218ee01190bbe1ba54921dd20fc097cf75ec77b614444f42aee74348b071d2",
+   "origin": "working folder: exp2-real-session-2026-12-17/gate/motivo_summit_brazo.py"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/gate/objetivo_summit.py",
+   "sha256": "be7f5be41821f1999f172a2b19db0169e36cb21547a13a70c6047f58c77914ed",
+   "origin": "working folder: exp2-real-session-2026-12-17/gate/objetivo_summit.py"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/gate/objetivo_summit_diag.py",
+   "sha256": "a2f8fa23c17a452379255bffed24fcd220e541c32a19199f26abf524112a2a04",
+   "origin": "working folder: exp2-real-session-2026-12-17/gate/objetivo_summit_diag.py"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/gate/objetivo_summit_opciones.py",
+   "sha256": "e267d144c4e8178dc44af0cb44b850a1ef47832d85f4009302a16d608fba56da",
+   "origin": "working folder: exp2-real-session-2026-12-17/gate/objetivo_summit_opciones.py"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/gate/puerta_g1_brazo.py",
+   "sha256": "26133e9381001e1efa0e3b425f2f0cc594221ef628b73ec39d744465cc49ae5d",
+   "origin": "working folder: exp2-real-session-2026-12-17/gate/puerta_g1_brazo.py"
+  },
+  {
+   "path": "exp2-real-session-2026-12-17/gate/puerta_summit_brazo.py",
+   "sha256": "4af630b5d312bec5da0e71875f0930319dc90c98487a1d5203a6cd4b7cf4307b",
+   "origin": "working folder: exp2-real-session-2026-12-17/gate/puerta_summit_brazo.py"
+  },
+  {
+   "path": "exp2-real-cli-opus-2026-12-21/cliente_opus.py",
+   "sha256": "e5c71cfe605c183eaf5cf62d5f8e6e38582769b2a42b88f68e6e117dfaf680e2",
+   "origin": "working folder: exp2-real-cli-opus-2026-12-21/cliente_opus.py"
+  },
+  {
+   "path": "exp2-real-cli-opus-2026-12-21/config_luna.py",
+   "sha256": "7c7eb269e82476153ed8ee1b2463339f7215394dae88f9e7850169991137171b",
+   "origin": "working folder: exp2-real-cli-opus-2026-12-21/config_luna.py"
+  },
+  {
+   "path": "exp2-real-cli-opus-2026-12-21/sonda_luna.py",
+   "sha256": "9ec16941ae01ab287a9efa08058f7396d4c2a07028e1965b6744a617769c771c",
+   "origin": "working folder: exp2-real-cli-opus-2026-12-21/sonda_luna.py"
+  },
+  {
+   "path": "exp2-real-cli-opus-2026-12-21/sonda_luna.sh",
+   "sha256": "8557da4f382d92e7b798c6588b3ff3e79474267cf4e1e67e5eed15431dce2162",
+   "origin": "working folder: exp2-real-cli-opus-2026-12-21/sonda_luna.sh"
+  },
+  {
+   "path": "exp2-real-cli-opus-2026-12-21/sonda_opus.py",
+   "sha256": "ebddc71ddee958d7f115bf01366e9a02fe7ba9ffa9f48c3b9e365abe6fcd3a9f",
+   "origin": "working folder: exp2-real-cli-opus-2026-12-21/sonda_opus.py"
+  },
+  {
+   "path": "exp2-real-cli-opus-2026-12-21/sonda_opus.sh",
+   "sha256": "180229f6ad44fb25bec8cc8aed88c955b9c615012ee9d66ea8196b81a968ec4a",
+   "origin": "working folder: exp2-real-cli-opus-2026-12-21/sonda_opus.sh"
+  },
+  {
+   "path": "exp2-real-cli-opus-2026-12-21/pruebas/prueba_guarda_cliente.py",
+   "sha256": "bf8b062ce06c8a9ad6fc07192c96cf880b0c428b21e5541a35876da58b598006",
+   "origin": "working folder: exp2-real-cli-opus-2026-12-21/pruebas/prueba_guarda_cliente.py"
+  }
+ ]
+}

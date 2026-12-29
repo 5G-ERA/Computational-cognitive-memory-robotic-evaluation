@@ -357,6 +357,7 @@ push to `main`.
 | [`experiment2_current/`](experiment2_current/) | The design of 10 November 2026 and the physical Summit XL frozen records acquired under it |
 | [`summit_xl/`](summit_xl/) | Summit XL instrumentation, controllers, 2D bench and pilot sessions |
 | [`summit_xl/experiment2_real/`](summit_xl/experiment2_real/) | Code that ran the physical Summit XL episodes of Experiment 2: kit with both crossing algorithms, Kalman filter with laser odometry, session conductor, declarations |
+| [`summit_xl/experiment2_sim/`](summit_xl/experiment2_sim/) | Code that ran the simulated Summit XL branch of Experiment 2: baseline navigation, event recording, runs through the relays, test of the releases, recounts, bounds |
 | [`g1/experiment2/`](g1/experiment2/) | Code that ran the Unitree G1 branch of Experiment 2, simulated and physical: twin start-up and package, runtime, relays, batches and tests, recounts, physical-G1 sessions |
 | [`src/`](src/) | The G1 stack and the evaluation runtime of the first design: navigation, staging, certificates, C1–C4 conditions, role resolver |
 | [`analysis/`](analysis/) | Scorers, negative controls, variance and realism batteries of the first design |

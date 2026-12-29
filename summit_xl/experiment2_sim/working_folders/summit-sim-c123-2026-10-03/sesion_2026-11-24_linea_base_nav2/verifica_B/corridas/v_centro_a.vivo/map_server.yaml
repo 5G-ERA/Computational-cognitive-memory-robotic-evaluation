@@ -1,0 +1,8 @@
+/robot/map_server:
+  ros__parameters:
+    /bond_disable_heartbeat_timeout: true
+    frame_id: robot_map
+    topic_name: map
+    use_sim_time: false
+    yaml_filename: /home/ros/summit_sesiones/prep_20261124_ajuste/verB_1/mapa_robot/rbk_2026_09_17_16_23_20.yaml
+
