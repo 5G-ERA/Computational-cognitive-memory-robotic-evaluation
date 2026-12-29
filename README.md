@@ -135,6 +135,15 @@ flowchart LR
 - **Twins.** The Summit XL twin is a 2D kinematic simulation that runs Nav2 and
   AMCL on a map built from the robot's laser data. The G1 twin, in Gazebo, places
   the robot at a requested pose rather than walking it there.
+- **Two ways through the door on the Summit XL.** The Summit carries two
+  navigation algorithms for the crossing: Nav2 (ROS 2, with the map and AMCL),
+  and a laser-guided door crossing written for this project by Claude
+  ([`cruza_vano.py`](summit_xl/controlador/cruza_vano.py)), which finds the
+  doorway in the laser scan and steers along its axis without the map or AMCL.
+  In the kit's laser mode, Nav2 drives the robot to the stop in front of the door
+  and the kit then hands over to the laser crossing automatically. The scored
+  traverses on the physical Summit XL crossed with Nav2 alone, as decided on
+  23 November 2026: basic Nav2, with nothing that optimises the door crossing.
 - **Releases.** v1.0 was set by people, from a TurtleBot3. v1.1
   was built by each model through the gate, and adds a role that prepares the
   robot's position before crossing. v2.0 was released by people, after the
