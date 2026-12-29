@@ -1,0 +1,37 @@
+# Reparto de los datos para el Experimento 2 (protocolo v5.4, §20). Fijado el 2-oct-2026, ANTES de cualquier
+# desarrollo de C2/C3, por sesiones enteras y sin mirar desenlaces para decidirlo.
+# Regla: nada de lo que existe hoy puede ser confirmación. La confirmación es posterior a la congelación y
+# sale de corridas nuevas. Lo que entra en desarrollo no se reutiliza en validación ni en confirmación.
+version: 1
+fijado: "2026-10-02"
+summit:
+  desarrollo:
+    - sesion: "2026-09-18"
+      que: "3 rectas de Nav2 hacia la puerta (1 cruza)"
+      evidencia: "registros de texto (repo summit_xl/datos/2026-09-18), sin bolsa ni barrido"
+      fronteras: "no reconstruibles: no hay holgura ni fase en el instante de decidir"
+    - sesion: "2026-09-22"
+      episodios: ["recto_1", "recto_2", "base_1"]
+      que: "Nav2 hacia la puerta, con bolsa (láser, tf, huella, AMCL, /rosout)"
+      fronteras: "reconstruidas con bolsa_a_fronteras.py el 2-oct"
+  validacion: []        # vacía: se llena con corridas nuevas
+  confirmacion: []      # sólo corridas posteriores a la congelación
+  excluido:
+    - sesion: "2026-09-22"
+      episodio: "NULO_costmap_fuera"
+      motivo: "intento nulo: costmap local con origen erróneo tras poner el reloj"
+    - sesion: "2026-09-22"
+      episodio: "QUIETO (2)"
+      motivo: "pruebas con el robot parado"
+    - sesion: "2026-09-18, 2026-09-22 y 2026-09-26"
+      episodio: "cruces por holgura láser (cruza_vano.py)"
+      motivo: >-
+        respuesta de referencia: Renxi (26-sep) la dejó fuera de la colección porque sólo cruza cuando su propia
+        comprobación lo permite; la descomposición del 30-sep no readmite estas corridas (Astra, 2-oct)
+  gemelo: "fuera hasta que su puerta mida 0,742 m (hoy 1,13) y corra TEB como el robot (hoy DWB)"
+waffle:
+  papel: "encarnación de origen; la memoria es la regla de su Nav2 (c1_waffle.py), no se aprende de estos viajes"
+  verificacion_de_tuberia: ["2026-10-01 viaje 20261001_153221 (A->B)", "2026-10-01 viaje 20261001_153423 (B->A)"]
+  no_usado: "2026-09-26 A->B (sin bolsa en el formato de hoy)"
+g1:
+  decide: "la sesión del G1 (e702d4bd); aquí no se reparte"
