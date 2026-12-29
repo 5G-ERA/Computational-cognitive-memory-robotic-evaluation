@@ -1,0 +1,49 @@
+{
+ "aprobado": true,
+ "fuente": {
+  "ruta": "raw/phd/ccm-experimento2/Adrian_selector_dominio_d_hasta_082_ronda3_2026-12-03.md",
+  "sha256": "75a53aedcbe2615c936a0478da0649e385893e7a3ac9ab7ed4113bf8d1b4cad0",
+  "literal": "Subir d hasta 0,82 m (Recomendada)",
+  "que": "sólo el tope de d, de 0,7999 a 0,82 m (grave G-A de la recomprobación): caben la fila de calibración del G1 (d = 0,80) y el margen de la puerta (0,02 m)",
+  "quien": "Adrián, 3-dic-2026, en el selector de la sesión universitaria; transcrito a las 21:21:05 CET",
+  "raiz": "el vault (~/Documents/notion-wiki)"
+ },
+ "aprobaciones": [
+  {
+   "ruta": "raw/phd/ccm-experimento2/Adrian_selector_dominio_del_objetivo_y_semilla_ronda3_2026-12-03.md",
+   "sha256": "a45357151f0935f9fa46ba8621302de5130d40b921ec2e93cb0f80117faaf695",
+   "literal": "Aprobar ese dominio (Recomendada)",
+   "que": "el dominio del objetivo, con la región de rango_D2A_p99.json (d hasta 0,7999 m)",
+   "quien": "Adrián, 3-dic-2026, en el selector de la sesión universitaria; transcrito a las 16:09:05 CET"
+  },
+  {
+   "ruta": "raw/phd/ccm-experimento2/Adrian_selector_dominio_d_hasta_082_ronda3_2026-12-03.md",
+   "sha256": "75a53aedcbe2615c936a0478da0649e385893e7a3ac9ab7ed4113bf8d1b4cad0",
+   "literal": "Subir d hasta 0,82 m (Recomendada)",
+   "que": "sólo el tope de d, de 0,7999 a 0,82 m (grave G-A de la recomprobación): caben la fila de calibración del G1 (d = 0,80) y el margen de la puerta (0,02 m)",
+   "quien": "Adrián, 3-dic-2026, en el selector de la sesión universitaria; transcrito a las 21:21:05 CET"
+  }
+ ],
+ "region": {
+  "d": [
+   0.4765,
+   0.82
+  ],
+  "l": [
+   -0.1876,
+   0.1953
+  ],
+  "theta_deg": [
+   -17.62,
+   17.26
+  ]
+ },
+ "de": {
+  "fichero": "runtime/despliegue_r3/rango/rango_D2A_p99.json",
+  "sha256": "6134b7f63af66f456ea46b4c4af6b356e43087669d787f78fe0529689eb25a51",
+  "procedimiento": "rangos_desde_vista(pct=99) sobre D2-A: la región de la que salieron las condiciones de la ronda 2 y de la que salen las de la ronda 3 (su clave «th» es theta_deg, en grados)",
+  "cambio": "el tope de d pasa de 0,7999 (el de rango_D2A_p99.json) a 0,82 m por la segunda aprobación (75a53aed…); l y theta_deg siguen siendo los de rango_D2A_p99.json"
+ },
+ "texto": "ENTRADAS_ENMIENDA_DOMINIO.md, en la carpeta de la ronda: el texto en inglés de las capacidades del Summit XL y del Unitree G1 con este dominio, que va igual a C2 y a C3",
+ "nota": "Dominio común del objetivo de «Target» (G1 de la revisión del código; decisión 7 de la coordinación, 3-dic-2026). Una pose objetivo fuera de la región se rechaza y la frontera acaba en Abort, registrado: en C3, en la puerta (objetivo_fuera_de_dominio); en C2 y en C3, en la guarda común del runtime (fuera_de_dominio). Los bordes cuentan como dentro. Con «aprobado»: false, los lanzadores y el bucle se niegan a correr de verdad y los mensajes no llevan el dominio; aprobarlo es cambiar esa línea y rehacer el acta."
+}

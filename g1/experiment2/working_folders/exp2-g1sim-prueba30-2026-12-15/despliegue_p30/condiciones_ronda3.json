@@ -1,0 +1,403 @@
+{
+ "fase": "13c · prueba nueva del G1 simulado de 30 salidas (15-dic-2026): B1, C2 y C3, el arnés del 8-dic",
+ "conjunto": "ronda3",
+ "prueba": "p30",
+ "n": 30,
+ "semilla": 3570001671,
+ "semilla_de_donde": {
+  "selector": {
+   "ruta": "raw/phd/ccm-experimento2/Adrian_selector_semilla_prueba_de_30_del_G1_simulado_2026-12-15.md",
+   "raiz": "el vault (~/Documents/notion-wiki)",
+   "sha256": "f61d26c17fd7125b65273152b6cf538498af599f09276e2cf8e478460df6323d",
+   "literal": "si",
+   "correccion": {
+    "ruta": "raw/phd/ccm-experimento2/Adrian_selector_semilla_prueba_de_30_del_G1_simulado_CORRECCION_2026-12-15.md",
+    "sha256": "121a72e11d47ce3bb6b91402fdf3da93e108c451e9f513558353141f9cc5871f",
+    "que": "el número de la semilla estaba mal escrito a mano en el selector; la regla y el mensaje no cambian"
+   }
+  },
+  "mensaje_de_renxi": {
+   "ruta": "raw/phd/renxi/Renxi_via_Adrian_pre_crossing_role_refuse_cross_and_refuse_pre_crossing_counts_as_failure_2026-12-15.md",
+   "sha256": "d4c9e7079cadaceb152f32b0c82bec663a935f8ec0b3f1ed95ffab6e61b70630"
+  },
+  "regla": "int(los 8 primeros dígitos hexadecimales del sha256 del mensaje de Renxi, 16)"
+ },
+ "metodo": "hipercubo latino (una franja por condición en cada dimensión), el generador de la fase 10; el orden de las políticas se sortea aparte, cuando se sepa qué políticas hay",
+ "generador": {
+  "ruta": "/Users/adrianlendinezibanez/Documents/_agentes/exp2-g1-ronda2-2026-12-01/genera_condiciones.py",
+  "sha256": "6543ef99a865cbb0e25ced9e56dd5632ceb593c3392356c1004f2f0cbea769a8",
+  "comprobado": {
+   "reproduce_condiciones_ronda2_json": {
+    "fichero": "/Users/adrianlendinezibanez/Documents/_agentes/exp2-g1-ronda2-2026-12-01/prueba/condiciones_ronda2.json",
+    "sha256": "6dcd9146c77fa48f9a442440e03f1bb78182f719b465bab0021b9af73f3d2dce",
+    "semilla": 20261204,
+    "byte_a_byte": true
+   },
+   "reproduce_la_fase_10": "reproduce la fase 10 byte a byte: True",
+   "reproduce_las_24_del_3_dic": {
+    "fichero": "/Users/adrianlendinezibanez/Documents/_agentes/exp2-g1-ronda3-2026-12-03/maquinaria/runtime/despliegue_r3/condiciones_ronda3.json",
+    "sha256": "3d34995451ef8eb054e27f91deae1de7edf9568ea3f2bd20c9642f9be1659f5a",
+    "salida_del_generador_byte_a_byte": true,
+    "condiciones_y_orden_iguales": true
+   }
+  }
+ },
+ "region": {
+  "rango_probado": {
+   "d": [
+    0.4765,
+    0.7999
+   ],
+   "l": [
+    -0.1876,
+    0.1953
+   ],
+   "th": [
+    -17.62,
+    17.26
+   ]
+  },
+  "fichero": "rango/rango_D2A_p99.json",
+  "sha256": "6134b7f63af66f456ea46b4c4af6b356e43087669d787f78fe0529689eb25a51",
+  "nota": "th = theta_deg, en grados; la misma región del dominio del objetivo (comun/dominio_objetivo.json)"
+ },
+ "condiciones_de": {
+  "fichero": "condiciones/condiciones_p30_lhs.json",
+  "sha256": "ab394a7678f654261a789f40f2eee0885bce3237ea1b9e2ae18064bb0545122b",
+  "que": "la salida del generador tal cual (sin el orden de las políticas)"
+ },
+ "semilla_orden": 3570001678,
+ "metodo_orden": "rng = random.Random(3570001678) (semilla + 7); para cada condición, de C01 a C30 en el orden de condiciones_p30_lhs.json: o = ['B1', 'C2', 'C3']; rng.shuffle(o). Como el 3-dic",
+ "condiciones": [
+  {
+   "id": "C01",
+   "d": 0.604,
+   "l": -0.027,
+   "th": -8.7,
+   "orden": [
+    "C3",
+    "B1",
+    "C2"
+   ]
+  },
+  {
+   "id": "C02",
+   "d": 0.49,
+   "l": -0.018,
+   "th": 3.4,
+   "orden": [
+    "C2",
+    "B1",
+    "C3"
+   ]
+  },
+  {
+   "id": "C03",
+   "d": 0.526,
+   "l": -0.093,
+   "th": 7.4,
+   "orden": [
+    "B1",
+    "C3",
+    "C2"
+   ]
+  },
+  {
+   "id": "C04",
+   "d": 0.749,
+   "l": -0.159,
+   "th": -4.3,
+   "orden": [
+    "C2",
+    "B1",
+    "C3"
+   ]
+  },
+  {
+   "id": "C05",
+   "d": 0.583,
+   "l": 0.124,
+   "th": 12.1,
+   "orden": [
+    "B1",
+    "C3",
+    "C2"
+   ]
+  },
+  {
+   "id": "C06",
+   "d": 0.554,
+   "l": -0.108,
+   "th": -14.9,
+   "orden": [
+    "C3",
+    "B1",
+    "C2"
+   ]
+  },
+  {
+   "id": "C07",
+   "d": 0.769,
+   "l": -0.047,
+   "th": -16.8,
+   "orden": [
+    "C3",
+    "B1",
+    "C2"
+   ]
+  },
+  {
+   "id": "C08",
+   "d": 0.664,
+   "l": 0.017,
+   "th": -15.5,
+   "orden": [
+    "B1",
+    "C2",
+    "C3"
+   ]
+  },
+  {
+   "id": "C09",
+   "d": 0.74,
+   "l": 0.091,
+   "th": 13.9,
+   "orden": [
+    "C2",
+    "B1",
+    "C3"
+   ]
+  },
+  {
+   "id": "C10",
+   "d": 0.789,
+   "l": 0.119,
+   "th": -7.9,
+   "orden": [
+    "C2",
+    "C3",
+    "B1"
+   ]
+  },
+  {
+   "id": "C11",
+   "d": 0.518,
+   "l": -0.132,
+   "th": -1.2,
+   "orden": [
+    "B1",
+    "C3",
+    "C2"
+   ]
+  },
+  {
+   "id": "C12",
+   "d": 0.623,
+   "l": 0.05,
+   "th": 2.6,
+   "orden": [
+    "C2",
+    "B1",
+    "C3"
+   ]
+  },
+  {
+   "id": "C13",
+   "d": 0.485,
+   "l": -0.116,
+   "th": -14.1,
+   "orden": [
+    "C3",
+    "B1",
+    "C2"
+   ]
+  },
+  {
+   "id": "C14",
+   "d": 0.588,
+   "l": 0.011,
+   "th": -6.8,
+   "orden": [
+    "C2",
+    "C3",
+    "B1"
+   ]
+  },
+  {
+   "id": "C15",
+   "d": 0.697,
+   "l": 0.14,
+   "th": 9.9,
+   "orden": [
+    "C3",
+    "C2",
+    "B1"
+   ]
+  },
+  {
+   "id": "C16",
+   "d": 0.712,
+   "l": 0.03,
+   "th": 8.0,
+   "orden": [
+    "B1",
+    "C3",
+    "C2"
+   ]
+  },
+  {
+   "id": "C17",
+   "d": 0.646,
+   "l": -0.0,
+   "th": -2.9,
+   "orden": [
+    "C3",
+    "C2",
+    "B1"
+   ]
+  },
+  {
+   "id": "C18",
+   "d": 0.54,
+   "l": -0.164,
+   "th": -10.0,
+   "orden": [
+    "C2",
+    "C3",
+    "B1"
+   ]
+  },
+  {
+   "id": "C19",
+   "d": 0.8,
+   "l": 0.06,
+   "th": 1.8,
+   "orden": [
+    "C2",
+    "C3",
+    "B1"
+   ]
+  },
+  {
+   "id": "C20",
+   "d": 0.68,
+   "l": 0.105,
+   "th": 0.6,
+   "orden": [
+    "C2",
+    "B1",
+    "C3"
+   ]
+  },
+  {
+   "id": "C21",
+   "d": 0.767,
+   "l": -0.084,
+   "th": -2.4,
+   "orden": [
+    "B1",
+    "C2",
+    "C3"
+   ]
+  },
+  {
+   "id": "C22",
+   "d": 0.543,
+   "l": 0.161,
+   "th": 15.1,
+   "orden": [
+    "B1",
+    "C2",
+    "C3"
+   ]
+  },
+  {
+   "id": "C23",
+   "d": 0.566,
+   "l": -0.067,
+   "th": 11.1,
+   "orden": [
+    "C2",
+    "C3",
+    "B1"
+   ]
+  },
+  {
+   "id": "C24",
+   "d": 0.687,
+   "l": 0.076,
+   "th": 5.8,
+   "orden": [
+    "C2",
+    "B1",
+    "C3"
+   ]
+  },
+  {
+   "id": "C25",
+   "d": 0.633,
+   "l": 0.153,
+   "th": -11.7,
+   "orden": [
+    "C2",
+    "C3",
+    "B1"
+   ]
+  },
+  {
+   "id": "C26",
+   "d": 0.654,
+   "l": -0.058,
+   "th": 13.0,
+   "orden": [
+    "C2",
+    "C3",
+    "B1"
+   ]
+  },
+  {
+   "id": "C27",
+   "d": 0.507,
+   "l": 0.176,
+   "th": 4.9,
+   "orden": [
+    "C2",
+    "C3",
+    "B1"
+   ]
+  },
+  {
+   "id": "C28",
+   "d": 0.733,
+   "l": -0.137,
+   "th": -4.8,
+   "orden": [
+    "C3",
+    "B1",
+    "C2"
+   ]
+  },
+  {
+   "id": "C29",
+   "d": 0.614,
+   "l": 0.185,
+   "th": 17.2,
+   "orden": [
+    "B1",
+    "C3",
+    "C2"
+   ]
+  },
+  {
+   "id": "C30",
+   "d": 0.723,
+   "l": -0.176,
+   "th": -12.0,
+   "orden": [
+    "C3",
+    "C2",
+    "B1"
+   ]
+  }
+ ]
+}

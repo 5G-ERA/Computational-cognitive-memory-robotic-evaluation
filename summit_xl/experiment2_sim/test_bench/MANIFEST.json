@@ -1,0 +1,330 @@
+{
+ "note": "Byte-identical copies of the gpuedge test bench (pvg_1) and its launch scripts (pv_guiones) used by the simulated Summit test of 10 December 2026. Outputs, logs, per-trial parameter files and the bench's no_usado/ folder are not copied.",
+ "files": [
+  {
+   "path": "pv_guiones/analiza_pa.sh",
+   "sha256": "ff39bb8a98d97987da7f90f2ee36406efeedce6b9cbec7cc952140ac3fa6df43",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/analiza_pa.sh"
+  },
+  {
+   "path": "pv_guiones/analiza_rc.py",
+   "sha256": "f36900e077a26a31bcfa313d95842222ae0110d9a58194c97065099f477fff28",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/analiza_rc.py"
+  },
+  {
+   "path": "pv_guiones/analiza_v3.py",
+   "sha256": "970825f057079cd000e93fd8f45889f90a8f0ff77d59649c49dbdb862f629ad8",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/analiza_v3.py"
+  },
+  {
+   "path": "pv_guiones/bucle_rc.py",
+   "sha256": "3eb1a353a59cb1e451b1ac55d206b947698f53f62fd07dc8bd53e6531dd64c73",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/bucle_rc.py"
+  },
+  {
+   "path": "pv_guiones/cola_rc.sh",
+   "sha256": "5742fda54f83addf7f0b6f22910f7494237e74aad7721a68a32c73ac3a3549dd",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/cola_rc.sh"
+  },
+  {
+   "path": "pv_guiones/corre_rc.sh",
+   "sha256": "c89ba60aa17e0a24fe87e7fa8cf20f64839f3f99fa270f503a65d66c1001cc00",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/corre_rc.sh"
+  },
+  {
+   "path": "pv_guiones/ensayo.py",
+   "sha256": "0770e3b8721ea0ef37958f900d2f9410e8e1d34221f868fbe5eca63b81eceea2",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/ensayo.py"
+  },
+  {
+   "path": "pv_guiones/ensayo_rc.py",
+   "sha256": "2d665afa3c267ed2ab0b2cd19a55cf2f3a9648c92cfc00784caf1ed460cfbec0",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/ensayo_rc.py"
+  },
+  {
+   "path": "pv_guiones/ensayo_v2.py",
+   "sha256": "050e16833ba546262aa287a2389b1fc48ba2ce66e03574ecdaefcea3514b09c6",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/ensayo_v2.py"
+  },
+  {
+   "path": "pv_guiones/huella_b1.py",
+   "sha256": "30d8139047eb2fdd52c6a1a823541cb5c4a887b4002b7438358c1861d37c275c",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/huella_b1.py"
+  },
+  {
+   "path": "pv_guiones/incidente_aparta.sh",
+   "sha256": "e1170f50f53691ebb54c65333189d030e5ab78839fc5523b673d327da972e941",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/incidente_aparta.sh"
+  },
+  {
+   "path": "pv_guiones/incidente_tiempos.sh",
+   "sha256": "f1122772d6f12c5be2c6fc928f2140e8f43413ed235af1c0f586f40e8995fdcc",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/incidente_tiempos.sh"
+  },
+  {
+   "path": "pv_guiones/monta_rc.sh",
+   "sha256": "72f1fe2e098d145960c03ccea6a85bdc5c8a892acb043483621dcc31d0f2c1d9",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/monta_rc.sh"
+  },
+  {
+   "path": "pv_guiones/params/A1.yaml",
+   "sha256": "49f9eac43769dde82addae1f85aae1651164ed53351d04120e9366020078c8a8",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/params/A1.yaml"
+  },
+  {
+   "path": "pv_guiones/params/MANIFIESTO.json",
+   "sha256": "9aea20e3bad86dbfc207c8a204f8a1a9dde184a681c9e02d15f2280850afa5bc",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/params/MANIFIESTO.json"
+  },
+  {
+   "path": "pv_guiones/parche_sim.py",
+   "sha256": "9c5dbed76c52367fe464d62453b76decf5f8ffd20d60854666e98bb83dfcc73b",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/parche_sim.py"
+  },
+  {
+   "path": "pv_guiones/plan_PA11.json",
+   "sha256": "c91af6f01137ce20baecf24d9117fd71b556ef8360ef0bc831ab8088dc6956ac",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/plan_PA11.json"
+  },
+  {
+   "path": "pv_guiones/plan_pa.py",
+   "sha256": "c4a9e3578d7406f82935cd17f2b82924cb817978ddda0357ba2693da67e3e745",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/plan_pa.py"
+  },
+  {
+   "path": "pv_guiones/plan_pv.py",
+   "sha256": "1462b969b52fd407b312a7c2debd22edd012e442eb35bec0698c4ff6e8c604ad",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/plan_pv.py"
+  },
+  {
+   "path": "pv_guiones/plan_rc.py",
+   "sha256": "26a14b8cf35efa807cd0b834df00bff7e168d4cb6a7d0750c7bfe7050089ab52",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/plan_rc.py"
+  },
+  {
+   "path": "pv_guiones/salud_rc.py",
+   "sha256": "4cb0a12cb598b44798feea40a7e1de990c9645173f6c5ad531eaaff3df44a31b",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pv_guiones/salud_rc.py"
+  },
+  {
+   "path": "pvg_1/abre_vano.py",
+   "sha256": "dff60d268ba9328a57fee2d35557a93efb2c1ff6677ea791c88c1b43b1c63876",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/abre_vano.py"
+  },
+  {
+   "path": "pvg_1/ajusta.py",
+   "sha256": "0444fe64f6620eeb9564c86fe8a8ffd23fa20703153f522e74fd40459307512a",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/ajusta.py"
+  },
+  {
+   "path": "pvg_1/analiza_sonda.py",
+   "sha256": "d7f5f32f707f9e7b1df77b4d4d9505bc2388eefe64a93d1a470584cd2345942b",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/analiza_sonda.py"
+  },
+  {
+   "path": "pvg_1/banco.sh",
+   "sha256": "fed5465e75900c3cddeb5ddfc427ce1491e30ca49ef4243eadaae8654de52568",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/banco.sh"
+  },
+  {
+   "path": "pvg_1/celda.py",
+   "sha256": "ec25f8aeef25999cd5bd97eb2bffd349f1f9123ccf74a8166df16132532d8639",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/celda.py"
+  },
+  {
+   "path": "pvg_1/celda_obj.py",
+   "sha256": "6e632593832b315dbaf23f514b2ded7bd0dbec4ad4d3be7310a850a79d399f0c",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/celda_obj.py"
+  },
+  {
+   "path": "pvg_1/cola_rc.sh",
+   "sha256": "2756aa622d4044c7274fc77fb5cea5deef279aad176bf9b9fa49b4d0a551d3d3",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/cola_rc.sh"
+  },
+  {
+   "path": "pvg_1/corre_alt.sh",
+   "sha256": "d783e831dcb6d5aed86eeaaf058701511d68df1d0d99c6f148d0c510cf77632b",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/corre_alt.sh"
+  },
+  {
+   "path": "pvg_1/corre_rc.sh",
+   "sha256": "03eecd5c29d66a10f69e530c3e8d5415ddb837f19729a51a0af1d1c8095158a7",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/corre_rc.sh"
+  },
+  {
+   "path": "pvg_1/cyclone_b171.xml",
+   "sha256": "76bf819dbae76ed7c3e12c46cb019bb52db7bb2f5f5dfa265a0e7a77f51cbf2d",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/cyclone_b171.xml"
+  },
+  {
+   "path": "pvg_1/ensayo.py",
+   "sha256": "0770e3b8721ea0ef37958f900d2f9410e8e1d34221f868fbe5eca63b81eceea2",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/ensayo.py"
+  },
+  {
+   "path": "pvg_1/ensayo_rc.py",
+   "sha256": "2d665afa3c267ed2ab0b2cd19a55cf2f3a9648c92cfc00784caf1ed460cfbec0",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/ensayo_rc.py"
+  },
+  {
+   "path": "pvg_1/ensayo_v2.py",
+   "sha256": "050e16833ba546262aa287a2389b1fc48ba2ce66e03574ecdaefcea3514b09c6",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/ensayo_v2.py"
+  },
+  {
+   "path": "pvg_1/gen_alt.py",
+   "sha256": "2db9b12533980192396403cbdb89781e5feec8ad163115597ee9fea24d6f7bee",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/gen_alt.py"
+  },
+  {
+   "path": "pvg_1/gen_params.py",
+   "sha256": "5b653055600c4d90141cc2ea6a96acbdd73ecdd4ab6662f9f2c05185c088b346",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/gen_params.py"
+  },
+  {
+   "path": "pvg_1/huella_b1.py",
+   "sha256": "30d8139047eb2fdd52c6a1a823541cb5c4a887b4002b7438358c1861d37c275c",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/huella_b1.py"
+  },
+  {
+   "path": "pvg_1/mapa_fino/mapa_10mm.png",
+   "sha256": "f144672de061fb18f682a54fae3bd0d21403e6976a1e5a7c0f56300e80ecb352",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mapa_fino/mapa_10mm.png"
+  },
+  {
+   "path": "pvg_1/mapa_fino/mapa_10mm.yaml",
+   "sha256": "60e2ec0da5713393dc9121305581d4dfde80a156250117716adac647ec99af7c",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mapa_fino/mapa_10mm.yaml"
+  },
+  {
+   "path": "pvg_1/mapa_fino/mapa_25mm.png",
+   "sha256": "7a0912e00dc04937744e8d5f75be31696edd3be58dc0cce4620c63b10793c6be",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mapa_fino/mapa_25mm.png"
+  },
+  {
+   "path": "pvg_1/mapa_fino/mapa_25mm.yaml",
+   "sha256": "e209c4794c584f2274b4b3f1b15a25e9a4bcec7d4494bf41f107c51d656fbbe0",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mapa_fino/mapa_25mm.yaml"
+  },
+  {
+   "path": "pvg_1/mapa_fino/mapa_25mm_vano.png",
+   "sha256": "657bbd361c9944fdc5e7cd428f617b7511811c228addfbfcb94b799d5e9bd564",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mapa_fino/mapa_25mm_vano.png"
+  },
+  {
+   "path": "pvg_1/mapa_fino/mapa_25mm_vano.yaml",
+   "sha256": "63d5fb26f40ba371c0e7cb6fffceb857ab2c4a92548999b9012c3d8fc72c3697",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mapa_fino/mapa_25mm_vano.yaml"
+  },
+  {
+   "path": "pvg_1/mapa_robot/rbk_2026_09_17_16_23_20.png",
+   "sha256": "adebafe79c64514aca39e419615e0b94e489f0daabd9489a9fede421911f1587",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mapa_robot/rbk_2026_09_17_16_23_20.png"
+  },
+  {
+   "path": "pvg_1/mapa_robot/rbk_2026_09_17_16_23_20.yaml",
+   "sha256": "1d54473c97b1da3da73196a2ebfe7e2e35055090a6bacf00f4a4ccd070f38e00",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mapa_robot/rbk_2026_09_17_16_23_20.yaml"
+  },
+  {
+   "path": "pvg_1/mapas_ancho/mapa_25mm.png",
+   "sha256": "7a0912e00dc04937744e8d5f75be31696edd3be58dc0cce4620c63b10793c6be",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mapas_ancho/mapa_25mm.png"
+  },
+  {
+   "path": "pvg_1/mapas_ancho/mapa_25mm.yaml",
+   "sha256": "e209c4794c584f2274b4b3f1b15a25e9a4bcec7d4494bf41f107c51d656fbbe0",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mapas_ancho/mapa_25mm.yaml"
+  },
+  {
+   "path": "pvg_1/mapas_ancho/prueba_0742.png",
+   "sha256": "acb2fab8a60e90e4199b2fa77d15090ce512640efa7d2ad459c21d5d8b5c5395",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mapas_ancho/prueba_0742.png"
+  },
+  {
+   "path": "pvg_1/mapas_ancho/prueba_0742.yaml",
+   "sha256": "653de4b5dbe52558149eafc9a30f3585ced7664f771d3ec9b64e4a2f3ab4956e",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mapas_ancho/prueba_0742.yaml"
+  },
+  {
+   "path": "pvg_1/mapas_ancho/vano_0850.png",
+   "sha256": "bd78c307371571fd8ac4b19566bf6e30ea43d9cec7732c9b95fb3793227e47a9",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mapas_ancho/vano_0850.png"
+  },
+  {
+   "path": "pvg_1/mapas_ancho/vano_0850.yaml",
+   "sha256": "5908b9b41522d2f5091e925eb933354ae3a2b1a1c307e6ab55fe19a7f382b838",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mapas_ancho/vano_0850.yaml"
+  },
+  {
+   "path": "pvg_1/mapas_ancho/vano_0950.png",
+   "sha256": "2f3814acc44bcdfa189a454f80285499c0afdb471fc98a5b77f40c487ae9a656",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mapas_ancho/vano_0950.png"
+  },
+  {
+   "path": "pvg_1/mapas_ancho/vano_0950.yaml",
+   "sha256": "63e9d4b29245cb488a982e57d997ff5ecdc46de4a7a0b1cd478d137cfc46a0e0",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mapas_ancho/vano_0950.yaml"
+  },
+  {
+   "path": "pvg_1/mira_caras.py",
+   "sha256": "930936c957e11ad59622a8a0e5549048d30f0aa80bac046a44a5d01c4b14ec05",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mira_caras.py"
+  },
+  {
+   "path": "pvg_1/mira_costmap.py",
+   "sha256": "dd9e480848c26a80150b7820efde3af409a2e7e00e93df88c48b57886dc84e68",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mira_costmap.py"
+  },
+  {
+   "path": "pvg_1/mira_local.py",
+   "sha256": "8d291d1bfeffc878f6190109640bdd615fb034fdf7c12f6b9137013b83d9ad44",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mira_local.py"
+  },
+  {
+   "path": "pvg_1/mira_plan.py",
+   "sha256": "04e9bbbceeb6808f82a41e97648c2015ad95680722488a9e0cfb6cf360bc9133",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/mira_plan.py"
+  },
+  {
+   "path": "pvg_1/nav2_sim.yaml",
+   "sha256": "0b405948aec94ac9b3259c6c4a78f87d007d8b61197f0d6ef654953d2ce02bc5",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/nav2_sim.yaml"
+  },
+  {
+   "path": "pvg_1/p_controller_server_volcado17sep.yaml",
+   "sha256": "8760a660e5314fcdda4870f6f94b682bfb5aec74da13d8341c6a3008f94d7a10",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/p_controller_server_volcado17sep.yaml"
+  },
+  {
+   "path": "pvg_1/resume_alt.py",
+   "sha256": "fa17444bc45e79001061ce48243c96dde22dc30be3549d704bda336df5890029",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/resume_alt.py"
+  },
+  {
+   "path": "pvg_1/robot_copia/lista_nav2_imagen.py",
+   "sha256": "ad53fcfd63ee1bd2788f225160f1fabf09bcc3665315ccc24e663bb13f2c8f0c",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/robot_copia/lista_nav2_imagen.py"
+  },
+  {
+   "path": "pvg_1/sim2d.py",
+   "sha256": "c894a18cb382857fb9ea962f1c9d5884ed759b45f56e3d1d9487a24aed2cccb2",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/sim2d.py"
+  },
+  {
+   "path": "pvg_1/sonda_local.py",
+   "sha256": "c19cb4494f805c3556f825b8df81882088121164ed014aa1f1f8d80fa77e1993",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/sonda_local.py"
+  },
+  {
+   "path": "pvg_1/sonda_plan.sh",
+   "sha256": "1062f5165ed22c98aa487858bb1935042a719cf0b32f0ed9e76ec5a067aa71cb",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/sonda_plan.sh"
+  },
+  {
+   "path": "pvg_1/totales_alt.py",
+   "sha256": "863dcecc24b3aeb5064f3df27f3e112b72e0cf094e5ad0c9e227dc0e4edfa385",
+   "origin": "gpuedge: ~/summit_sesiones/prep_20261124_ajuste/pvg_1/totales_alt.py"
+  }
+ ]
+}

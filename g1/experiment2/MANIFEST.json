@@ -4140,6 +4140,61 @@
    "path": "gpuedge/g1_ws/src/g1_sim/worlds/room.world",
    "sha256": "e45faf671e6f299e1ff378eca1867ab833d665082468a384b5e0bc8f24a42b25",
    "origin": "gpuedge:/home/ros/g1_sim_docker/g1_ws/src/g1_sim/worlds/room.world"
+  },
+  {
+   "path": "working_folders/exp2-g1sim-prueba30-2026-12-15/despliegue_p30/ACTA_R3.json",
+   "sha256": "0284e21717a67eab183914332fdcbd3db80646618bce87b5c14fb3c423976ba7",
+   "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/despliegue_p30/ACTA_R3.json"
+  },
+  {
+   "path": "working_folders/exp2-g1sim-prueba30-2026-12-15/despliegue_p30/MANIFIESTO.txt",
+   "sha256": "711fa4353619a941e5a1bcf4623a4b84a2a49f9aa201062cbbebe8f83b3b7b31",
+   "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/despliegue_p30/MANIFIESTO.txt"
+  },
+  {
+   "path": "working_folders/exp2-g1sim-prueba30-2026-12-15/despliegue_p30/comun/dominio_objetivo.json",
+   "sha256": "ba0672a001c3f7d83e6a916ac92390e1f81eadca1e62d4e9fc68207e105ff6aa",
+   "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/despliegue_p30/comun/dominio_objetivo.json"
+  },
+  {
+   "path": "working_folders/exp2-g1sim-prueba30-2026-12-15/despliegue_p30/comun/rejilla_objetivo_g1.json",
+   "sha256": "ff01c89177989d6bc23431cec1abff1f55c7ef5fe7624335c8bd75759f7eb568",
+   "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/despliegue_p30/comun/rejilla_objetivo_g1.json"
+  },
+  {
+   "path": "working_folders/exp2-g1sim-prueba30-2026-12-15/despliegue_p30/condiciones_ronda3.json",
+   "sha256": "05b73ff043e9e5f562c8b6d14faf5d654a7800564b7220877d24d7b262dd59d8",
+   "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/despliegue_p30/condiciones_ronda3.json"
+  },
+  {
+   "path": "working_folders/exp2-g1sim-prueba30-2026-12-15/despliegue_p30/g1/humo_gemelo.py",
+   "sha256": "a9ca4621a74990c8737674014d063817295cbafa88be3da75c43f3645061be32",
+   "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/despliegue_p30/g1/humo_gemelo.py"
+  },
+  {
+   "path": "working_folders/exp2-g1sim-prueba30-2026-12-15/despliegue_p30/g1/humo_travesia.sh",
+   "sha256": "db202fb6a78bf32dd67ca93ab86221f214c79c2cecaa3788f9d40bb271791afe",
+   "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/despliegue_p30/g1/humo_travesia.sh"
+  },
+  {
+   "path": "working_folders/exp2-g1sim-prueba30-2026-12-15/despliegue_p30/g1/marco_gemelo.json",
+   "sha256": "4f250811690040d4a1c82ed76e8d8f69cdaaaf2e40d557ea6ce22f99c2872e89",
+   "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/despliegue_p30/g1/marco_gemelo.json"
+  },
+  {
+   "path": "working_folders/exp2-g1sim-prueba30-2026-12-15/despliegue_p30/mapa/rbk_2026_09_17_16_23_20.png",
+   "sha256": "adebafe79c64514aca39e419615e0b94e489f0daabd9489a9fede421911f1587",
+   "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/despliegue_p30/mapa/rbk_2026_09_17_16_23_20.png"
+  },
+  {
+   "path": "working_folders/exp2-g1sim-prueba30-2026-12-15/despliegue_p30/rango/rango_D2A_p99.json",
+   "sha256": "6134b7f63af66f456ea46b4c4af6b356e43087669d787f78fe0529689eb25a51",
+   "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/despliegue_p30/rango/rango_D2A_p99.json"
+  },
+  {
+   "path": "working_folders/exp2-g1sim-prueba30-2026-12-15/despliegue_p30/ses/runtime/config_runtime_p99_D2A.json",
+   "sha256": "0d9af2a103ff45675a4726008783536e5ad8aba036103235c67a4ee67feeb6e6",
+   "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/despliegue_p30/ses/runtime/config_runtime_p99_D2A.json"
   }
  ]
 }

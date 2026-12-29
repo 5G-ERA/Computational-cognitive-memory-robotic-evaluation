@@ -1,0 +1,388 @@
+{
+ "estado": "PROPUESTA. No está aprobada: la aprueba Adrián. No se elige aquí entre las lecturas de «alternativas».",
+ "fecha": "2026-11-30 09:27:34 CET",
+ "alcance": "Sólo mapa y coordenadas del GEMELO (lab.world), condición de Renxi I187. No fija dónde debe pararse el G1, ni holguras, ni umbrales, ni ventanas, ni tolerancias, ni huella.",
+ "marco_de_destino": "el del Summit, rt/geometria.a_puerta: d = distancia antes de la puerta (m); l = lado, + a la izquierda mirando a la puerta (m); theta = rumbo, 0 mirando a la puerta, + girando a la izquierda (grados)",
+ "formula": "d = -[(x-Ox)·cos(psi) + (y-Oy)·sin(psi)] ; l = -(x-Ox)·sin(psi) + (y-Oy)·cos(psi) ; theta = yaw - psi. (x, y, yaw) = pose del G1 en el mundo del gemelo (/odom del simulador, mismo marco que lab.world)",
+ "como_se_carga": "marco_g1.marco('AB', ruta=<este fichero>, sha=<su sha256>)",
+ "sentidos": {
+  "AB": {
+   "origen_mapa_g1": [
+    -3.438,
+    0.894
+   ],
+   "eje_psi_deg": 152.95,
+   "signos": "d + antes de la puerta; l + a la izquierda; theta + girando a la izquierda",
+   "es": "el marco de la puerta del Summit puesto sobre las paredes de lab.world: mismo punto y mismo eje respecto a la puerta (cara de entrada del marco, perpendicular a la pared)",
+   "fuente": "[M] casado de las cajas de lab.world con el mapa de Nav2 del Summit, ventana 2,0 m (guiones/a2_marco_gemelo.py). Mismo método que la calibración aprobada del robot real"
+  },
+  "BA": {
+   "origen_mapa_g1": [
+    -3.527,
+    0.939
+   ],
+   "eje_psi_deg": -27.05,
+   "signos": "los mismos, mirando a la puerta desde B",
+   "es": "el origen A→B corrido 0,10 m a lo largo del eje y el eje dado la vuelta: el MISMO convenio que la calibración aprobada da a B→A",
+   "fuente": "[H] convenio copiado de calibracion_mapa_g1.json (grosor 0,10 m). El Summit no cruzó en este sentido"
+  }
+ },
+ "respecto_a_la_calibracion_aprobada_del_robot_real": {
+  "aprobada_AB": {
+   "origen": [
+    -3.617,
+    0.925
+   ],
+   "eje_deg": 154.5,
+   "sha256": "97dd8fe42fffaeb0bcf4a006d7a476b3ffe734337d82fd2bd86a96ff2eb273a3"
+  },
+  "origen_gemelo_en_el_marco_aprobado": {
+   "a_lo_largo_m": 0.175,
+   "de_lado_m": -0.049
+  },
+  "giro_del_eje_deg": -1.55,
+  "lectura": "el origen del gemelo queda 0.175 m antes (hacia el lado A) y 0.049 m a la derecha del origen aprobado; el eje, 1.55° girado a la derecha",
+  "duda_aprobada": "±0,10 m a lo largo, ±0,10 m de lado, ±4° (calibracion_mapa_g1.json)",
+  "BA_origen_gemelo_en_el_marco_aprobado_BA": {
+   "a_lo_largo_m": -0.175,
+   "de_lado_m": 0.052,
+   "giro_deg": -1.55
+  }
+ },
+ "duda": {
+  "del_casado": {
+   "banda_del_10_por_ciento": {
+    "a_lo_largo_m": [
+     -0.045,
+     0.04
+    ],
+    "de_lado_m": [
+     -0.04,
+     0.035
+    ],
+    "giro_deg": [
+     -1.5,
+     1.3
+    ]
+   },
+   "recorrido_entre_las_8_variantes": {
+    "a_lo_largo_m": [
+     0.16,
+     0.18
+    ],
+    "de_lado_m": [
+     -0.06,
+     -0.045
+    ],
+    "giro_deg": [
+     -2.4,
+     -1.05
+    ],
+    "eje_deg": [
+     152.1,
+     153.45
+    ]
+   },
+   "fuente": "[M] cuánto se mueve cada componente sin que el coste suba un 10 %, y recorrido entre 2 mapas × 4 ventanas"
+  },
+  "de_la_definicion": "[M] las cajas de lab.world son escalones de 0,10 m y más gruesas que las paredes del mapa: la cara que mira a A no es un plano. Ver «alternativas»."
+ },
+ "casado": {
+  "coste_m": 0.0167,
+  "coste_en_el_marco_aprobado_m": 0.0474,
+  "ventana_m": 2.0,
+  "puntos_gemelo": 904,
+  "celdas_summit": 565,
+  "barrido_360": {
+   "paso_deg": 5,
+   "traslacion": "±1,0 m cada 0,1",
+   "mejores": [
+    {
+     "coste": 0.0208,
+     "eje_deg": 154.5
+    },
+    {
+     "coste": 0.0251,
+     "eje_deg": 149.5
+    },
+    {
+     "coste": 0.0414,
+     "eje_deg": 159.5
+    },
+    {
+     "coste": 0.0577,
+     "eje_deg": 144.5
+    }
+   ],
+   "mediana_coste": 0.12645
+  },
+  "variantes": {
+   "mundo_1.5": {
+    "origen": [
+     -3.4351,
+     0.8885
+    ],
+    "eje_deg": 153.45,
+    "coste_m": 0.0133,
+    "respecto_al_aprobado": {
+     "a_lo_largo_m": 0.18,
+     "de_lado_m": -0.045,
+     "giro_deg": -1.05
+    }
+   },
+   "mundo_2.0": {
+    "origen": [
+     -3.4379,
+     0.894
+    ],
+    "eje_deg": 152.95,
+    "coste_m": 0.0167,
+    "respecto_al_aprobado": {
+     "a_lo_largo_m": 0.175,
+     "de_lado_m": -0.049,
+     "giro_deg": -1.55
+    }
+   },
+   "mundo_2.5": {
+    "origen": [
+     -3.4304,
+     0.8977
+    ],
+    "eje_deg": 152.6,
+    "coste_m": 0.0214,
+    "respecto_al_aprobado": {
+     "a_lo_largo_m": 0.18,
+     "de_lado_m": -0.056,
+     "giro_deg": -1.9
+    }
+   },
+   "mundo_3.0": {
+    "origen": [
+     -3.4377,
+     0.9052
+    ],
+    "eje_deg": 152.4,
+    "coste_m": 0.0216,
+    "respecto_al_aprobado": {
+     "a_lo_largo_m": 0.17,
+     "de_lado_m": -0.059,
+     "giro_deg": -2.1
+    }
+   },
+   "mapa_junio_1.5": {
+    "origen": [
+     -3.435,
+     0.8997
+    ],
+    "eje_deg": 152.55,
+    "coste_m": 0.0103,
+    "respecto_al_aprobado": {
+     "a_lo_largo_m": 0.175,
+     "de_lado_m": -0.056,
+     "giro_deg": -1.95
+    }
+   },
+   "mapa_junio_2.0": {
+    "origen": [
+     -3.4378,
+     0.9052
+    ],
+    "eje_deg": 152.5,
+    "coste_m": 0.0125,
+    "respecto_al_aprobado": {
+     "a_lo_largo_m": 0.17,
+     "de_lado_m": -0.059,
+     "giro_deg": -2.0
+    }
+   },
+   "mapa_junio_2.5": {
+    "origen": [
+     -3.4348,
+     0.9
+    ],
+    "eje_deg": 152.5,
+    "coste_m": 0.0162,
+    "respecto_al_aprobado": {
+     "a_lo_largo_m": 0.175,
+     "de_lado_m": -0.056,
+     "giro_deg": -2.0
+    }
+   },
+   "mapa_junio_3.0": {
+    "origen": [
+     -3.4465,
+     0.9098
+    ],
+    "eje_deg": 152.1,
+    "coste_m": 0.0186,
+    "respecto_al_aprobado": {
+     "a_lo_largo_m": 0.16,
+     "de_lado_m": -0.06,
+     "giro_deg": -2.4
+    }
+   }
+  }
+ },
+ "summit": {
+  "origen": [
+   1.7375,
+   -4.275
+  ],
+  "cruza": "hacia -y de su mapa (yaw -90°)",
+  "fuente": "[C] rt/geometria.py:16 y 22-27",
+  "medido": "el origen está 0,035 m por detrás del borde de la cara de entrada del marco (primera fila del estrechamiento viniendo del lado de entrada); de lado, a 0,00-0,08 m del centro del hueco; θ = 0 es la perpendicular a la pared de la puerta (la cara de esa pared se aparta 1,0° junto al hueco y 4,5° en el tramo largo)",
+  "cara_de_entrada_d": 0.035,
+  "centro_del_hueco_l": [
+   0.0025,
+   0.0775
+  ]
+ },
+ "alternativas": {
+  "nota": "Lecturas posibles del marco del gemelo. Cada una da origen y eje en el mundo del gemelo y su diferencia con la calibración aprobada. No se elige.",
+  "L0_el_marco_aprobado_del_robot_real_sin_cambios": {
+   "origen": [
+    -3.617,
+    0.925
+   ],
+   "eje_deg": 154.5,
+   "respecto_al_aprobado": {
+    "a_lo_largo_m": 0.0,
+    "de_lado_m": 0.0,
+    "giro_deg": 0.0
+   },
+   "consecuencia": "las paredes del gemelo no están donde ese marco dice: el coste del casado sube de 0.017 a 0.047 m; la cara de entrada de las cajas queda en d = +0.31 (mediana junto al hueco, a la derecha) en vez de +0,035"
+  },
+  "L1_casado_con_las_cajas": {
+   "origen": [
+    -3.438,
+    0.894
+   ],
+   "eje_deg": 152.95,
+   "respecto_al_aprobado": {
+    "a_lo_largo_m": 0.175,
+    "de_lado_m": -0.049,
+    "giro_deg": -1.55
+   },
+   "es_la_de_sentidos": true,
+   "consecuencia": "las paredes del gemelo caen sobre las del Summit (coste 0.017 m); la cara de las cajas a la derecha del hueco sobresale hacia A: d de +0.05 a +0.18 (mediana +0.12) donde el mapa del Summit tiene +0,035"
+  },
+  "L2_casado_con_el_mapa_de_junio": {
+   "origen": [
+    -3.4378,
+    0.9052
+   ],
+   "eje_deg": 152.5,
+   "respecto_al_aprobado": {
+    "a_lo_largo_m": 0.17,
+    "de_lado_m": -0.059,
+    "giro_deg": -2.0
+   },
+   "consecuencia": "es el mapa que la pila carga como referencia y del que sale lab.world; difiere de L1 en 0.011 m y -0.45°"
+  },
+  "L3_cara_fisica_de_las_cajas": {
+   "que": "mismo eje que L1; el origen se corre a lo largo hasta que la cara de entrada de las CAJAS quede en +0,035 como en el Summit",
+   "corrimiento_respecto_a_L1_m": {
+    "por_la_cara_derecha_mediana": 0.08,
+    "por_la_cara_derecha_primer_contacto": 0.095,
+    "por_la_cara_izquierda_mediana": -0.02,
+    "por_el_inicio_del_estrechamiento": 0.1,
+    "por_la_seccion_mas_estrecha": 0.04,
+    "por_el_final_del_estrechamiento": -0.01
+   },
+   "origen_si_se_usa_la_cara_derecha_mediana": [
+    -3.367,
+    0.858
+   ],
+   "origen_si_se_usa_el_primer_contacto": [
+    -3.353,
+    0.851
+   ],
+   "eje_deg": 152.95,
+   "respecto_al_aprobado_a_lo_largo_m": [
+    0.155,
+    0.27
+   ],
+   "consecuencia": "no sale un número solo: la jamba derecha pide un corrimiento y la izquierda otro, porque la cara no es un plano"
+  },
+  "L4_plano_por_las_puntas_de_las_jambas": {
+   "que": "eje = perpendicular al segmento más corto entre las dos jambas de las cajas; origen = su punto medio",
+   "mundo": {
+    "punta_izquierda": [
+     -3.752,
+     0.65
+    ],
+    "punta_derecha": [
+     -3.348,
+     1.15
+    ],
+    "separacion_m": 0.643,
+    "eje_perpendicular_deg": 141.0,
+    "punto_medio": [
+     -3.55,
+     0.9
+    ],
+    "eje_respecto_al_de_su_marco_deg": -11.9,
+    "punto_medio_en_su_marco_d_l": [
+     -0.103,
+     0.046
+    ]
+   },
+   "mapa_junio": {
+    "punta_izquierda": [
+     -3.625,
+     0.625
+    ],
+    "punta_derecha": [
+     -3.375,
+     1.175
+    ],
+    "separacion_m": 0.604,
+    "eje_perpendicular_deg": 155.6,
+    "punto_medio": [
+     -3.5,
+     0.9
+    ],
+    "eje_respecto_al_de_su_marco_deg": 3.1,
+    "punto_medio_en_su_marco_d_l": [
+     -0.053,
+     0.033
+    ]
+   },
+   "summit": {
+    "punta_izquierda": [
+     2.09,
+     -4.39
+    ],
+    "punta_derecha": [
+     1.44,
+     -4.39
+    ],
+    "separacion_m": 0.65,
+    "eje_perpendicular_deg": -90.0,
+    "punto_medio": [
+     1.765,
+     -4.39
+    ],
+    "eje_respecto_al_de_su_marco_deg": 0.0,
+    "punto_medio_en_su_marco_d_l": [
+     -0.115,
+     0.027
+    ]
+   },
+   "consecuencia": "en lab.world el recorte de la jamba izquierda gira ese plano; en el mapa de junio y en el del Summit no"
+  }
+ },
+ "depende_del_cuerpo_no_fijado": [
+  "dónde debe pararse el G1 y a qué distancia",
+  "qué punto del cuerpo es su (x, y)",
+  "holguras y huella del G1",
+  "rangos, ventanas, umbrales y tolerancias de las políticas",
+  "si B→A puede juzgarse con políticas hechas para A→B"
+ ],
+ "no_comprobado": [
+  "nada con el gemelo arrancado: todo sale de los ficheros copiados",
+  "que el gemelo de gpuedge cargue hoy este mismo lab.world (sha256 en huellas_fuentes.txt)",
+  "que la pose que da el adaptador sea la del simulador sin desfase (se lee en el código, no se midió)",
+  "el sentido A→B del Summit: viene de la calibración aprobada"
+ ]
+}

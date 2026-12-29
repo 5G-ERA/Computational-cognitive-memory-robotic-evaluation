@@ -341,7 +341,9 @@ push to `main`.
   hashes and origins: the physical Summit XL
   ([`summit_xl/experiment2_real/`](summit_xl/experiment2_real/)), the simulated
   Summit XL ([`summit_xl/experiment2_sim/`](summit_xl/experiment2_sim/)) and the
-  Unitree G1, simulated and physical ([`g1/experiment2/`](g1/experiment2/)).
+  Unitree G1, simulated and physical ([`g1/experiment2/`](g1/experiment2/)),
+  with the simulator and bench of the simulated Summit XL test
+  ([`summit_xl/experiment2_sim/test_bench/`](summit_xl/experiment2_sim/test_bench/)).
   None of it has been run from the repository.
 - The declarations of the physical Summit XL sessions, values only.
 
@@ -352,6 +354,8 @@ push to `main`.
 - The release histories, the amendments, and the declarations other than those
   of the physical Summit XL sessions.
 - The prompts and the frozen model configurations.
+- The frozen releases and calibrations, and the frozen preregistration of the
+  G1's third round. Rerunning the simulated tests needs them.
 - A map from each count to the script that produced it, and the construction
   counts of Supplementary Table S12.
 - The G1 twin's container image and Unitree's G1 description (see

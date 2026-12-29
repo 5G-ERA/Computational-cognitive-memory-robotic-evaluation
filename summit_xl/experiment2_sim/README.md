@@ -14,6 +14,9 @@ test of the releases, the recounts and the bounds. Comments are mostly in Spanis
 - **Local-network addresses are replaced** by `<lan-ip>` in 38 files, and each of
   those keeps its `original_sha256`. Every other file is a byte-for-byte copy.
 
+The simulator and the bench that ran the December test, with its maps and launch
+scripts, are in [`test_bench/`](test_bench/), with their own manifest.
+
 **This copy has not been run from the repository.**
 
 ## The folders, by name and date
@@ -50,16 +53,18 @@ frozen before the runs: the test of release v1.1 on new simulated crossings
 (15 December). Quotes of private messages are replaced by what they asked, in
 plain words; [`declarations/MANIFEST.json`](declarations/MANIFEST.json) keeps
 the hash of each frozen original. The declarations of the November collection
-have not been looked for yet.
+are not here: they are not needed to rerun the tests.
 
 ## What is not here
 
 - Everything the models produced: their requests and answers, their reasoning,
   and the releases they built. The models' reasoning was never read, and
-  whether any of it is published is for people to decide.
-- Records and data: raw run folders, events, labels, logs, results. Only code and
-  configuration were copied (`.py`, `.sh`, `.yaml`, `.yml`, `.urdf`, `.world`,
-  `.sdf`).
+  whether any of it is published is for people to decide. Rerunning the tests
+  needs the frozen releases and calibrations, so they are the first to decide.
+- Records and data: raw run folders, events, labels, logs, results. In
+  `working_folders/` only code and configuration were copied (`.py`, `.sh`,
+  `.yaml`, `.yml`, `.urdf`, `.world`, `.sdf`); `test_bench/` also has its maps and
+  JSON inputs.
 - Python virtual environments, internal reviews, dated dry runs, scratch folders,
   drafts, backups and notes.
 - Credentials. A pattern scan finds no keys, tokens or account identifiers in

@@ -1,0 +1,30 @@
+# The bench of the simulated Summit XL test (10 December 2026)
+
+The simulator and bench that ran the test of release v1.1 on new simulated
+crossings, copied byte for byte from the GPU workstation (gpuedge) on 29 December
+2026. [`MANIFEST.json`](MANIFEST.json) gives the SHA-256 and the origin of each of
+the 65 files. Comments are mostly in Spanish.
+
+**This copy has not been run from the repository.**
+
+- [`pvg_1/`](pvg_1/): one of the four benches on gpuedge (`pvg_1` to `pvg_4`).
+  `sim2d.py` is the simulator named in the declaration (SHA-256 `c894a18c…`);
+  `banco.sh` starts it with Nav2 for one trial. The four benches differ only in
+  five launch scripts and the DDS file, which carry the bench name and the
+  network domain number. The A6000 ran the same bench under other names (`pva_…`).
+- [`pv_guiones/`](pv_guiones/): the launch scripts, the candidate parameters
+  (`params/A1.yaml`, checked against `params/MANIFIESTO.json` before each trial)
+  and the trial plan `plan_PA11.json`.
+
+Not copied: run outputs (records, traces, logs), the per-trial files
+`params/ns_*.yaml` that `banco.sh` writes for each trial, and the bench's unused
+folder `no_usado/`.
+
+To run the test you also need what is not in this repository:
+
+- ROS 2 Humble with Nav2, as on gpuedge. `banco.sh` also sources
+  `~/summit_sim2d_v2/teb_ws/install/setup.bash`, a workspace on gpuedge that is
+  not in this repository.
+- The frozen release v1.1 and calibration S1, which the evaluation
+  (`../working_folders/exp2-prueba-v11-summit-sim-2026-12-10/guiones/evalua_pa.py`)
+  reads. They were built by a model and are not published yet.

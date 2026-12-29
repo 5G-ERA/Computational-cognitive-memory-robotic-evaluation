@@ -64,9 +64,11 @@ original.
 
 Not here yet:
 
-- The preregistration of the third round (6 December) and its 25 amendments.
-  They have not been reviewed for publication: the later amendments may carry
-  content of the releases.
+- The preregistration of the third round, frozen on 6 December (SHA-256
+  `e4db30b2…`). The runtime of the test on 30 new starts refuses a real run
+  without it (`fase13c_g1sim.py`, check (h), code 11), so rerunning the test
+  needs it. It has not been reviewed for publication. Its 25 amendments are not
+  needed to run the code.
 - The declarations of the physical-G1 sessions with the models, which stayed
   drafts: their date and approver are still "TBD".
 
@@ -80,11 +82,15 @@ Not here yet:
   `hereda_v2_0*.py`). They are held back until people decide.
 - Data and records: trial records, events, labels, run logs, results files. Only
   code and configuration were copied (`.py`, `.sh`, `.yaml`, `.yml`, `.urdf`,
-  `.world`, `.sdf`). The only YAML files are the map metadata.
+  `.world`, `.sdf`). The only YAML files are the map metadata. The deployment of
+  the test on 30 new starts
+  (`working_folders/exp2-g1sim-prueba30-2026-12-15/despliegue_p30/`) also has the
+  inputs its runtime checks by hash: the minutes `ACTA_R3.json`, the starts, the
+  range, the runtime and twin configuration, the target grid and its map.
 - Internal reviews, scratch folders, drafts, backups and notes.
 - Credentials. A pattern scan finds no keys, tokens or account identifiers in
   these files; the simulation relays read their keys from the environment.
 
 To launch the G1 runs you need more than this code: the twin image and the robot
-description listed above, access to the models, and the frozen releases and
-calibrations, which are not in this folder.
+description listed above, access to the models, the frozen releases and
+calibrations, and the frozen preregistration, which are not in this folder.
