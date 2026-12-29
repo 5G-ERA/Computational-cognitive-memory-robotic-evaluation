@@ -12,7 +12,7 @@ Reads counts.json (aggregate counts of the final dataset) and recomputes
   * the admission decision of every class, simulated and physical,
   * the exact McNemar test of C3 against C2 on the same starts,
 
-then compares each value with the one printed in the draft manuscript (Fig. 4,
+then compares each value with the one printed in the draft manuscript (Fig. 4b-d,
 Supplementary Tables S14-S15, Supplementary Notes 4.4 and 4.7).
 Exit status 0 only if every value agrees.
 
@@ -28,7 +28,7 @@ from math import comb
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-# Declared by people before the trials (Supplementary Note 4.5).
+# Declared by people, settled with results in view (Supplementary Note 4.5).
 THETA = Fraction(80, 100)      # admission threshold
 LEVEL = Fraction(5, 100)       # level per class
 GAP = Fraction(5, 100)         # declared twin gap, both robots

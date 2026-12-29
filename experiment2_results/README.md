@@ -1,6 +1,6 @@
 # Experiment 2 · counts and their verifier
 
-The figures of Experiment 2 as reported in the paper (draft manuscript, 2026: Fig. 4,
+The figures of Experiment 2 as reported in the paper (draft manuscript, 2026: Fig. 4b–d,
 Supplementary Tables S14 and S15, Supplementary Notes 4.4 and 4.7).
 
 | File | What it is |
@@ -26,7 +26,8 @@ agrees.
 - The exact McNemar test of C3 against C2 on the same starts, one-sided for C3
   crossing more.
 
-The threshold, the level and the gap were declared by people before the trials
+The threshold, the level and the gap were declared by people, who settled them
+with results in view; no model was told them or could change them
 (Supplementary Note 4.5). They are constants at the top of the script.
 
 ## What is in `counts.json`
@@ -35,7 +36,7 @@ The threshold, the level and the gap were declared by people before the trials
 |:---|:---|
 | `summit_xl_simulation_test` | Crossings of the Summit XL simulation test, per model |
 | `g1_simulation_test` | Successes and counted trials of the simulated G1 test, per model, under the trial-level rules of Supplementary Note 4.6 |
-| `g1_simulation_crossed_24_starts`, `..._30_starts_kimi` | Crossed under B1, C2 and C3, trials with no attempt, and the paired table of C3 against C2 |
+| `g1_simulation_crossed_24_starts`, `..._30_starts_kimi` | Crossed under C1 (key `B1`), C2 and C3, trials with no attempt, and the paired table of C3 against C2 |
 | `actions_outside_the_release_...` | Actions the frozen gate of the model's own release would not have admitted, under C3 and C2 |
 | `c3_replay_...` | C3 decisions replayed against the release, comparisons made, differences found |
 | `real_records_read_against_the_releases` | Recorded real states inside, outside or unresolved against each release, and the control on simulation events |
@@ -52,4 +53,4 @@ The threshold, the level and the gap were declared by people before the trials
   repository, so `sources_sha256` names files you cannot yet open.
 - The counters worked from codes, counts and hashes, not from the models'
   answers.
-- The construction counts of Supplementary Table S13 are not in this file.
+- The construction counts of Fig. 4a and Supplementary Table S13 are not in this file.

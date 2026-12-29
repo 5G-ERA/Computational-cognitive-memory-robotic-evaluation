@@ -1,5 +1,10 @@
 # Summit XL — second robotic experiment (in preparation)
 
+> **Kept as written.** This page describes the pilot phase of September to
+> November 2026. The code that ran Experiment 2 as reported in the draft
+> manuscript is in [`experiment2_sim/`](experiment2_sim/) and
+> [`experiment2_real/`](experiment2_real/).
+
 > **Tier: development, pre-protocol.** Nothing in this directory is a result of the paper.
 > The only frozen piece is the baseline navigation configuration **B1** ([`b1/`](b1/), 25 Nov
 > 2026, simulation only); there is no pre-registration and no confirmatory run. What is here

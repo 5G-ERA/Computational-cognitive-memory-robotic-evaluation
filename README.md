@@ -67,8 +67,10 @@ C1 is the manuscript's current name for this arm. Earlier versions, and the key 
 
 ### What it does not show
 
-- The final dataset contains **no real crossing under a release** yet. Each physical
-  admission holds conditionally on the declared twin gap.
+- **No real crossing entered an admission**: each physical admission holds
+  conditionally on the declared twin gap. The real crossings run afterwards
+  (5 of 5 on each robot under each release admitted for it, Supplementary
+  Note 4.8) changed no result and are not yet in this repository.
 - C2 keeps no release, so its decisions cannot be replayed.
 - The samples do not establish statistically that margins are narrower on the G1
   than on the Summit XL.
@@ -106,9 +108,9 @@ the detail in **Supplementary Note 4** (Supplementary Tables S13–S15). This pa
 
 | In the paper | Here |
 |:---|:---|
-| Fig. 4; Supplementary Tables S14 and S15 | [`experiment2_results/counts.json`](experiment2_results/counts.json), re-derived by [`verify_experiment2.py`](experiment2_results/verify_experiment2.py) |
+| Fig. 4b–d; Supplementary Tables S14 and S15 | [`experiment2_results/counts.json`](experiment2_results/counts.json), re-derived by [`verify_experiment2.py`](experiment2_results/verify_experiment2.py) |
 | Supplementary Notes 4.4 and 4.7 | the same two files |
-| Supplementary Table S13; Notes 4.6 and 4.8 | not yet in this repository: see [Status](#status) |
+| Fig. 4a and Supplementary Table S13; Notes 4.6 and 4.8 | not yet in this repository: see [Status](#status) |
 
 ## Design in brief
 
@@ -151,18 +153,25 @@ flowchart LR
   was built by each model through the gate, and adds a role that prepares the
   robot's position before crossing. v2.0 was released by people, after the
   physical G1's events conflicted on light.
-- **Admission.** A simulated class is admitted on isolated trials that took part
-  in no choice. A physical class is admitted when its twin's bound, less a
-  declared gap, reaches the threshold.
+- **Admission.** A simulated class is admitted when the exact one-sided lower
+  bound on its success rate, at level 0.05, reaches the threshold. The
+  simulated Summit XL was judged, for each model, on the first 50 recorded
+  crossings, in a fixed order, whose readings before the crossing meet the
+  condition of its release; the simulated G1, on new trials in which the model
+  chose among permitted actions, so each G1 bound concerns the release together
+  with that model (Supplementary Notes 4.3 and 4.9). A physical class is
+  admitted when its twin's bound, less a declared gap, reaches the threshold.
 
-**Declared by people before the trials** (Supplementary Note 4.5):
+**Declared by people** (Supplementary Note 4.5). The declaration, this threshold
+included, was settled by people with results in view; no model was told the
+threshold or could change the declaration.
 
 | | |
 |:---|:---|
 | Meta-parameters | speed and clearance; lighting for the physical G1 in v2.0 |
 | Success, Summit XL | passes the door plane within 30 s, reaches the goal, no collision, at least 1 cm clearance |
 | Success, G1 | the robot crossed: it passed the door plane or reached the goal |
-| Threshold | 0.80, with 0.85 reported as a target that has no role in admission |
+| Threshold | 0.80. Read at 0.85, the same records would admit 6 of the 12 classes instead of 10 (Supplementary Note 4.5). A physical class is tested against 0.85, the threshold plus the gap |
 | Level | 0.05 per class, on one-sided exact Clopper–Pearson bounds |
 | Twin gap | 0.05 for both robots |
 

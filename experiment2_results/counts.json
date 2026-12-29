@@ -1,5 +1,5 @@
 {
- "what": "Aggregate counts of Experiment 2 (final dataset of manuscript V12.90). Counts only: no model answer, no release text, no trial row.",
+ "what": "Aggregate counts of Experiment 2 (final dataset of the draft manuscript, 2026). Counts only: no model answer, no release text, no trial row.",
  "assembled": "by code from the analysis outputs of 15 December 2026. Admission counts, the governed-against-ungoverned comparison, the real-record reading and the physical G1's events were counted twice, the second time blind and with separate code; actions outside the release, with two scripts; replay, from the run records.",
  "arms": [
   {
