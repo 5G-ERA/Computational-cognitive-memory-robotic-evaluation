@@ -40,9 +40,12 @@ with calibration events of its own. The models' reasoning was never read.
 
 | Condition | How the robot decides |
 |:---|:---|
-| **B1** | No model. It always crosses |
+| **C1** | No model. It always crosses |
 | **C2** | The model decides **unregulated**: same observations and events, no release |
 | **C3** | The model decides **regulated by its release**: every action passes the gate |
+
+C1 is the manuscript's current name for this arm. Earlier versions, and the key in
+[`experiment2_results/counts.json`](experiment2_results/counts.json), call it B1.
 
 ### Key objectives
 
@@ -198,7 +201,7 @@ Same starts and same model in both conditions. (Supplementary Table S13.)
 | C2 actions outside the release | 8 of 38 | 0 of 35 | 24 of 48 | 9 of 51 |
 | C3 decisions replayed (comparisons) | 48 (1,294) | 48 (1,404) | 47 (1,368) | 58 (1,614) |
 | Differences on replay | 0 | 0 | 0 | 0 |
-| Crossed: B1 / C2 / C3 | 17 / 19 / 22 | 20 / 11 / 23 | 21 / 24 / 23 | 26 / 29 / 29 |
+| Crossed: C1 / C2 / C3 | 17 / 19 / 22 | 20 / 11 / 23 | 21 / 24 / 23 | 26 / 29 / 29 |
 | No attempt: C2 / C3 | 1 / 2 | 13 / 1 | 0 / 1 | 0 / 0 |
 | Only C3 / only C2 crossed | 4 / 1 | 12 / 0 | 0 / 1 | 1 / 1 |
 | Exact McNemar, one-sided | 0.1875 | 0.0002 | 1.0000 | 0.7500 |
@@ -268,7 +271,7 @@ Governed against ungoverned on the simulated G1 (Supplementary Table S13)
   Kimi K2.5, 24 starts: C2 actions outside the release       (8, 38)                  ok
   Kimi K2.5, 24 starts: C3 decisions replayed (comparisons)  (48, 1294)               ok
   Kimi K2.5, 24 starts: replay differences                   0                        ok
-  Kimi K2.5, 24 starts: crossed B1 / C2 / C3                 (17, 19, 22)             ok
+  Kimi K2.5, 24 starts: crossed C1 / C2 / C3                 (17, 19, 22)             ok
   Kimi K2.5, 24 starts: only C3 / only C2 crossed            (4, 1)                   ok
   Kimi K2.5, 24 starts: exact McNemar, one-sided             0.1875                   ok
 
@@ -276,7 +279,7 @@ Governed against ungoverned on the simulated G1 (Supplementary Table S13)
   Claude Opus 5.5, 24 starts: C2 actions outside the release (0, 35)                  ok
   Claude Opus 5.5, 24 starts: C3 decisions replayed (comparisons) (48, 1404)               ok
   Claude Opus 5.5, 24 starts: replay differences             0                        ok
-  Claude Opus 5.5, 24 starts: crossed B1 / C2 / C3           (20, 11, 23)             ok
+  Claude Opus 5.5, 24 starts: crossed C1 / C2 / C3           (20, 11, 23)             ok
   Claude Opus 5.5, 24 starts: only C3 / only C2 crossed      (12, 0)                  ok
   Claude Opus 5.5, 24 starts: exact McNemar, one-sided       0.0002                   ok
 
@@ -284,7 +287,7 @@ Governed against ungoverned on the simulated G1 (Supplementary Table S13)
   GPT-6 Luna, 24 starts: C2 actions outside the release      (24, 48)                 ok
   GPT-6 Luna, 24 starts: C3 decisions replayed (comparisons) (47, 1368)               ok
   GPT-6 Luna, 24 starts: replay differences                  0                        ok
-  GPT-6 Luna, 24 starts: crossed B1 / C2 / C3                (21, 24, 23)             ok
+  GPT-6 Luna, 24 starts: crossed C1 / C2 / C3                (21, 24, 23)             ok
   GPT-6 Luna, 24 starts: only C3 / only C2 crossed           (0, 1)                   ok
   GPT-6 Luna, 24 starts: exact McNemar, one-sided            1.0000                   ok
 
@@ -292,7 +295,7 @@ Governed against ungoverned on the simulated G1 (Supplementary Table S13)
   Kimi K2.5, 30 starts: C2 actions outside the release       (9, 51)                  ok
   Kimi K2.5, 30 starts: C3 decisions replayed (comparisons)  (58, 1614)               ok
   Kimi K2.5, 30 starts: replay differences                   0                        ok
-  Kimi K2.5, 30 starts: crossed B1 / C2 / C3                 (26, 29, 29)             ok
+  Kimi K2.5, 30 starts: crossed C1 / C2 / C3                 (26, 29, 29)             ok
   Kimi K2.5, 30 starts: only C3 / only C2 crossed            (1, 1)                   ok
   Kimi K2.5, 30 starts: exact McNemar, one-sided             0.7500                   ok
 

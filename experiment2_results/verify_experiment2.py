@@ -134,7 +134,7 @@ def main():
         check("%s: C2 actions outside the release" % label, (out["C2"]["outside"], out["C2"]["actions"]), PAPER_S13["c2_outside"][i])
         check("%s: C3 decisions replayed (comparisons)" % label, (rep["C3_decisions"], rep["comparisons"]), PAPER_S13["replay"][i])
         check("%s: replay differences" % label, rep["differences"], 0)
-        check("%s: crossed B1 / C2 / C3" % label, (cr["B1"], cr["C2"], cr["C3"]), PAPER_S13["crossed"][i])
+        check("%s: crossed C1 / C2 / C3" % label, (cr["B1"], cr["C2"], cr["C3"]), PAPER_S13["crossed"][i])
         pr = cr["paired"]
         check("%s: only C3 / only C2 crossed" % label, (pr["only_C3"], pr["only_C2"]), PAPER_S13["only"][i])
         check("%s: exact McNemar, one-sided" % label, "%.4f" % float(mcnemar_one_sided(pr["only_C3"], pr["only_C2"])), PAPER_S13["mcnemar_p"][i])
