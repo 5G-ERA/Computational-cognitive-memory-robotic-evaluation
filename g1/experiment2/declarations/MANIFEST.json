@@ -1,0 +1,12 @@
+{
+ "note": "Declarations written and frozen before the runs. Where edited is true, quotes of private messages were replaced by what they asked, in plain words, and original_sha256 is the hash of the frozen file; otherwise the copy is byte for byte.",
+ "files": [
+  {
+   "path": "declarations/DECLARATION_G1SIM_FRESH_TEST_30_2026-12-15.md",
+   "sha256": "a3dda1dc4f4811f1d6adcf33882f2172ff3f5ce03432029e2f32ccac73bca61c",
+   "original_sha256": "196715fad08770425011f79bb18144a1d6c66964319d474991b5f11228db2777",
+   "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/DECLARATION_G1SIM_FRESH_TEST_30.md",
+   "edited": true
+  }
+ ]
+}

@@ -42,6 +42,16 @@ paper to the run that produced it.
 Not here: the material of the earlier designs (October to 10 November 2026), and
 the G1 branch, which is in [`../../g1/experiment2/`](../../g1/experiment2/).
 
+## Declarations
+
+[`declarations/`](declarations/) holds the declarations of the two December tests,
+frozen before the runs: the test of release v1.1 on new simulated crossings
+(10 December) with its Deviation 1, and the test of the Opus and GPT arms
+(15 December). Quotes of private messages are replaced by what they asked, in
+plain words; [`declarations/MANIFEST.json`](declarations/MANIFEST.json) keeps
+the hash of each frozen original. The declarations of the November collection
+have not been looked for yet.
+
 ## What is not here
 
 - Everything the models produced: their requests and answers, their reasoning,

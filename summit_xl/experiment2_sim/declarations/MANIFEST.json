@@ -1,0 +1,26 @@
+{
+ "note": "Declarations written and frozen before the runs. Where edited is true, quotes of private messages were replaced by what they asked, in plain words, and original_sha256 is the hash of the frozen file; otherwise the copy is byte for byte.",
+ "files": [
+  {
+   "path": "declarations/DECLARATION_TEST_SUMMIT_ARMS_2026-12-15.md",
+   "sha256": "fe83c0b1e4e6d02360f5b2d30689d68ee56937328c7223f42ee101489428119b",
+   "original_sha256": "503ca9374389c667dace31a508bcb213dd47370be5262af262da6abca6ca6676",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/DECLARACION_PRUEBA_SUMMIT_BRAZOS_2026-12-15.md",
+   "edited": true
+  },
+  {
+   "path": "declarations/DECLARATION_TEST_V11_SUMMIT_SIM_2026-12-10.md",
+   "sha256": "3b69ae528a38d0b46ae4e3bfff88e7774792ba30e54090aadbdf604ecbdf9efc",
+   "original_sha256": "0508b60604599025ecd7291df42cc1d730903f1c1d942b20baceb86b5f5489c8",
+   "origin": "working folder: exp2-prueba-v11-summit-sim-2026-12-10/DECLARACION_PRUEBA_V11_SUMMIT_SIM_2026-12-10.md",
+   "edited": true
+  },
+  {
+   "path": "declarations/DEVIATION_1_TEST_V11_2026-12-10.md",
+   "sha256": "b908428212e077618ff65b44a4692c88ea444d511676c5aff06cf5f0655f92e3",
+   "original_sha256": "b908428212e077618ff65b44a4692c88ea444d511676c5aff06cf5f0655f92e3",
+   "origin": "working folder: exp2-prueba-v11-summit-sim-2026-12-10/DESVIACION_1_PRUEBA_V11_2026-12-10.md",
+   "edited": false
+  }
+ ]
+}

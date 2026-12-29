@@ -54,6 +54,22 @@ from the folder names and dates.
 
 This README does not map each figure of the paper to the run that produced it.
 
+## Declarations
+
+[`declarations/`](declarations/) holds the declaration of the test on 30 new
+starts (15 December), frozen before the first trial. Quotes of private messages
+are replaced by what they asked, in plain words; its
+[`MANIFEST.json`](declarations/MANIFEST.json) keeps the hash of the frozen
+original.
+
+Not here yet:
+
+- The preregistration of the third round (6 December) and its 25 amendments.
+  They have not been reviewed for publication: the later amendments may carry
+  content of the releases.
+- The declarations of the physical-G1 sessions with the models, which stayed
+  drafts: their date and approver are still "TBD".
+
 ## What is not here
 
 - Everything the models produced: their requests and answers, their reasoning,
