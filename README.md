@@ -61,8 +61,8 @@ of the adaptation, not the task.
 <sub>▶ <b>Summit XL, physical</b>: crossing the door with the laser-guided controller (<a href="summit_xl/controlador/cruza_vano.py"><code>cruza_vano.py</code></a>). Not a scored traverse: those used Nav2 alone.</sub>
 </td>
 <td align="center" width="50%">
-<a href="https://youtube.com/shorts/aBy8_dKjNI4"><img src="docs/img/video_g1_physical_door_crossing.jpg" alt="Video: the physical Unitree G1 crossing the door" width="200"/></a><br/>
-<sub>▶ <b>Unitree G1, physical</b>: crossing the door.</sub>
+<a href="https://youtube.com/shorts/aBy8_dKjNI4"><img src="docs/img/video_g1_physical_door_crossing.jpg" alt="Video: the physical Unitree G1 crossing the door with its navigation and door-engagement controller" width="200"/></a><br/>
+<sub>▶ <b>Unitree G1, physical</b>: crossing the door with the G1 stack's navigation and door engagement (<a href="src/g1_goto.py"><code>g1_goto.py</code></a>; the versions that ran in Experiment 2 are in <a href="g1/experiment2/"><code>g1/experiment2/</code></a>), driven through the vendor app's WebRTC channel.</sub>
 </td>
 </tr>
 </table>
