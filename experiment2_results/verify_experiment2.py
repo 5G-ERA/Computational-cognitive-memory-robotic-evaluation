@@ -35,7 +35,7 @@ GAP = Fraction(5, 100)         # declared twin gap, both robots
 
 ARMS = ["kimi", "claude-opus-cc", "gpt-luna-codex"]
 
-# Transcribed from the draft manuscript; every value checked unchanged in its version of 29 December 2026. (lower bound, p, decision)
+# Transcribed from the draft manuscript; every value checked unchanged in its version of 30 December 2026 (draft 13.60). (lower bound, p, decision)
 PAPER_S15 = {
     "summit_sim": {"kimi": ("0.909", "0.0002", "admitted"), "claude-opus-cc": ("0.942", "<0.0001", "admitted"),
                    "gpt-luna-codex": ("0.826", "0.0185", "admitted")},
@@ -108,7 +108,7 @@ def main():
     name = {a["key"]: a["model"] for a in c["arms"]}
 
     print("Experiment 2 - transfer decisions (Supplementary Table S15)")
-    print("threshold %.2f, level %.2f per class, twin gap %.2f\n" % (float(THETA), float(LEVEL), float(GAP)))
+    print("threshold %.2f, level %.2f per class (nominal for the G1), twin gap %.2f\n" % (float(THETA), float(LEVEL), float(GAP)))
     rows = (("summit_sim", "summit_physical", "Summit XL", c["summit_xl_simulation_test"], "crossed", "trials"),
             ("g1_sim", "g1_physical", "Unitree G1", c["g1_simulation_test"], "success", "counted"))
     for sim_key, phys_key, robot, table, ks, kn in rows:

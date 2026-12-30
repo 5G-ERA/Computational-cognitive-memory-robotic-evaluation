@@ -1,0 +1,444 @@
+#cloud-config
+# TurtleBot3 WAFFLE - first boot. Written 21-Dec-2026 from the Waffle as it runs (read back from
+# the robot) and the Burger's first-boot recipe of 26-Sep-2026. NEVER RUN ON A ROBOT YET.
+# On the robot afterwards: /opt/tb3/README.txt. Installation log: /var/log/tb3-install.log
+#
+# Before booting a card with this file, fill the placeholders (prepare_sd.sh does it for you):
+#   - here: YOUR public SSH key, in place of PASTE-YOUR-PUBLIC-KEY-HERE
+#   - in network-config: the WiFi name and password
+#
+# What it does, in order:
+#   - hostname "turtlebot", user "ubuntu" (SSH with keys only, sudo without password), London time
+#   - a 1 GB swap file
+#   - a clock fix at boot and every 5 minutes (the Pi has no hardware clock)
+#   - a service that installs Docker + avahi, builds the ROS 2 Humble image "tb3:humble" (the
+#     same Dockerfile as the running Waffle) and starts the three robot containers. It retries on
+#     every boot until it finishes; it needs internet. ROS domain 30.
+
+hostname: turtlebot
+fqdn: turtlebot
+manage_etc_hosts: true
+timezone: Europe/London
+
+apt:
+  conf: |
+    Acquire {
+      Check-Date "false";
+    };
+
+users:
+  - name: ubuntu
+    gecos: TurtleBot3 Waffle
+    groups: users,adm,dialout,audio,netdev,video,plugdev,cdrom,games,input,gpio,spi,i2c,render,sudo
+    shell: /bin/bash
+    sudo: "ALL=(ALL) NOPASSWD:ALL"
+    lock_passwd: true
+    ssh_authorized_keys:
+      - "PASTE-YOUR-PUBLIC-KEY-HERE"
+
+ssh_pwauth: false
+disable_root: true
+
+swap:
+  filename: /swapfile
+  size: 1073741824
+  maxsize: 1073741824
+
+write_files:
+  - path: /usr/local/sbin/clock-http.sh
+    permissions: "0755"
+    content: |
+      #!/bin/bash
+      # Set the clock from the HTTP Date header of an Ubuntu server when it is off by more than 2 s.
+      # Why: the Pi has no hardware clock, and NTP never synced on the lab network (Waffle, Sept 2026).
+      for u in http://ports.ubuntu.com/ http://archive.ubuntu.com/ http://connectivity-check.ubuntu.com/; do
+        F=$(curl -sI --max-time 8 "$u" | tr -d '\r' | sed -n 's/^[Dd]ate: //p')
+        [ -n "$F" ] || continue
+        R=$(date -d "$F" +%s 2>/dev/null) || continue
+        L=$(date +%s)
+        DIFF=$(( R > L ? R - L : L - R ))
+        if [ "$DIFF" -gt 2 ]; then
+          date -s "@$R" >/dev/null && echo "clock set from $u (was off by ${DIFF} s)"
+        fi
+        exit 0
+      done
+      echo "no HTTP time source reachable"
+      exit 1
+
+  - path: /etc/systemd/system/clock-http.service
+    content: |
+      [Unit]
+      Description=Set the clock from an HTTP Date header (no RTC, NTP unreliable)
+      Wants=network-online.target
+      After=network-online.target
+      [Service]
+      Type=oneshot
+      ExecStart=/usr/local/sbin/clock-http.sh
+
+  - path: /etc/systemd/system/clock-http.timer
+    content: |
+      [Unit]
+      Description=Keep the clock right: at boot and every 5 minutes
+      [Timer]
+      OnBootSec=20s
+      OnUnitActiveSec=5min
+      [Install]
+      WantedBy=timers.target
+
+  - path: /etc/profile.d/tb3.sh
+    content: |
+      # TurtleBot3 Waffle: ROS domain 30. Never share a domain between two robots, or one teleop drives both.
+      export ROS_DOMAIN_ID=30
+      export TURTLEBOT3_MODEL=waffle
+      export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+
+  - path: /opt/tb3/Dockerfile
+    content: |
+      FROM ros:humble-ros-base
+      # The packages of the image the Waffle has run since 22-Sep-2026 (read back from it with docker
+      # image history), minus the LDS-01 driver this robot does not use. Revised 21-Dec-2026: one apt
+      # install, so a missing package FAILS the build (and the install retries) instead of producing an
+      # image without it.
+      # packages.ros.org over HTTP: on 7-Sep-2026 its certificate did not cover its own name.
+      # The .deb files are GPG-signed, so authenticity does not depend on TLS.
+      RUN for f in /etc/apt/sources.list.d/*.list /etc/apt/sources.list.d/*.sources; do \
+            [ -f "$f" ] && sed -i 's|https://packages.ros.org|http://packages.ros.org|g' "$f"; \
+          done; true
+      RUN apt-get update && apt-get install -y --no-install-recommends \
+            ros-humble-turtlebot3-msgs ros-humble-dynamixel-sdk ros-humble-turtlebot3-node \
+            ros-humble-turtlebot3-bringup ros-humble-turtlebot3-description \
+            ros-humble-ld08-driver ros-humble-rmw-fastrtps-cpp ros-humble-teleop-twist-keyboard \
+          && rm -rf /var/lib/apt/lists/*
+      ENV TURTLEBOT3_MODEL=waffle
+      ENV RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+
+  - path: /opt/tb3/ns.yaml
+    content: |
+      # turtlebot3_node and diff_drive_controller both declare 'namespace' with no default and refuse to
+      # start without it (Waffle, 22-Sep-2026). '/**' = every node.
+      /**:
+        ros__parameters:
+          namespace: ""
+
+  - path: /opt/tb3/rsp_waffle.launch.py
+    content: |
+      """robot_state_publisher for the TurtleBot3 Waffle, with no namespace.
+
+      turtlebot3_state_publisher.launch.py (humble) reads LaunchConfiguration('namespace') without
+      declaring it, and the CLI rejects an empty 'namespace:='. This does what the official one does
+      with an empty namespace: 'xacro <urdf> namespace:=' and robot_state_publisher. The same file
+      the Waffle has run since 22-Sep-2026 (/home/ubuntu/rsp_waffle.launch.py), comments in English.
+      """
+      import os
+      from ament_index_python.packages import get_package_share_directory
+      from launch import LaunchDescription
+      from launch.substitutions import Command
+      from launch_ros.actions import Node
+      from launch_ros.parameter_descriptions import ParameterValue
+
+
+      def generate_launch_description():
+          urdf = os.path.join(get_package_share_directory('turtlebot3_description'),
+                              'urdf', 'turtlebot3_waffle.urdf')
+          description = ParameterValue(Command(['xacro ', urdf, ' namespace:=']), value_type=str)
+          return LaunchDescription([
+              Node(package='robot_state_publisher', executable='robot_state_publisher',
+                   output='screen',
+                   parameters=[{'robot_description': description, 'use_sim_time': False}]),
+          ])
+
+  - path: /opt/tb3/containers.sh
+    permissions: "0755"
+    content: |
+      #!/bin/bash
+      # (Re)create the Waffle's three ROS containers. Safe to run again:   sudo /opt/tb3/containers.sh
+      # The same three the Waffle has run since 22-Sep-2026. Every container: --network host --ipc host.
+      # Without --ipc host they SEE each other but exchange NO messages (Fast DDS shared memory).
+      set -u
+      COMMON="--network host --ipc host -e ROS_DOMAIN_ID=30 -e TURTLEBOT3_MODEL=waffle -e RMW_IMPLEMENTATION=rmw_fastrtps_cpp"
+      R="source /opt/ros/humble/setup.bash &&"
+      fresh() { docker rm -f "$1" >/dev/null 2>&1; true; }
+
+      echo "tb3drv: wheels + OpenCR (waffle.yaml: wheels 0.287 m apart)"
+      fresh tb3drv
+      docker run -d --restart unless-stopped $COMMON --privileged -v /dev:/dev \
+        -v /opt/tb3/ns.yaml:/ns.yaml --name tb3drv tb3:humble \
+        bash -lc "$R ros2 run turtlebot3_node turtlebot3_ros -i /dev/ttyACM0 --ros-args \
+          --params-file /opt/ros/humble/share/turtlebot3_bringup/param/humble/waffle.yaml \
+          --params-file /ns.yaml" || exit 1
+
+      echo "tb3rsp: robot shape (TF from the Waffle URDF)"
+      fresh tb3rsp
+      docker run -d --restart unless-stopped $COMMON \
+        -v /opt/tb3/rsp_waffle.launch.py:/rsp_waffle.launch.py --name tb3rsp tb3:humble \
+        bash -lc "$R ros2 launch /rsp_waffle.launch.py" || exit 1
+
+      echo "tb3lidar: LDS-02 (LD08 driver)"
+      fresh tb3lidar
+      [ -e /dev/ttyUSB0 ] || echo "  warning: no /dev/ttyUSB0 yet - is the LiDAR plugged in? The container retries on its own."
+      docker run -d --restart unless-stopped $COMMON --privileged -v /dev:/dev \
+        --name tb3lidar tb3:humble \
+        bash -lc "$R ros2 run ld08_driver ld08_driver --ros-args -p frame_id:=base_scan" || exit 1
+
+  - path: /opt/tb3/install.sh
+    permissions: "0755"
+    content: |
+      #!/bin/bash
+      # First-boot install. Idempotent; the service re-runs it until it finishes. Log: /var/log/tb3-install.log
+      set -u
+      exec >>/var/log/tb3-install.log 2>&1
+      echo "===================== $(date) ====================="
+      step() { echo; echo "---------- $* ----------"; }
+      APT="apt-get -o DPkg::Lock::Timeout=900 -y -q"
+
+      step "1/5 network and clock"
+      for i in $(seq 60); do ip route | grep -q '^default' && break; sleep 5; done
+      /usr/local/sbin/clock-http.sh || true
+      date
+
+      step "2/5 avahi first (so turtlebot.local works as soon as possible), then docker"
+      if ! dpkg -s avahi-daemon >/dev/null 2>&1; then
+        $APT update || exit 1
+        DEBIAN_FRONTEND=noninteractive $APT install avahi-daemon || exit 1
+      fi
+      systemctl enable --now avahi-daemon
+      if ! command -v docker >/dev/null; then
+        $APT update || exit 1
+        DEBIAN_FRONTEND=noninteractive $APT install docker.io || exit 1
+      fi
+      systemctl enable --now docker
+      usermod -aG docker ubuntu
+
+      step "3/5 base image ros:humble-ros-base (arm64)"
+      docker image inspect ros:humble-ros-base >/dev/null 2>&1 || docker pull ros:humble-ros-base || exit 1
+
+      step "4/5 image tb3:humble"
+      # The build fails if any required package is missing, so an image that exists is complete.
+      docker image inspect tb3:humble >/dev/null 2>&1 || docker build -t tb3:humble /opt/tb3 || exit 1
+
+      step "5/5 containers, and proof that the robot is publishing"
+      /opt/tb3/containers.sh || exit 1
+      # "docker run -d" succeeds even if the program inside dies a second later. So: wait, check that
+      # all three are still running and have not restarted, and that /scan, /odom and /tf are seen.
+      # If not, exit 1: the service retries in 60 s (and containers.sh recreates the containers).
+      sleep 40
+      for c in tb3drv tb3rsp tb3lidar; do
+        S=$(docker inspect -f '{{.State.Running}} {{.RestartCount}}' "$c" 2>/dev/null)
+        if [ "$S" != "true 0" ]; then
+          echo "container $c is not running steadily ($S). Its last lines:"; docker logs --tail 15 "$c" 2>&1
+          echo "(battery low? LiDAR or OpenCR cable loose?)"; exit 1
+        fi
+      done
+      T=$(docker run --rm --network host --ipc host -e ROS_DOMAIN_ID=30 -e RMW_IMPLEMENTATION=rmw_fastrtps_cpp \
+            tb3:humble bash -lc "source /opt/ros/humble/setup.bash && timeout 30 ros2 topic list" 2>/dev/null)
+      for t in /scan /odom /tf; do
+        echo "$T" | grep -qx "$t" || { echo "topic $t not seen. Topics seen: $(echo $T)"; exit 1; }
+      done
+      echo "/scan, /odom and /tf are published."
+
+      touch /opt/tb3/.installed
+      echo; echo "DONE $(date)"
+      docker ps --format '{{.Names}}  {{.Status}}'
+
+  - path: /etc/systemd/system/tb3-install.service
+    content: |
+      [Unit]
+      Description=TurtleBot3 Waffle first-boot install (Docker + ROS 2 Humble image + containers)
+      Wants=network-online.target
+      After=network-online.target
+      ConditionPathExists=!/opt/tb3/.installed
+      StartLimitIntervalSec=0
+      [Service]
+      Type=oneshot
+      ExecStart=/opt/tb3/install.sh
+      Restart=on-failure
+      RestartSec=60
+      TimeoutStartSec=0
+      [Install]
+      WantedBy=multi-user.target
+
+  - path: /usr/local/bin/tb3
+    permissions: "0755"
+    content: |
+      #!/bin/bash
+      # The TurtleBot3 WAFFLE from its own shell. ROS 2 Humble runs in Docker, ROS domain 30.
+      #
+      #   tb3 status    the three background containers (they start by themselves at power-on)
+      #   tb3 battery   battery voltage. Do not start a session below 11.5 V
+      #   tb3 torque    True = motors powered; False = the OpenCR cut them (battery below ~11 V)
+      #   tb3 topics    what the robot publishes
+      #   tb3 teleop    drive with the keyboard. Press x SEVEN times first (speed below 0.25)
+      #   tb3 record    record the robot's topics into ~/bolsas (Ctrl-C stops and saves)
+      #   tb3 shell     a shell inside the ROS image, with the robot's settings
+      #   tb3 restart   restart the three containers (they keep their settings)
+      #   tb3 logs      the last lines each container printed
+      #   tb3 clock     is the clock right? (it must be, or SLAM fails)
+      #
+      #   tb3 recreate  delete and recreate the three containers (sudo /opt/tb3/containers.sh)
+      #   tb3 log       the first-boot install log (Ctrl-C to leave)
+      # Installed by the card's first boot (user-data written 21 Dec 2026 for the lab's Waffle).
+      ENVS="-e ROS_DOMAIN_ID=30 -e TURTLEBOT3_MODEL=waffle -e RMW_IMPLEMENTATION=rmw_fastrtps_cpp"
+      # --network host --ipc host on EVERY container: without --ipc host a container sees the others
+      # but receives nothing from them (Fast DDS shared memory). Measured on this robot, Sept 2026.
+      RUN="docker run --rm --network host --ipc host $ENVS"
+      R="source /opt/ros/humble/setup.bash &&"
+      case "${1:-help}" in
+        status)  docker ps -a --filter name=tb3 --format 'table {{.Names}}\t{{.Status}}'
+                 [ -f /opt/tb3/.installed ] || echo "First-boot install NOT finished yet: tb3 log" ;;
+        battery) $RUN tb3:humble bash -lc "$R timeout 10 ros2 topic echo /battery_state sensor_msgs/msg/BatteryState --once --field voltage" ;;
+        torque)  $RUN tb3:humble bash -lc "$R timeout 10 ros2 topic echo /sensor_state turtlebot3_msgs/msg/SensorState --once --field torque" ;;
+        topics)  $RUN tb3:humble bash -lc "$R ros2 topic list" ;;
+        teleop)  echo "Press x SEVEN times first (speed below 0.25). i forward, , back, j/l turn, k STOP."
+                 exec $RUN -it tb3:humble bash -lc "$R ros2 run teleop_twist_keyboard teleop_twist_keyboard" ;;
+        record)  mkdir -p "$HOME/bolsas"
+                 N=home_$(date +%Y%m%d_%H%M%S)
+                 echo "Recording into ~/bolsas/$N  -  Ctrl-C to stop. The files belong to root (Docker):"
+                 echo "you can read and copy them; deleting needs sudo."
+                 exec $RUN -it -v "$HOME/bolsas:/bolsas" tb3:humble bash -lc \
+                   "$R ros2 bag record -o /bolsas/$N /scan /odom /tf /tf_static /imu /joint_states /battery_state /cmd_vel" ;;
+        shell)   exec $RUN -it tb3:humble bash -lc "$R exec bash" ;;
+        restart) docker restart tb3drv tb3rsp tb3lidar && docker ps --filter name=tb3 --format '{{.Names}}  {{.Status}}' ;;
+        logs)    for c in tb3drv tb3lidar tb3rsp; do echo "== $c"; docker logs --tail 8 "$c" 2>&1; done ;;
+        clock)   timedatectl | grep -E 'Local time|synchronized'
+                 echo "If 'synchronized: no' and the time is wrong, run this on YOUR computer (not here)."
+                 echo "  Linux or Mac:        ssh -t ubuntu@turtlebot.local \"sudo date -s @\$(date +%s)\""
+                 echo "  Windows PowerShell:  \$e = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()"
+                 echo "                       ssh -t ubuntu@turtlebot.local \"sudo date -s @\$e\"" ;;
+        recreate) exec sudo /opt/tb3/containers.sh ;;
+        log)     exec tail -n 40 -f /var/log/tb3-install.log ;;
+        *)       sed -n '2,17p' "$0"
+                 [ -f /opt/tb3/.installed ] || echo "First-boot install NOT finished yet: tb3 log" ;;
+      esac
+
+  - path: /usr/local/sbin/add-wifi
+    permissions: "0755"
+    content: |
+      #!/bin/bash
+      # Teach the robot one more WiFi network, without forgetting the ones it already knows.
+      #
+      #     sudo add-wifi
+      #
+      # It asks for the network name and its password (typed hidden, twice, never shown) and writes
+      # them to /etc/netplan/60-wifi-<name>-<code>.yaml. The networks the robot already knows stay
+      # exactly as they are - the one set when the card was made lives in 50-cloud-init.yaml. netplan reads every file in
+      # /etc/netplan, so when the robot boots it joins whichever known network is in range.
+      # Running it again with the same network name replaces that network's password.
+      #
+      # It also writes 55-ethernet.yaml (once): with it, a network cable from the robot's Pi to a
+      # router gets an address too. That is your way back in if the WiFi ever fails.
+      #
+      # It only writes the settings for the next boot and restarts nothing. To forget a network:
+      #     sudo rm /etc/netplan/60-wifi-<name>-<code>.yaml
+      #
+      # Every file is written to a temporary name first (mode 600), checked by netplan, and only then
+      # put in place. If anything fails, the previous state is restored.
+      #
+      # Written 21 Dec 2026 for the lab's TurtleBot3 Waffle; revised the same day after a review.
+      # Tested against netplan's own parser on a copy of the configuration, not on the robot itself.
+      set -u
+      ROOT=${NETPLAN_ROOT:-}                 # testing only: NETPLAN_ROOT=/tmp/copy bash add_wifi.sh
+      D=$ROOT/etc/netplan
+      if [ -z "$ROOT" ] && [ "$(id -u)" != 0 ]; then
+        echo "Run it with sudo:   sudo bash $0"; exit 1
+      fi
+      [ -d "$D" ] || { echo "There is no $D - is this the robot?"; exit 1; }
+
+      # IFS= keeps spaces at either end: they are part of a name or a password.
+      IFS= read -r -p "WiFi name (SSID), exactly as your phone shows it, capitals included: " SSID || { echo; echo "No input - nothing written."; exit 1; }
+      IFS= read -r -s -p "WiFi password (hidden): " P1 || { echo; echo "No input - nothing written."; exit 1; }; echo
+      IFS= read -r -s -p "Same password again: " P2 || { echo; echo "No input - nothing written."; exit 1; }; echo
+      [ "$P1" = "$P2" ] || { echo "The two passwords differ - nothing written."; exit 1; }
+
+      umask 077
+      NEW=$D/.add_wifi.new                   # no .yaml ending: netplan ignores it until it is renamed
+      # Checks and writing in Python: a WPA password is 8 to 63 printable ASCII characters; a network
+      # name is 1 to 32 bytes with no control characters. Both are written as JSON strings (all non-ASCII
+      # as \u escapes), which YAML reads back exactly.
+      SSID="$SSID" PASS="$P1" python3 - "$NEW" <<'PY'
+      import json, os, sys, unicodedata
+      name, pw = os.environ["SSID"], os.environ["PASS"]
+      if not 1 <= len(name.encode("utf-8", "surrogateescape")) <= 32:
+          sys.exit("A WiFi name has 1 to 32 bytes - nothing written.")
+      if any(unicodedata.category(c) == "Cc" or "\udc80" <= c <= "\udcff" for c in name):
+          sys.exit("The WiFi name has a control or invalid character (a pasted line break?) - nothing written.")
+      if not (8 <= len(pw) <= 63 and all(" " <= c <= "~" for c in pw)):
+          sys.exit("A WPA password has 8 to 63 characters: letters, digits, spaces and ASCII symbols - nothing written.")
+      with open(sys.argv[1], "w") as f:
+          f.write("# Added by add_wifi.sh. The robot joins whichever known WiFi is in range at boot.\n"
+                  "# Delete this file to forget this network.\n"
+                  "network:\n"
+                  "  version: 2\n"
+                  "  wifis:\n"
+                  "    wlan0:\n"
+                  "      dhcp4: true\n"
+                  "      optional: true\n"
+                  "      access-points:\n"
+                  f"        {json.dumps(name)}:\n"
+                  f"          password: {json.dumps(pw)}\n")
+      PY
+      [ $? -eq 0 ] || { rm -f "$NEW"; exit 1; }
+      unset P1 P2
+
+      CODE=$(printf '%s' "$SSID" | sha256sum | cut -c1-8)
+      SLUG=$(printf '%s' "$SSID" | LC_ALL=C tr -c 'A-Za-z0-9' '_' | cut -c1-24)
+      F=$D/60-wifi-$SLUG-$CODE.yaml          # the code keeps "Casa-2" and "Casa_2" apart
+      E=$D/55-ethernet.yaml
+      BAK=$D/.add_wifi.bak
+      ETH_ADDED=0
+
+      fail() { echo "$1"; rm -f "$NEW" "$D/.add_wifi.eth"; exit 1; }
+      chmod 600 "$NEW" || fail "Could not protect the new file - nothing changed."
+      if [ -f "$F" ]; then cp -p "$F" "$BAK" || fail "Could not back up $F - nothing changed."; fi
+      mv "$NEW" "$F" || fail "Could not write $F - nothing changed."
+      if [ ! -f "$E" ]; then
+        printf '%s\n' "# Added by add_wifi.sh: a cable from the Pi to a router gets an address by DHCP." \
+          "network:" "  version: 2" "  ethernets:" "    eth0:" "      dhcp4: true" "      optional: true" \
+          > "$D/.add_wifi.eth" && chmod 600 "$D/.add_wifi.eth" && mv "$D/.add_wifi.eth" "$E" && ETH_ADDED=1
+      fi
+
+      gen() { if [ -n "$ROOT" ]; then netplan generate --root-dir "$ROOT"; else netplan generate; fi; }
+      # Check with netplan itself: it reads every file in /etc/netplan and refuses a broken one.
+      # "generate" writes the settings for the next start; it does not restart the network.
+      if ! OUT=$(gen 2>&1); then
+        if [ -f "$BAK" ]; then mv "$BAK" "$F"; else rm -f "$F"; fi
+        [ "$ETH_ADDED" = 1 ] && rm -f "$E"
+        gen >/dev/null 2>&1
+        echo "netplan refused the new settings, so they were undone. Nothing changed. netplan said:"
+        echo "$OUT" | grep -v -i -E 'password|psk' | head -5
+        exit 1
+      fi
+      rm -f "$BAK"
+      W=$ROOT/run/netplan/wpa-wlan0.conf
+      N=$(grep -c 'ssid=' "$W" 2>/dev/null) || N="?"
+      echo "OK: \"$SSID\" saved in $(basename "$F"). The robot now knows $N WiFi network(s), and the Ethernet port."
+      echo "Nothing was restarted: it takes effect at the next boot."
+
+  - path: /opt/tb3/README.txt
+    content: |
+      TurtleBot3 WAFFLE - card built from user-data written 21 December 2026.
+
+      ROS 2 Humble runs in Docker (Ubuntu 24.04's own ROS is Jazzy, and the lab's gpuedge is Humble).
+      ROS DOMAIN 30. The lab's Burger is 31. Never put two robots on the same domain.
+
+      First boot needs internet. Log: /var/log/tb3-install.log (or: tb3 log). It installs Docker,
+      builds the image tb3:humble and starts three containers that restart with the Pi: tb3drv
+      (wheels + OpenCR), tb3rsp (TF), tb3lidar (LDS-02). If it fails it retries 60 s later and on
+      every boot until /opt/tb3/.installed exists.
+
+      Everyday:  tb3 status | tb3 battery | tb3 teleop | tb3 torque | tb3 clock   (just 'tb3' for help)
+      Another WiFi (the lab's, a friend's):  sudo add-wifi
+
+      Traps this robot taught us:
+       - teleop starts at 0.5 m/s; the motors DISCARD commands above ~0.26. Press x seven times first.
+       - battery: below ~11 V the OpenCR cuts the motors. Do not start below 11.5 V.
+       - front = the side WITHOUT the ball casters.
+       - the clock is fixed every 5 min by clock-http.timer (no hardware clock on the Pi).
+       - shut down before switching off:  sudo shutdown now  (wait for the green LED to stop).
+
+runcmd:
+  - [systemctl, daemon-reload]
+  - [systemctl, enable, --now, clock-http.timer]
+  - [systemctl, enable, tb3-install.service]
+  - [systemctl, start, --no-block, tb3-install.service]
+  - localectl set-x11-keymap "gb" pc105
+  - setupcon -k --force || true

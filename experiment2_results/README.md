@@ -18,7 +18,9 @@ agrees.
 ## What the verifier computes
 
 - The one-sided exact Clopper–Pearson lower bound of each admission test, at
-  level 0.05 per class.
+  level 0.05 per class. For the G1 that level is nominal: its rules for counting
+  successes and refusals were drawn from watching the robot, with outcomes in
+  view (Supplementary Note 4.5).
 - The exact one-sided binomial test behind each bound.
 - The gate's decision for each class. A simulated class is admitted when its
   bound reaches the threshold, 0.80. A physical class is admitted when its
@@ -30,12 +32,18 @@ Of its 57 checks, 18 compute a value from the counts: the 12 bounds and
 decisions of Table S15, the 4 McNemar tests and the 2 bounds by light. The other
 39 compare a count in `counts.json` with the manuscript. It does not re-derive
 the figures under the other choices of Supplementary Note 4.5 (θ = 0.85, the
-shared-level bound 0.828, the counting of refusals), the error levels of Note 4.9
-(0.10 and 0.15), or the refutation thresholds of Note 4.8.
+counting of refusals), Kimi's earlier G1 test of Note 4.6 (22 of 23 on 24 starts),
+the error levels of Note 4.9 (0.10 and 0.15, nominal where they include the G1),
+or the refutation thresholds of Note 4.8.
 
-The threshold, the level and the gap were declared by people, who settled them
-with results in view; no model was told them or could change them
-(Supplementary Note 4.5). They are constants at the top of the script. No dated
+The threshold, the level and the gap are fixed with the memory but are not part
+of it (Supplementary Note 4.5; see the root README,
+[The CCM of this experiment](../README.md#the-ccm-of-this-experiment)). People
+declared all three. The declarations they explored with results in view differed
+in the threshold and the twin gap, among other rules; the recorded outcomes were
+not changed, and no model was told the threshold or could change any of them. The
+bounds depend on neither the threshold nor the gap. They are constants at the top
+of the script. No dated
 declaration in this repository fixes them: the declarations published here fix
 θ = 0.85 (see the root README, [Status](../README.md#status)).
 

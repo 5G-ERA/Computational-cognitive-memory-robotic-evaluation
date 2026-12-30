@@ -1,0 +1,208 @@
+{
+ "note": "Each file is a copy of the source named in origin. 'byte-for-byte copy' means sha256 equals source_sha256; a stripped or edited file says what was changed.",
+ "files": [
+  {
+   "path": "kit/Waffle_at_home.md",
+   "sha256": "266fee88862e9592af742ab6e69b6fddcbcf613377eb6c5b29145d7100e34691",
+   "origin": "kit given to the lab technician on 21 Dec 2026: Waffle_at_home.md",
+   "source_sha256": "b2916e0082a682e71026db2a427cf2252971f5bf6b6b98c30251d4cbb1bcc698",
+   "note": "stripped: robot login user renamed to the generic 'ubuntu' (14 places); edited: a header saying what was changed, the addressee's name removed, two notes that pc/docs/ is not included, one note on the removed keys"
+  },
+  {
+   "path": "kit/README.txt",
+   "sha256": "649c825c4d4a7d8fbef1bbcf17c9f4d930fb503c4b376ba2b6f8163af58e5686",
+   "origin": "kit: home_kit/README.txt",
+   "source_sha256": "5a40cf8d4f104a6cd11b015e9e0d613bcee5e42c5c8017b7bdb28bf560bbfe85",
+   "note": "edited: points to the guide's Markdown text, since the PDF renders are not copied"
+  },
+  {
+   "path": "kit/robot/add_wifi.sh",
+   "sha256": "824989332cd1bd9f4c2fe837f197d737bee6563b711a28256101b3f93f1e926d",
+   "origin": "kit: home_kit/robot/add_wifi.sh",
+   "source_sha256": "824989332cd1bd9f4c2fe837f197d737bee6563b711a28256101b3f93f1e926d",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "kit/robot/tb3w",
+   "sha256": "7a5bc2effc36314f0dc3551c026884fb24f244c551cb06e9abe5ef5c8bab919c",
+   "origin": "kit: home_kit/robot/tb3w",
+   "source_sha256": "8d45603d630fcb7ad8226b57ac86f35bdfd4edb728c94118d262bd37d9d57d28",
+   "note": "stripped: robot login user renamed to the generic 'ubuntu' (2 places)"
+  },
+  {
+   "path": "kit/new_sd/user-data",
+   "sha256": "4f73352bfc33b4cba74d8a9c626723a85d0e5c8ee3fa27eb1f1c11bb8bcad7d3",
+   "origin": "kit: home_kit/new_sd/user-data",
+   "source_sha256": "d92a3f0e2f9f643a4b4231569beacd3da8eb4f87f27bf56c317305163e4b1d72",
+   "note": "stripped: robot login user renamed to the generic 'ubuntu' (6 places); the 2 real SSH public keys of the lab machines removed (the placeholder for your own key is kept)"
+  },
+  {
+   "path": "kit/new_sd/network-config",
+   "sha256": "f81c777184ec5e6714672c75b14c154a76dc96b1c815a905bb510e897b2105d5",
+   "origin": "kit: home_kit/new_sd/network-config",
+   "source_sha256": "6a922bf00b9243830ff0c4377b5f8e4e2326078f008f3ccfddf9fcba2c2dbdf0",
+   "note": "stripped: robot login user renamed to the generic 'ubuntu' (1 places)"
+  },
+  {
+   "path": "kit/new_sd/prepare_sd.sh",
+   "sha256": "eae053d88b5526b00c667067e43337c0b1bfb68275f7abe2129ec17d91df9963",
+   "origin": "kit: home_kit/new_sd/prepare_sd.sh",
+   "source_sha256": "a147340425cc457ecfede43f28e352acede39fc919f5d73b9b4da46a7d4beded",
+   "note": "stripped: robot login user renamed to the generic 'ubuntu' (1 places)"
+  },
+  {
+   "path": "kit/pc/env.sh",
+   "sha256": "e1ded0678ff02ee0ed26373922a4db7072496b689f685be1357455e0624784f3",
+   "origin": "kit: home_kit/pc/env.sh",
+   "source_sha256": "e1ded0678ff02ee0ed26373922a4db7072496b689f685be1357455e0624784f3",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "kit/pc/1_slam.sh",
+   "sha256": "50552f6bc1e8256188c1b92a9c56f1d10357705c54dfdfa1d8c9988f58d174b3",
+   "origin": "kit: home_kit/pc/1_slam.sh",
+   "source_sha256": "50552f6bc1e8256188c1b92a9c56f1d10357705c54dfdfa1d8c9988f58d174b3",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "kit/pc/2_nav.sh",
+   "sha256": "67f7ae02b468ed32b44e31e420087abaa3d51c9501ab54584ca2b5516baa04ca",
+   "origin": "kit: home_kit/pc/2_nav.sh",
+   "source_sha256": "67f7ae02b468ed32b44e31e420087abaa3d51c9501ab54584ca2b5516baa04ca",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "kit/pc/3_rviz.sh",
+   "sha256": "cd35dcc7969b337bda2d00d49ff740bb53f64ac9e52f5715b33d87a193aa44b3",
+   "origin": "kit: home_kit/pc/3_rviz.sh",
+   "source_sha256": "cd35dcc7969b337bda2d00d49ff740bb53f64ac9e52f5715b33d87a193aa44b3",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "kit/pc/4_rviz_waffle.sh",
+   "sha256": "a309e3da0bc5fc22e1d7910c7e0f27bb40468efb8bd068335a1bf74f174b6212",
+   "origin": "kit: home_kit/pc/4_rviz_waffle.sh",
+   "source_sha256": "a309e3da0bc5fc22e1d7910c7e0f27bb40468efb8bd068335a1bf74f174b6212",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "kit/pc/5_nav_map.sh",
+   "sha256": "52851dc55b5ef3ef3f061476b4ea441f26bc37c4ed590ed1f35a8fb5fd5567aa",
+   "origin": "kit: home_kit/pc/5_nav_map.sh",
+   "source_sha256": "52851dc55b5ef3ef3f061476b4ea441f26bc37c4ed590ed1f35a8fb5fd5567aa",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "kit/pc/6_rviz_nav.sh",
+   "sha256": "7641b9d577c4ac5d45d5745a73d9b269c9261ae93d3b5eb8552374d0a90692ae",
+   "origin": "kit: home_kit/pc/6_rviz_nav.sh",
+   "source_sha256": "7641b9d577c4ac5d45d5745a73d9b269c9261ae93d3b5eb8552374d0a90692ae",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "kit/pc/ver.sh",
+   "sha256": "68f06396c873ab0f9daa1446805cce26d3439f25418ddebdb8b8e68a65bd2c91",
+   "origin": "kit: home_kit/pc/ver.sh",
+   "source_sha256": "68f06396c873ab0f9daa1446805cce26d3439f25418ddebdb8b8e68a65bd2c91",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "kit/pc/stop.sh",
+   "sha256": "a3fc31a9a71472187da5f8349527b9f837292d85cdcca16c22fbbf7c1d658acf",
+   "origin": "kit: home_kit/pc/stop.sh",
+   "source_sha256": "a3fc31a9a71472187da5f8349527b9f837292d85cdcca16c22fbbf7c1d658acf",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "kit/pc/go_to.py",
+   "sha256": "8d325d58006baf306fd4b96603a4068ec13dc1609eafcd9c876a45f101b406e4",
+   "origin": "kit: home_kit/pc/go_to.py",
+   "source_sha256": "8d325d58006baf306fd4b96603a4068ec13dc1609eafcd9c876a45f101b406e4",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "kit/pc/save_pose.py",
+   "sha256": "e7113a3bc31391803808d1a7b2a388bfc929dca596a9e541a33cb3df318b76ab",
+   "origin": "kit: home_kit/pc/save_pose.py",
+   "source_sha256": "e7113a3bc31391803808d1a7b2a388bfc929dca596a9e541a33cb3df318b76ab",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "kit/pc/set_pose.py",
+   "sha256": "b8603ee97dff6e0188a7caa261029f740c00adcba2e81c582c6c982df59c16dc",
+   "origin": "kit: home_kit/pc/set_pose.py",
+   "source_sha256": "b8603ee97dff6e0188a7caa261029f740c00adcba2e81c582c6c982df59c16dc",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "kit/pc/scan_fijo.py",
+   "sha256": "565ea8bc53da8df30fd6657311c58ea330625c68f92ed44043bb3343f7ac5748",
+   "origin": "kit: home_kit/pc/scan_fijo.py",
+   "source_sha256": "565ea8bc53da8df30fd6657311c58ea330625c68f92ed44043bb3343f7ac5748",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "kit/pc/waffle_nav.rviz",
+   "sha256": "b5c6b0acfbeb8b095323a260135ceca3de9d40210b35355b8a371aa5e1dd8a99",
+   "origin": "kit: home_kit/pc/waffle_nav.rviz",
+   "source_sha256": "b5c6b0acfbeb8b095323a260135ceca3de9d40210b35355b8a371aa5e1dd8a99",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "kit/pc/waffle_slam.rviz",
+   "sha256": "ad1f70000fa67230dff23ed52e35967a83002000d766fd992e5125e96caccac0",
+   "origin": "kit: home_kit/pc/waffle_slam.rviz",
+   "source_sha256": "ad1f70000fa67230dff23ed52e35967a83002000d766fd992e5125e96caccac0",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "kit/pc/config/nav2.yaml",
+   "sha256": "219b193a3c887b227349ccec3bacb4aece0bc5ca653cda09df93a01c9bee6a57",
+   "origin": "kit: home_kit/pc/config/nav2.yaml",
+   "source_sha256": "219b193a3c887b227349ccec3bacb4aece0bc5ca653cda09df93a01c9bee6a57",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "kit/pc/config/slam.yaml",
+   "sha256": "1b888b32503914925282b72d9fb1cc2a7b312a1368eccde96991cc3d09f830fc",
+   "origin": "kit: home_kit/pc/config/slam.yaml",
+   "source_sha256": "1b888b32503914925282b72d9fb1cc2a7b312a1368eccde96991cc3d09f830fc",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "map/lab.pgm",
+   "sha256": "1ac54fa5cc0787521e76657493941a905c21fffbe111a2bb3a4ac6acd9e78847",
+   "origin": "GPU workstation of the lab: ~/tb3_slam/lab.pgm, copied 30 Dec 2026",
+   "source_sha256": "1ac54fa5cc0787521e76657493941a905c21fffbe111a2bb3a4ac6acd9e78847",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "map/lab.yaml",
+   "sha256": "01219fc292196450bf1d68383b2711a3bdcf4b31060c70be3349b35e5582ffe3",
+   "origin": "GPU workstation of the lab: ~/tb3_slam/lab.yaml, copied 30 Dec 2026",
+   "source_sha256": "01219fc292196450bf1d68383b2711a3bdcf4b31060c70be3349b35e5582ffe3",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "map/lab_nav.yaml",
+   "sha256": "fe4b47934e2989f9b4b0180d88a2c96f644a1c4267d6a2aca80cb8b1eb2fad83",
+   "origin": "GPU workstation of the lab: ~/tb3_slam/lab_nav.yaml, copied 30 Dec 2026",
+   "source_sha256": "fe4b47934e2989f9b4b0180d88a2c96f644a1c4267d6a2aca80cb8b1eb2fad83",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "map/poses.yaml",
+   "sha256": "9e8c71f608650004f9a530a4ace61a938b916dbb6fa2b29cf113682380fe7d9b",
+   "origin": "GPU workstation of the lab: ~/tb3_slam/poses.yaml, copied 30 Dec 2026",
+   "source_sha256": "9e8c71f608650004f9a530a4ace61a938b916dbb6fa2b29cf113682380fe7d9b",
+   "note": "byte-for-byte copy"
+  },
+  {
+   "path": "map/puerta.yaml",
+   "sha256": "36f87b55f49a68b073eb76fffbd80b3a05c51dbd748df402183a4151ea1e2c60",
+   "origin": "GPU workstation of the lab: ~/tb3_slam/puerta.yaml, copied 30 Dec 2026",
+   "source_sha256": "36f87b55f49a68b073eb76fffbd80b3a05c51dbd748df402183a4151ea1e2c60",
+   "note": "byte-for-byte copy"
+  }
+ ]
+}

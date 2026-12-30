@@ -1,0 +1,9 @@
+# Centro de la puerta del G1 y el Summit en el mapa del Waffle (lab.pgm), 1-oct-2026.
+# Calculado con puerta_del_mapa.py: es el cuello de botella del camino más holgado de A a B,
+# un paso de ~0,71 m (0,742 m en el gemelo del Summit), y es el candidato 1 de su imagen.
+# Confirmado por Adrián el 1-oct mirando esa imagen. Precisión: una celda del mapa, 5 cm.
+# Lo usa el corte de C1: la primera muestra a menos de 1,5 m de este punto.
+puerta:
+  x: 0.595
+  y: -6.005
+  ancho_m: 0.71

@@ -5,7 +5,8 @@ Creative Commons Attribution 4.0 International licence (CC BY 4.0).
 
 This covers first_design/dataset/, docs/img/, summit_xl/datos/, the recorded runs and their
 certificates, experiment2_results/counts.json, the declarations, the frozen records of
-experiment2_current/, the figures, and the prose. The software is licensed separately,
+experiment2_current/, the TurtleBot3 lab map in turtlebot3/map/, the figures, and
+the prose. The software is licensed separately,
 under Apache-2.0: see LICENSE.
 
 Canonical text: https://creativecommons.org/licenses/by/4.0/legalcode

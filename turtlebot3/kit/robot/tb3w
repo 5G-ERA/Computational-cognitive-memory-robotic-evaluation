@@ -1,0 +1,45 @@
+#!/bin/bash
+# The TurtleBot3 WAFFLE from its own shell. ROS 2 Humble runs in Docker, ROS domain 30.
+#
+#   tb3w status    the three background containers (they start by themselves at power-on)
+#   tb3w battery   battery voltage. Do not start a session below 11.5 V
+#   tb3w torque    True = motors powered; False = the OpenCR cut them (battery below ~11 V)
+#   tb3w topics    what the robot publishes
+#   tb3w teleop    drive with the keyboard. Press x SEVEN times first (speed below 0.25)
+#   tb3w record    record the robot's topics into ~/bolsas (Ctrl-C stops and saves)
+#   tb3w shell     a shell inside the ROS image, with the robot's settings
+#   tb3w restart   restart the three containers (they keep their settings)
+#   tb3w logs      the last lines each container printed
+#   tb3w clock     is the clock right? (it must be, or SLAM fails)
+#
+# Use this, not the older "tb3" script: that one is set up for a Burger, and with no argument
+# it starts a second driver on the same serial port as tb3drv.
+# Written 21 Dec 2026 for the lab's Waffle (the robot as it was that day).
+ENVS="-e ROS_DOMAIN_ID=30 -e TURTLEBOT3_MODEL=waffle -e RMW_IMPLEMENTATION=rmw_fastrtps_cpp"
+# --network host --ipc host on EVERY container: without --ipc host a container sees the others
+# but receives nothing from them (Fast DDS shared memory). Measured on this robot, Sept 2026.
+RUN="docker run --rm --network host --ipc host $ENVS"
+R="source /opt/ros/humble/setup.bash &&"
+case "${1:-help}" in
+  status)  docker ps -a --filter name=tb3 --format 'table {{.Names}}\t{{.Status}}' ;;
+  battery) $RUN tb3:humble bash -lc "$R timeout 10 ros2 topic echo /battery_state sensor_msgs/msg/BatteryState --once --field voltage" ;;
+  torque)  $RUN tb3:humble bash -lc "$R timeout 10 ros2 topic echo /sensor_state turtlebot3_msgs/msg/SensorState --once --field torque" ;;
+  topics)  $RUN tb3:humble bash -lc "$R ros2 topic list" ;;
+  teleop)  echo "Press x SEVEN times first (speed below 0.25). i forward, , back, j/l turn, k STOP."
+           exec $RUN -it tb3:humble bash -lc "$R ros2 run teleop_twist_keyboard teleop_twist_keyboard" ;;
+  record)  mkdir -p "$HOME/bolsas"
+           N=home_$(date +%Y%m%d_%H%M%S)
+           echo "Recording into ~/bolsas/$N  -  Ctrl-C to stop. The files belong to root (Docker):"
+           echo "you can read and copy them; deleting needs sudo."
+           exec $RUN -it -v "$HOME/bolsas:/bolsas" tb3:humble bash -lc \
+             "$R ros2 bag record -o /bolsas/$N /scan /odom /tf /tf_static /imu /joint_states /battery_state /cmd_vel" ;;
+  shell)   exec $RUN -it tb3:humble bash -lc "$R exec bash" ;;
+  restart) docker restart tb3drv tb3rsp tb3lidar && docker ps --filter name=tb3 --format '{{.Names}}  {{.Status}}' ;;
+  logs)    for c in tb3drv tb3lidar tb3rsp; do echo "== $c"; docker logs --tail 8 "$c" 2>&1; done ;;
+  clock)   timedatectl | grep -E 'Local time|synchronized'
+           echo "If 'synchronized: no' and the time is wrong, run this on YOUR computer (not here)."
+           echo "  Linux or Mac:        ssh -t ubuntu@turtlebot.local \"sudo date -s @\$(date +%s)\""
+           echo "  Windows PowerShell:  \$e = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()"
+           echo "                       ssh -t ubuntu@turtlebot.local \"sudo date -s @\$e\"" ;;
+  *)       sed -n '2,15p' "$0" ;;
+esac

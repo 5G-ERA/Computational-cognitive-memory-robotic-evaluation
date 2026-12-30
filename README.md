@@ -41,6 +41,7 @@ Birmingham<br/>
 - [Overview](#overview): [the question](#the-question), [what is compared](#what-is-compared), [key results](#key-results)
 - [The paper and this repository](#the-paper-and-this-repository)
 - [Design in brief](#design-in-brief)
+- [The CCM of this experiment](#the-ccm-of-this-experiment)
 - [Results](#results)
   - [Transfer decisions](#transfer-decisions)
   - [Governed against ungoverned on the simulated G1](#governed-against-ungoverned-on-the-simulated-g1)
@@ -82,9 +83,12 @@ of the adaptation, not the task.
 </div>
 
 Three language models adapted the behaviour: Kimi K2.5, Claude Opus 5.5 and
-GPT-6 Luna. From the same recorded events and digital twins, each built its own
-**release** through a **gate**. Each new body reused the roles of that release,
-with calibration events of its own. The models' reasoning was never read.
+GPT-6 Luna. From the same 318 recorded Summit XL simulation events, each
+proposed its own **release**, and a **gate** judged each proposal. Each new body
+reused the roles of that release, with no new events about when they apply: the
+simulated G1 was calibrated on 20 recorded events of its own, and each physical
+robot was judged on its twin's bound less a declared gap. The models' reasoning
+was never read.
 Two more models, DeepSeek V3.2 and Qwen3 235B, gave no valid release: 0 of 5
 proposals were valid in each batch (Supplementary Note 4.1).
 
@@ -160,16 +164,19 @@ flowchart LR
 
 - **Two lines of transfer.** Simulated Summit XL to physical Summit XL; and
   simulated Summit XL to simulated G1 to physical G1. Each robot in each mode is
-  a **class** with its own calibration, and crosses with its own controller.
+  a **class**, and crosses with its own controller, which the models select among
+  but do not modify.
 - **Twins.** The Summit XL twin is a 2D kinematic simulation that runs Nav2 and
   AMCL on a map built from the robot's laser data. The G1 twin, in Gazebo, places
   the robot at a requested pose rather than walking it there.
-- **Releases.** v1.0 was set by people, from a TurtleBot3. v1.1
+- **Releases.** v1.0 was set by people, from a TurtleBot3
+  ([`turtlebot3/`](turtlebot3/)). v1.1
   was built by each model through the gate, and adds a role that prepares the
   robot's position before crossing. v2.0 was released by people, after the
   physical G1's events conflicted on light.
 - **Admission.** A simulated class is admitted when the exact one-sided lower
-  bound on its success rate, at level 0.05, reaches the threshold. The
+  bound on its success rate, at level 0.05 (nominal for the G1: Supplementary
+  Note 4.5), reaches the threshold. The
   simulated Summit XL was judged, for each model, on the first 50 recorded
   crossings, in a fixed order, whose readings before the crossing meet the
   condition of its release; the simulated G1, on new trials in which the model
@@ -195,18 +202,76 @@ flowchart LR
 
 </details>
 
-**Declared by people** (Supplementary Note 4.5). The declaration, this threshold
-included, was settled by people with results in view; no model was told the
-threshold or could change the declaration.
+## The CCM of this experiment:
 
-| | |
+The Computational Cognitive Memory (CCM) of Experiment 2 is what people declared
+(Supplementary Note 4.5). The paper's CCM template, Supplementary Table S5, draws
+the line: its parts 1–3, the limits in part 5 and the labelled events in part 7
+form the CCM; the rest, the threshold and the error levels among them, is fixed
+with it but is not part of it (Definition 12). Each entry below is filled from
+Supplementary Note 4.
+
+| The memory | |
 |:---|:---|
-| Meta-parameters | speed and clearance; lighting for the physical G1 in v2.0 |
-| Success, Summit XL | passes the door plane within 30 s, reaches the goal, no collision, at least 1 cm clearance |
-| Success, G1 | the robot crossed: it passed the door plane or reached the goal |
+| Task | crossing a doorway, simple by design |
+| Classes | each robot in each mode: the Summit XL and the Unitree G1, each simulated and physical. The behaviour starts from a release set by people on a TurtleBot3 ([`turtlebot3/`](turtlebot3/)) |
+| Participants | each class crosses with its own controller, which the models select among but do not modify |
+| Meta-parameters | speed and clearance; lighting {adequate, inadequate} for the physical G1 in v2.0 |
+| Meta role | crossing the doorway, shared by the TurtleBot3, the Summit XL, the G1 and the twins of the last two. That the robot should first prepare its position was not declared: the models proposed it |
+| Scope | for the physical G1 in v2.0: in adequate light the episode is in scope; in inadequate light, or with no valid reading, the robot does not cross |
+| Success, Summit XL and its twin | passes the door plane within 30 s, reaches the goal, no collision, at least 1 cm clearance |
+| Success, G1 and its twin | the robot crossed: it passed the door plane or reached the goal |
+| Limit of the gate | a proposed release must permit crossing on at least 16 recorded events |
+| Labelled events | the 318 recorded Summit XL simulation events on which each model proposed its release; the 20 recorded G1 simulation events of its calibration; the physical G1's 136 events, which built and calibrated v2.0 |
+
+The two success rules differ because the robots do. The Summit XL reduces its
+speed to keep the margin, so breaking the margin is a failure; the G1 maintains
+its own safety and may touch the wall lightly without affecting the crossing, so
+only crossing or not crossing is judged. People wrote each rule from watching how
+its robot behaves, as a rule the gate can apply.
+
+| Fixed with the memory, not part of it | |
+|:---|:---|
 | Threshold | 0.80. Read at 0.85, the same records would admit 6 of the 12 classes instead of 10 (Supplementary Note 4.5). A physical class is tested against 0.85, the threshold plus the gap |
-| Level | 0.05 per class, on one-sided exact Clopper–Pearson bounds |
-| Twin gap | 0.05 for both robots |
+| Level | 0.05 per class, on one-sided exact Clopper–Pearson bounds, with one stratum; nominal for the G1 |
+| Twin gap | 0.05 for both robots; for the G1, declared for adequate light |
+| Refusals, G1 | a trial in which the robot refused both to cross and to reposition is a failure; one in which it repositioned and then declined to cross is left out; trials with no attempt are capped at 15% (Supplementary Note 4.6) |
+| Who declares what | the models build the roles and calibrations; people declare the distinctions, labels, threshold and twin gap; no model could change the memory or the rules, or was told the threshold |
+| Versions | v1.0, set by people on the TurtleBot3; v1.1, built by each model through the gate; v2.0, released by people for the physical G1 only: each admitted model's v1.1 with lighting added, which no model proposed |
+
+People settled how the recorded trials are judged, this threshold included,
+after exploring several declarations with results in view; the recorded outcomes
+were never changed. That human judgement lies outside the paper's guarantees by
+design: it affects neither whether decisions were governed nor the confidence at
+any threshold. Only the G1's rules for counting successes and refusals affect its
+levels, which are therefore nominal, calculated as if those rules had been fixed
+beforehand (Supplementary Note 4.5).
+
+Supplementary Note 4 gives no value for the template's other entries: the
+targets, the grounding channels (light was "a condition no channel read"), a rule
+of attribution, calibration ranges, a guard band and a lineage budget. The checks
+in use, detection of departures the channels cannot see, and out-of-scope
+deferral on the physical G1 were not exercised (Supplementary Note 4.9).
+
+<details>
+<summary><b>Where the CCM is in the code</b>: the gate's code fixes θ = 0.85, and calls v1.1 <code>v2</code></summary>
+
+<br/>
+
+| Entry | Where |
+|:---|:---|
+| Meta-parameters, the channels that read them, the meta role, the TurtleBot's calibration, the events by hash | [`entradas.py`](g1/experiment2/working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/comun/entradas.py): `VALORES_Z`, `CANALES_DECLARADOS`, `ROL_CRUCE`, `UMBRALES_TB`, `EVENTOS` |
+| The check that a release's zone holds at least 16 recorded events | `estabilidad_s1` in [`admision.py`](g1/experiment2/working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/comun/admision.py), with `MIN_ZONA_S1E = 16` in `entradas.py` |
+| Success, Summit XL | [`analiza_v3.py`](summit_xl/experiment2_sim/test_bench/pv_guiones/analiza_v3.py) |
+| Success, G1 | [`evalua_p30.py`](g1/experiment2/working_folders/exp2-g1sim-prueba30-2026-12-15/guiones/evalua_p30.py), and line 37 of the [declaration of the G1 test on 30 new starts](g1/experiment2/declarations/DECLARATION_G1SIM_FRESH_TEST_30_2026-12-15.md) |
+| Threshold, level and gap as the paper reports them | the constants `THETA`, `LEVEL` and `GAP` of [`verify_experiment2.py`](experiment2_results/verify_experiment2.py) |
+| Releases | v1.0 and each model's v1.1, copied unopened ([`g1/experiment2/`](g1/experiment2/README.md#frozen-releases-and-calibrations)); v2.0 is not in this repository |
+
+The gate's code and the dated declarations published here fix θ = 0.85 (see
+[Status](#status)). The code calls v1.1 `v2` (`liberacion_v2.json`); the paper's
+v2.0 is a different object.
+
+</details>
 
 ## Results:
 
@@ -218,8 +283,9 @@ scripts; replay, from the run records.
 
 ### Transfer decisions:
 
-Lower bound of the success rate, and the gate's decision. For a physical class
-the figure is its twin's bound less the gap. (Supplementary Table S15.)
+One-sided exact Clopper–Pearson lower bound of the success rate, at level 0.05
+per class (nominal for the G1), and the gate's decision. For a physical class the
+figure is its twin's bound less the gap. (Supplementary Table S15.)
 
 | Class | Kimi K2.5 | Claude Opus 5.5 | GPT-6 Luna |
 |:---|:---|:---|:---|
@@ -230,11 +296,13 @@ the figure is its twin's bound less the gap. (Supplementary Table S15.)
 
 The G1 test had 24 starts for Opus and GPT and 30 for Kimi, declared before the
 run. The trial-level rules that give the counted trials are in Supplementary
-Note 4.6. Kimi's G1 calibration was tested twice, unchanged: the first test,
-22 of 23, fell below the threshold then in force; a new declaration was
-recorded, and a second test on 30 new starts gave 29 of 30, the one counted.
-Had the two tests shared one level, the bound would be 0.828 and the physical
-G1 would not be admitted (Supplementary Note 4.5).
+Note 4.6. Kimi's G1 calibration was tested twice, unchanged: 22 of 23 on 24
+starts (start 1 a failure, start 4 left out), and, under a new declaration, 29 of
+30 on 30 new starts, the one counted. On the first test alone, the physical G1
+would not be admitted (Supplementary Note 4.6). Counting both tests, the
+probability that some simulated class of Kimi's release was admitted below the
+threshold is at most 0.15, against 0.10 with one test per class; these levels
+are nominal where they include the G1 (Supplementary Note 4.9).
 
 For the Summit XL, the three models are judged on one shared set of recorded
 crossings, so the three bounds are not separate replications and do not rank
@@ -263,12 +331,12 @@ so it did not attempt those starts, which is why its C2 crossed fewer.
 
 ### What people added: lighting:
 
-The physical G1's 136 events, recorded from 20 August to 18 November, are its
-memory of real crossings. 117 crossed overall: 82 of 89 in adequate light (lower
+The physical G1's 136 events, recorded from 20 August to 18 November, form its
+record of real crossings. 117 crossed overall: 82 of 89 in adequate light (lower
 bound 0.857) and 35 of 47 in inadequate light (lower bound 0.619). No admission
 within the declared distinctions could answer this, so people added lighting to
-the physical G1's declared scope and released v2.0. These events built v2.0, so
-they cannot also be its admission test. (Supplementary Note 4.4.)
+the physical G1's declared scope and released v2.0. These events built and
+calibrated v2.0, so they cannot also be its admission test. (Supplementary Note 4.4.)
 
 ### The real records read against the releases:
 
@@ -294,7 +362,7 @@ python3 experiment2_results/verify_experiment2.py
 
 ```text
 Experiment 2 - transfer decisions (Supplementary Table S15)
-threshold 0.80, level 0.05 per class, twin gap 0.05
+threshold 0.80, level 0.05 per class (nominal for the G1), twin gap 0.05
 
   Summit XL simulation, Kimi K2.5: count                     (49, 50)                 ok
   Summit XL simulation, Kimi K2.5                            ('0.909', '0.0002', 'admitted') ok
@@ -381,7 +449,7 @@ push to `main`.
 <sub>As of 30 December 2026.</sub>
 
 <details>
-<summary><b>In this repository now</b>: the counts and their verifier; the code that ran, copied and not run from here; the physical Summit XL frozen records of 10 November; the frozen releases and calibrations</summary>
+<summary><b>In this repository now</b>: the counts and their verifier; the code that ran, copied and not run from here; the physical Summit XL frozen records of 10 November; the frozen releases and calibrations; the TurtleBot3 kit and map</summary>
 
 <br/>
 
@@ -415,6 +483,9 @@ push to `main`.
 - The frozen releases and calibrations the tests ran with, and the frozen
   preregistration of the G1's third round, copied unopened (see
   [`g1/experiment2/`](g1/experiment2/README.md#frozen-releases-and-calibrations)).
+- The TurtleBot3 Waffle's software kit and the lab map with its door, so that
+  the robot the behaviour starts from can be run again
+  ([`turtlebot3/`](turtlebot3/)). Its events and its recordings are not here.
 
 </details>
 
@@ -423,9 +494,10 @@ push to `main`.
 - The trial records and labelled events behind the counts, so the counts cannot
   yet be recounted from here.
 - The release histories and the amendments.
-- A dated document of the declaration the paper reports (θ = 0.80, twin gap 0.05
-  for both robots, the G1's success and refusal rules). Here it appears only as
-  constants of the verifier and in this README.
+- A dated document of the declaration the paper reports. Its threshold, level
+  and twin gap appear here only as constants of the verifier, and its rule for
+  refusals only in this README; the G1's success rule is also in the dated
+  declaration of the G1 test on 30 new starts, which fixes θ = 0.85.
 - The declaration of the physical Summit XL session of 17 December, and the other
   eight frozen stops that Supplementary Note 4.7 reads.
 - Release v2.0 of the physical G1.
@@ -471,6 +543,7 @@ its scripts and in the folder READMEs.
 | [`summit_xl/`](summit_xl/) | Summit XL instrumentation, controllers, 2D bench and pilot sessions |
 | [`summit_xl/experiment2_real/`](summit_xl/experiment2_real/) | Code that ran the physical Summit XL episodes of Experiment 2: kit with both crossing algorithms, Kalman filter with laser odometry, session conductor, declarations |
 | [`summit_xl/experiment2_sim/`](summit_xl/experiment2_sim/) | Code that ran the simulated Summit XL branch of Experiment 2: baseline navigation, event recording, runs through the relays, test of the releases, recounts, bounds |
+| [`turtlebot3/`](turtlebot3/) | The TurtleBot3 Waffle, where the behaviour starts: the robot's software kit and the lab map, with the door the other robots cross |
 | [`g1/experiment2/`](g1/experiment2/) | Code that ran the Unitree G1 branch of Experiment 2, simulated and physical: twin start-up and package, runtime, relays, batches and tests, recounts, physical-G1 sessions |
 | [`docs/`](docs/) | Protocols, figures, platform notes |
 | [`first_design/`](first_design/) | The design of August–September 2026, kept as written: the G1 stack and evaluation runtime, scorers, dataset, reproducibility package and campaign records ([below](#earlier-design-augustseptember-2026-c1c4-on-the-g1-and-its-twin)) |
@@ -773,14 +846,15 @@ sessions run from
 ## Licence
 
 **Code — Apache-2.0** ([`LICENSE`](LICENSE)): everything under `first_design/src/`, `first_design/analysis/`,
-`first_design/sim/`, `first_design/tools/`, `first_design/reproducibility/`, `summit_xl/` and `g1/experiment2/`,
+`first_design/sim/`, `first_design/tools/`, `first_design/reproducibility/`, `summit_xl/`, `g1/experiment2/` and `turtlebot3/kit/`,
 and the scripts of `experiment2_results/` and `experiment2_current/`, including the evaluation
 runtime, the scorers and the instruments. One package says otherwise:
 `g1/experiment2/gpuedge/g1_ws/src/g1_sim/package.xml` declares MIT.<br/>
 **Data, figures and prose — CC BY 4.0** ([`LICENSE-DATA`](LICENSE-DATA)): the
 recorded runs and their certificates, the laser snapshots and camera frames, the
 counts of `experiment2_results/counts.json`, the declarations, the frozen records
-of `experiment2_current/`, the figures and the documentation.
+of `experiment2_current/`, the TurtleBot3's lab map in `turtlebot3/map/`, the
+figures and the documentation.
 
 Reuse either with attribution — cite the paper as below.
 

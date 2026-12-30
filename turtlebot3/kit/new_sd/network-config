@@ -1,0 +1,25 @@
+# network-config - TurtleBot3 Waffle, for a NEW card (written 21-Dec-2026).
+#
+# WiFi by DHCP: the router gives the robot its own address. To reach it without knowing the number,
+# use its name:  ssh ubuntu@turtlebot.local  (avahi, installed on first boot). The Ethernet port also
+# gets DHCP: if the WiFi does not come up, plug in a cable and the first-boot install still runs.
+#
+# >>> The WiFi name and password are filled in by prepare_sd.sh (Linux or Mac), which hides the
+# >>> password and quotes both correctly. Editing by hand also works: replace the two TYPE-... texts,
+# >>> keep the double quotes. Use nano, gedit or Windows Notepad - NOT macOS TextEdit or Word, which
+# >>> turn " into curly quotes and break the file without telling you.
+# >>> More networks later (the lab's, for example): on the robot,  sudo add-wifi
+network:
+  version: 2
+  wifis:
+    wlan0:
+      dhcp4: true
+      regulatory-domain: GB
+      optional: true
+      access-points:
+        "TYPE-THE-WIFI-NAME-HERE":
+          password: "TYPE-THE-WIFI-PASSWORD-HERE"
+  ethernets:
+    eth0:
+      dhcp4: true
+      optional: true

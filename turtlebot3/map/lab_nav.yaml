@@ -1,0 +1,24 @@
+# The lab map, as NAVIGATION reads it. Same image as lab.yaml (lab.pgm); one number differs.
+#
+# free_thresh: 0.196 instead of 0.25 — and it matters.
+#
+# map_server turns each pixel into "free / occupied / unknown" with occ = 1 - pixel/255:
+#   occ > occupied_thresh  -> occupied
+#   occ < free_thresh      -> free
+#   otherwise              -> unknown
+# The map saver writes unknown as grey 205, and 1 - 205/255 = 0.19608. With the saver's own
+# default free_thresh of 0.25 that is BELOW the threshold, so on reload every unknown pixel
+# comes back as FREE. Measured on this map on 26-Sep-2026: 77,524 free cells, 17 unknown.
+# Everything outside the walls was free space as far as the planner knew.
+#
+# 0.196 is the ROS 1 convention, chosen so that 205 lands just ABOVE it and stays unknown.
+# Pixels a hand-edit brush left at 206+ are still read as free; 90-191 as unknown.
+#
+# lab.yaml is left exactly as saved. This file is the one navigation uses.
+image: lab.pgm
+mode: trinary
+resolution: 0.05
+origin: [-7.08, -9.53, 0]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.196
