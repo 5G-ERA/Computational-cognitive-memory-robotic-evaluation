@@ -53,6 +53,21 @@ Robotnik Summit XL and a Unitree G1, each simulated and physical. The task is
 simple by design: what varies is the body, and what is tested is the governance
 of the adaptation, not the task.
 
+<div align="center">
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="https://youtube.com/shorts/pK4w1AeS8Yg"><img src="docs/img/video_summit_xl_physical_laser_crossing.jpg" alt="Video: the physical Summit XL crossing the door with the laser-guided controller" width="200"/></a><br/>
+<sub>▶ <b>Summit XL, physical</b>: crossing the door with the laser-guided controller (<a href="summit_xl/controlador/cruza_vano.py"><code>cruza_vano.py</code></a>). Not a scored traverse: those used Nav2 alone.</sub>
+</td>
+<td align="center" width="50%">
+<a href="https://youtube.com/shorts/aBy8_dKjNI4"><img src="docs/img/video_g1_physical_door_crossing.jpg" alt="Video: the physical Unitree G1 crossing the door" width="200"/></a><br/>
+<sub>▶ <b>Unitree G1, physical</b>: crossing the door.</sub>
+</td>
+</tr>
+</table>
+</div>
+
 Three language models adapted the behaviour: Kimi K2.5, Claude Opus 5.5 and
 GPT-6 Luna. From the same recorded events and digital twins, each built its own
 **release** through a **gate**. Each new body reused the roles of that release,
