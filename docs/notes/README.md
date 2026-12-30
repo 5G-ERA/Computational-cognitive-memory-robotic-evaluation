@@ -2,7 +2,7 @@
 
 Working notes from earlier phases of the project, kept for provenance. **They are not current
 documentation** — for how the system works today start at the repository [`README`](../../README.md),
-and for what to do next at [`tasks/`](../../tasks/).
+and for what to do next at [`first_design/tasks/`](../../first_design/tasks/).
 
 Most of these were written in Spanish while the work was happening and are preserved in their
 original language on purpose: they are dated records of how a problem was actually solved, and

@@ -5,7 +5,7 @@
 """
 import csv, json, math, os, re, shutil, subprocess, sys, tempfile
 AQUI = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(AQUI, "..", ".."))
+REPO = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(AQUI, "..", "..", "first_design"))
 sys.path.insert(0, os.path.join(REPO, "src")); sys.path.insert(0, AQUI)
 import summit_run_core as core
 from g1_metrics import SEIMetrics, SensingMonitor

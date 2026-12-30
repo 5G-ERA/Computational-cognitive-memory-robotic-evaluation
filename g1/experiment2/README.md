@@ -29,7 +29,7 @@ Not copied:
   meshes: 112 MB, BSD-3-Clause.
 - The twin's container image (`g1sim:humble`), which is the original image from
   June 2026. It is never rebuilt, because a rebuilt image behaves differently: see
-  [`sim/REPRODUCIBILITY.md`](../../sim/REPRODUCIBILITY.md).
+  [`first_design/sim/REPRODUCIBILITY.md`](../../first_design/sim/REPRODUCIBILITY.md).
 - The workspace's `build/`, `install/` and `log/`.
 
 ### [`working_folders/`](working_folders/): the rounds, by folder and date

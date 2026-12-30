@@ -32,9 +32,9 @@ from std_msgs.msg import Empty, String
 import tf2_ros
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-# g1_metrics.py NO se duplica en el repo: es src/g1_metrics.py, el mismo fichero que usa el G1.
+# g1_metrics.py NO se duplica en el repo: es first_design/src/g1_metrics.py, el mismo fichero que usa el G1.
 # En el robot se despliega una copia junto a este script (despliega.sh); gana la que este al lado.
-for _d in (AQUI, os.path.join(AQUI, "..", "..", "src")):
+for _d in (AQUI, os.path.join(AQUI, "..", "..", "first_design", "src")):
     if os.path.exists(os.path.join(_d, "g1_metrics.py")):
         sys.path.insert(0, os.path.abspath(_d)); break
 sys.path.insert(0, AQUI)

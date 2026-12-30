@@ -50,11 +50,11 @@ python3 summit_xl/registro/compara_runs.py --g1 dataset/runs_stats.csv --summit 
 ```
 
 - The clearance / progression / reliability / laser-noise / localisation-confidence metrics
-  are **not reimplemented**: the logger imports [`src/g1_metrics.py`](../src/g1_metrics.py),
+  are **not reimplemented**: the logger imports [`first_design/src/g1_metrics.py`](../first_design/src/g1_metrics.py),
   the same file the G1 uses, and writes its SHA-256 into every run header.
-- Column parity is checked **against the source** of [`src/g1_goto.py`](../src/g1_goto.py),
+- Column parity is checked **against the source** of [`first_design/src/g1_goto.py`](../first_design/src/g1_goto.py),
   not against a copied list: if the G1 gains a column, the test fails.
-- The G1's own [`tools/summarize_runs.py`](../tools/summarize_runs.py) reads a Summit run
+- The G1's own [`first_design/tools/summarize_runs.py`](../first_design/tools/summarize_runs.py) reads a Summit run
   unmodified. That is one of the 20 checks.
 
 **Same name, different measurement — declared in the `defs` field of every JSON:**

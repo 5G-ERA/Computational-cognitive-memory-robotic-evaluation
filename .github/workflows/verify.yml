@@ -12,10 +12,13 @@ jobs:
       - name: Experiment 2 (bounds, tests and admission decisions from the counts)
         run: python3 experiment2_results/verify_experiment2.py
       - name: Integrity manifest (213 checksums, relative paths)
-        run: sh reproducibility/verifica.sh
+        run: sh first_design/reproducibility/verifica.sh
       - name: Negative controls of the scoring machinery
+        working-directory: first_design
         run: python3 analysis/test_dcc_omega.py
       - name: Rescore campaign v2 (primary outcomes, paired contrasts)
+        working-directory: first_design
         run: G1_DCC_MAN=$PWD/tasks/manifiestos/campana_dcc_v2.txt python3 analysis/nivel_run.py
       - name: Machine-readable results regenerate
+        working-directory: first_design
         run: python3 reproducibility/exporta_resultados.py

@@ -19,7 +19,7 @@ foxglove_bridge and pointcloud_to_laserscan** preinstalled.
 |---|---|
 | Run the twin, rebuild it from scratch, or back up the image | [`RUN_AND_REBUILD.md`](RUN_AND_REBUILD.md) |
 | Fix something odd, view the world in 3D, or switch scenario | [`TROUBLESHOOTING.md`](TROUBLESHOOTING.md) |
-| Follow the full test protocol | [`../docs/G1_Twin_Simulation_Test_Instructions.pdf`](../docs/G1_Twin_Simulation_Test_Instructions.pdf) |
+| Follow the full test protocol | [`../docs/G1_Twin_Simulation_Test_Instructions.pdf`](../../docs/G1_Twin_Simulation_Test_Instructions.pdf) |
 
 ## Access
 

@@ -62,7 +62,7 @@ of the adaptation, not the task.
 </td>
 <td align="center" width="50%">
 <a href="https://youtube.com/shorts/aBy8_dKjNI4"><img src="docs/img/video_g1_physical_door_crossing.jpg" alt="Video: the physical Unitree G1 crossing the door with its navigation and door-engagement controller" width="200"/></a><br/>
-<sub>▶ <b>Unitree G1, physical</b>: crossing the door with the G1 stack's navigation and door engagement (<a href="src/g1_goto.py"><code>g1_goto.py</code></a>; the versions that ran in Experiment 2 are in <a href="g1/experiment2/"><code>g1/experiment2/</code></a>), driven through the vendor app's WebRTC channel.</sub>
+<sub>▶ <b>Unitree G1, physical</b>: crossing the door with the G1 stack's navigation and door engagement (<a href="first_design/src/g1_goto.py"><code>g1_goto.py</code></a>; the versions that ran in Experiment 2 are in <a href="g1/experiment2/"><code>g1/experiment2/</code></a>), driven through the vendor app's WebRTC channel.</sub>
 </td>
 </tr>
 </table>
@@ -421,21 +421,22 @@ push to `main`.
 | [`summit_xl/experiment2_real/`](summit_xl/experiment2_real/) | Code that ran the physical Summit XL episodes of Experiment 2: kit with both crossing algorithms, Kalman filter with laser odometry, session conductor, declarations |
 | [`summit_xl/experiment2_sim/`](summit_xl/experiment2_sim/) | Code that ran the simulated Summit XL branch of Experiment 2: baseline navigation, event recording, runs through the relays, test of the releases, recounts, bounds |
 | [`g1/experiment2/`](g1/experiment2/) | Code that ran the Unitree G1 branch of Experiment 2, simulated and physical: twin start-up and package, runtime, relays, batches and tests, recounts, physical-G1 sessions |
+| [`docs/`](docs/) | Protocols, figures, platform notes |
+| [`first_design/`](first_design/) | The design of August–September 2026, kept as written: the G1 stack and evaluation runtime, scorers, dataset, reproducibility package and campaign records ([below](#earlier-design-augustseptember-2026-c1c4-on-the-g1-and-its-twin)) |
 
 <details>
-<summary>🗂️ <b>All other directories, and the branches</b></summary>
+<summary>🗂️ <b>Inside <code>first_design/</code>, and the branches</b></summary>
 
 <br/>
 
-| Path | Contents |
+| Path in `first_design/` | Contents |
 |:---|:---|
-| [`src/`](src/) | The G1 stack and the evaluation runtime of the first design: navigation, staging, certificates, C1–C4 conditions, role resolver |
-| [`analysis/`](analysis/) | Scorers, negative controls, variance and realism batteries of the first design |
-| [`dataset/`](dataset/) | G1 runs: per-tick samples, laser snapshots, camera frames, reference certificates |
-| [`reproducibility/`](reproducibility/) · [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) | Frozen environment, SHA256 manifest and verifier, exclusion log and machine-readable results of the first design |
-| [`tasks/`](tasks/) | Results, decision ledger, session runbooks and campaign manifests of the first design |
-| [`sim/`](sim/) | Isaac bridge, scene generator, calibrated vision emulator for the G1 twin |
-| [`docs/`](docs/) | Protocols, figures, platform notes |
+| [`src/`](first_design/src/) | The G1 stack and the evaluation runtime of the first design: navigation, staging, certificates, C1–C4 conditions, role resolver |
+| [`analysis/`](first_design/analysis/) | Scorers, negative controls, variance and realism batteries of the first design |
+| [`dataset/`](first_design/dataset/) | G1 runs: per-tick samples, laser snapshots, camera frames, reference certificates |
+| [`reproducibility/`](first_design/reproducibility/) · [`REPRODUCIBILITY.md`](first_design/REPRODUCIBILITY.md) | Frozen environment, SHA256 manifest and verifier, exclusion log and machine-readable results of the first design |
+| [`tasks/`](first_design/tasks/) | Results, decision ledger, session runbooks and campaign manifests of the first design |
+| [`sim/`](first_design/sim/) | Isaac bridge, scene generator, calibrated vision emulator for the G1 twin |
 | `meta-reasoner-2.0/` | The configuration-first DCE runtime (governance layer) |
 | `summit/` · `calib/` · `calib_luz/` · `weights/` | Reference map (the Summit's maps used as ground truth **for the G1**), camera calibration, staged light tandas, model weights |
 | `config/` · `state/` · `data/` | Runtime configuration and state |
@@ -479,8 +480,8 @@ push to `main`.
 <div align="center">
 
 [![Paper](https://img.shields.io/badge/paper-V5.8_·_Supplementary_Note_8-2a5d8f?style=flat-square)](#citing)
-[![Reproducibility](https://img.shields.io/badge/reproducibility-213_checksums_·_frozen_env-0f6e77?style=flat-square)](REPRODUCIBILITY.md)
-[![Isaac Sim](https://img.shields.io/badge/Isaac_Sim-5.1.0-76B900?style=flat-square&logo=nvidia&logoColor=white)](sim/)
+[![Reproducibility](https://img.shields.io/badge/reproducibility-213_checksums_·_frozen_env-0f6e77?style=flat-square)](first_design/REPRODUCIBILITY.md)
+[![Isaac Sim](https://img.shields.io/badge/Isaac_Sim-5.1.0-76B900?style=flat-square&logo=nvidia&logoColor=white)](first_design/sim/)
 [![Robot](https://img.shields.io/badge/robot-Unitree_G1_"Air"-444?style=flat-square)](#the-platform)
 
 <img src="docs/img/mission.png" alt="Real recorded trajectories: five clean crossings, and one run where the laser lied" width="880"/>
@@ -532,7 +533,7 @@ Unit of analysis: the run; contrasts are paired within-run differences over the
 <sub>One dot per run, n=30, paired within-run. **This plots the three contrasts against C4**,
 not all five in the table: C3−C1 and C2−C1 are the single-axis contrasts, and both are
 **negative** — their numbers are in the table above and their full distributions in
-[`tasks/RESULTADOS_ISAAC_V2.md`](tasks/RESULTADOS_ISAAC_V2.md).</sub>
+[`first_design/tasks/RESULTADOS_ISAAC_V2.md`](first_design/tasks/RESULTADOS_ISAAC_V2.md).</sub>
 
 </div>
 
@@ -542,9 +543,9 @@ not all five in the table: C3−C1 and C2−C1 are the single-axis contrasts, an
 > transitions: C4 adopts **34/40** demanded switches at 0.6 s median delay; the
 > temporal incumbent misses 68% of them.
 
-Full tables: [`tasks/RESULTADOS_ISAAC_V2.md`](tasks/RESULTADOS_ISAAC_V2.md) ·
+Full tables: [`first_design/tasks/RESULTADOS_ISAAC_V2.md`](first_design/tasks/RESULTADOS_ISAAC_V2.md) ·
 machine-readable:
-[`reproducibility/resultados_stage2_dev.json`](reproducibility/resultados_stage2_dev.json)
+[`first_design/reproducibility/resultados_stage2_dev.json`](first_design/reproducibility/resultados_stage2_dev.json)
 
 > [!NOTE]
 > **Tier disclaimer.** Everything here is the **development stage** of the paper's
@@ -594,7 +595,7 @@ flowchart LR
 The twin is calibrated channel by channel against **132 real runs** — motion
 (VSCALE · TAU · interface latency · wall-clock pace), the app's LiDAR filter, the
 WebRTC-throttled vision channel, per-label detection curves — every constant with
-its derivation in [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) §5.
+its derivation in [`first_design/REPRODUCIBILITY.md`](first_design/REPRODUCIBILITY.md) §5.
 
 <div align="center">
 
@@ -622,10 +623,10 @@ real map driving the robot's own Nav2 parameters, and three pilot sessions kept
 in the open — including [the diagnoses that were withdrawn](summit_xl/#withdrawn).
 
 It shares this repository because it shares the data schema, not merely the
-subject: the Summit's run logger imports [`src/g1_metrics.py`](src/g1_metrics.py)
+subject: the Summit's run logger imports [`first_design/src/g1_metrics.py`](first_design/src/g1_metrics.py)
 rather than reimplementing it, emits the same `g1_goto_run/v1` JSON and the same
 71 `runs_stats.csv` columns, and is tested against the source of
-[`src/g1_goto.py`](src/g1_goto.py) so the two robots cannot silently drift apart.
+[`first_design/src/g1_goto.py`](first_design/src/g1_goto.py) so the two robots cannot silently drift apart.
 Where a column *cannot* mean the same thing on both bodies — `collisions` is the
 case, because the Summit's odometry is open-loop — the difference is measured
 differently and declared in every run it writes.
@@ -656,7 +657,7 @@ diagnostic, witness excluded, instrument redesigned and re-validated):
 <sub>The redesigned coverage instrument, live: with glass staged (blue) it sustains
 the resolver's ground through the doorway approach; the control leg (orange) never
 crosses it. Exclusions are logged, never silent:
-[`reproducibility/EXCLUSIONES.md`](reproducibility/EXCLUSIONES.md).</sub>
+[`first_design/reproducibility/EXCLUSIONES.md`](first_design/reproducibility/EXCLUSIONES.md).</sub>
 
 </div>
 
@@ -669,13 +670,13 @@ pass". The prose and the data schema are English.)</sub>
 
 ```bash
 git clone https://github.com/5G-ERA/Computational-cognitive-memory-robotic-evaluation.git
-cd Computational-cognitive-memory-robotic-evaluation
+cd Computational-cognitive-memory-robotic-evaluation/first_design   # the first design and its manifest
 pip install -r requirements.txt          # frozen env: reproducibility/requirements-frozen.txt
 
 sh reproducibility/verifica.sh           # integrity: 213-entry SHA256 manifest, relative paths
 python3 analysis/test_dcc_omega.py       # 5 negative controls of the scoring machinery
-G1_DCC_MAN=$PWD/tasks/manifiestos/campana_dcc_v2.txt python3 analysis/nivel_run.py
-G1_DCC_MAN=$PWD/tasks/manifiestos/campana_dcc_v2.txt python3 analysis/corre_secundarios.py
+TZ=UTC G1_DCC_MAN=$PWD/tasks/manifiestos/campana_dcc_v2.txt python3 analysis/nivel_run.py      # in UTC, as the CI
+TZ=UTC G1_DCC_MAN=$PWD/tasks/manifiestos/campana_dcc_v2.txt python3 analysis/corre_secundarios.py
 python3 reproducibility/exporta_resultados.py   # machine-readable json + csv
 ```
 
@@ -698,6 +699,7 @@ every push.
 <br/>
 
 ```bash
+cd first_design
 python3 src/campana_dcc_v2.py            # full campaign, resumable, appends to the v2 manifest
 python3 src/guion.py T8 --destino B      # one staged scenario (zone-triggered glass + light)
 python3 src/guion.py T3 --seco           # dry run: print a schedule without the robot
@@ -706,7 +708,7 @@ python3 src/guion.py T3 --seco           # dry run: print a schedule without the
 Twin runs reproduce *statistically*, not bit-identically (declared: the sensor
 noise draw is unseeded); the recorded dataset is the frozen evidence. Real-robot
 sessions run from
-[`tasks/SESSION_PREP_GATE_AB.md`](tasks/SESSION_PREP_GATE_AB.md).
+[`first_design/tasks/SESSION_PREP_GATE_AB.md`](first_design/tasks/SESSION_PREP_GATE_AB.md).
 
 </details>
 
@@ -716,8 +718,8 @@ sessions run from
 
 ## Licence
 
-**Code — Apache-2.0** ([`LICENSE`](LICENSE)): everything under `src/`, `analysis/`,
-`sim/`, `tools/`, `reproducibility/` and `summit_xl/`, including the evaluation
+**Code — Apache-2.0** ([`LICENSE`](LICENSE)): everything under `first_design/src/`, `first_design/analysis/`,
+`first_design/sim/`, `first_design/tools/`, `first_design/reproducibility/` and `summit_xl/`, including the evaluation
 runtime, the scorers and the instruments.<br/>
 **Data, figures and prose — CC BY 4.0** ([`LICENSE-DATA`](LICENSE-DATA)): the
 recorded runs and their certificates, the laser snapshots and camera frames, the
