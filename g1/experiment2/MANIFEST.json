@@ -4411,6 +4411,24 @@
    "sha256": "e4db30b284edd8dcddb0deb5e1351ed801f47862799c4d6b30255e49cd8cabcb",
    "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/runtime/despliegue_r3/PREREGISTRO_RONDA3.md",
    "note": "frozen; copied unopened"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/ENTRADAS_PERSONAS.md",
+   "sha256": "139738bff0545554479d7258fabc37ca3ac4b4e0579853ba5c9d595cec023d5b",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/ENTRADAS_PERSONAS.md (copied 30 December 2026)",
+   "note": "people's inputs behind release v1.0 and the TurtleBot's calibration, approved 3 Dec 2026; hashed in entradas.py; copied unopened"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/eventos/eventos_TB.jsonl",
+   "sha256": "55a53deb9e989072af007e51137b071f3c4a5f77163dc7239e154ff9e845990c",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/eventos/eventos_TB.jsonl (copied 30 December 2026)",
+   "note": "the TurtleBot's events, replaced by eventos_TB_v2.jsonl; hashed in entradas.py; copied unopened"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/eventos/eventos_TB_v2.jsonl",
+   "sha256": "592b62b74f4d1f10834ed35b9ca469196274f1721cf0c48bdb50ac2fafd03f31",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/eventos/eventos_TB_v2.jsonl (copied 30 December 2026)",
+   "note": "the TurtleBot's events that the gate reads; hashed in entradas.py; copied unopened"
   }
  ]
 }

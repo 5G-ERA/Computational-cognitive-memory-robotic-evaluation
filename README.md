@@ -485,7 +485,8 @@ push to `main`.
   [`g1/experiment2/`](g1/experiment2/README.md#frozen-releases-and-calibrations)).
 - The TurtleBot3 Waffle's software kit and the lab map with its door, so that
   the robot the behaviour starts from can be run again
-  ([`turtlebot3/`](turtlebot3/)). Its events and its recordings are not here.
+  ([`turtlebot3/`](turtlebot3/)), with its events and the inputs people set for
+  v1.0, copied unopened. Its recordings are not here.
 
 </details>
 

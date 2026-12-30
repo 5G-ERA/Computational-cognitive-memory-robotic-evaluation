@@ -31,7 +31,12 @@ in Supplementary Table S15.
   proposed release that disagrees with the TurtleBot's events is rejected
   (`desacuerdo_tb` in
   [`acuerdo.py`](../g1/experiment2/working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/comun/acuerdo.py)
-  and `esquemas.py`). Those events are not in this repository: see below.
+  and `esquemas.py`). Those events are
+  [`eventos/eventos_TB_v2.jsonl`](../g1/experiment2/working_folders/exp2-g1-ronda3-2026-12-03/eventos/eventos_TB_v2.jsonl), which replaced
+  [`eventos_TB.jsonl`](../g1/experiment2/working_folders/exp2-g1-ronda3-2026-12-03/eventos/eventos_TB.jsonl), and the inputs people set for
+  v1.0 and for the TurtleBot's calibration are
+  [`ENTRADAS_PERSONAS.md`](../g1/experiment2/working_folders/exp2-g1-ronda3-2026-12-03/ENTRADAS_PERSONAS.md) (approved on 3 December 2026).
+  All three are copied unopened, with the hashes that `entradas.py` checks.
 
 ## The robot
 
@@ -117,7 +122,4 @@ on the lab screen.
   card built today may differ from the robot's.
 - Not in this repository: the two trips recorded on 1 October 2026 (A to B and
   B to A, 40 MB, on the lab's GPU workstation), which checked the recording
-  pipeline; the TurtleBot's events that the gate reads, `eventos_TB_v2.jsonl`
-  (SHA-256 `592b62b74f4d1f10…`) and the one it replaced, `eventos_TB.jsonl`; and
-  the document in which people set v1.0 and the TurtleBot's calibration,
-  `ENTRADAS_PERSONAS.md` (SHA-256 `139738bff0545554…`, 3 December 2026).
+  pipeline, and the evidence package the TurtleBot's events were built from.
