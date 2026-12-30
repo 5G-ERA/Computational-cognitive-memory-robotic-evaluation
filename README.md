@@ -13,11 +13,33 @@ Birmingham<br/>
 [![verify](https://github.com/5G-ERA/Computational-cognitive-memory-robotic-evaluation/actions/workflows/verify.yml/badge.svg)](https://github.com/5G-ERA/Computational-cognitive-memory-robotic-evaluation/actions/workflows/verify.yml)
 [![Robots](https://img.shields.io/badge/robots-TurtleBot3_·_Summit_XL_·_Unitree_G1-444?style=flat-square)](#design-in-brief)
 [![Models](https://img.shields.io/badge/models-Kimi_·_Claude_Opus_·_GPT--Luna-8a2be2?style=flat-square)](#design-in-brief)
-[![Licence](https://img.shields.io/badge/licence-Apache--2.0_·_CC_BY_4.0-750014?style=flat-square)](LICENSE)
+[![Licence](https://img.shields.io/badge/licence-Apache--2.0_·_CC_BY_4.0-750014?style=flat-square)](#licence)<br/>
+[![C3 on the simulated G1: 0 actions outside its release](https://img.shields.io/badge/C3_on_the_simulated_G1-0_actions_outside_its_release-1a7f37?style=flat-square)](#governed-against-ungoverned-on-the-simulated-g1)
+[![Admitted at 0.80: simulated 6 of 6, physical from twin 4 of 6](https://img.shields.io/badge/admitted_at_0.80-simulated_6_of_6_·_physical_from_twin_4_of_6-555?style=flat-square)](#transfer-decisions)
+
+**[Overview](#overview)** · **[Paper ↔ repository](#the-paper-and-this-repository)** ·
+**[Design](#design-in-brief)** · **[Results](#results)** ·
+**[Check](#check-the-results)** · **[Status](#status)** · **[Map](#repository-map)** ·
+**[Earlier design, Nov 2026](#earlier-design-november-2026-c2-c25-and-c3-on-frozen-records)** ·
+**[Earlier design, Aug–Sep 2026](#earlier-design-augustseptember-2026-c1c4-on-the-g1-and-its-twin)** ·
+**[Licence](#licence)** · **[Citing](#citing)**
 
 </div>
 
 ---
+
+<a name="check-the-figures"></a>
+
+> [!TIP]
+> **Check the figures:**
+>
+> ```bash
+> python3 experiment2_results/verify_experiment2.py
+> ```
+>
+> Offline, standard library only, no model call and no robot. It re-derives every
+> bound, test and admission decision from the counts and compares each with the
+> manuscript. It does **not** recount the trials: see [Status](#status).
 
 ## Overview
 
@@ -47,7 +69,12 @@ with calibration events of its own. The models' reasoning was never read.
 C1 is the manuscript's current name for this arm. Earlier versions, and the key in
 [`experiment2_results/counts.json`](experiment2_results/counts.json), call it B1.
 
-### Key objectives:
+<a name="key-objectives"></a>
+
+<details>
+<summary>🎯 <b>Key objectives</b></summary>
+
+<br/>
 
 1. **Adaptation.** Does each model build a release through the gate, and does
    each new body reuse its roles?
@@ -58,48 +85,29 @@ C1 is the manuscript's current name for this arm. Earlier versions, and the key 
 4. **What people added.** When the records conflict on a distinction that no
    channel reads, is it located and handed back to people?
 
+</details>
+
 ### Key results:
 
-- **Governance held with every model.** On the simulated G1, C3 never acted outside its release (0 of 46 for Kimi, 0 of 47 for Opus, 0 of 46 for GPT), and each of its decisions was reproduced by replay with no differences. Unregulated, C2 acted outside it 8 of 38 times for Kimi, 0 of 35 times for Opus, 24 of 48 times for GPT.
-- **Every simulated class was admitted** at the declared threshold of 0.80. The twins carried both physical robots for Kimi and Opus; the branch of GPT was rejected at both.
-- **Crossings.** From the same 24 starts, C3 crossed 22, 23 and 23 times and C2 19, 11 and 24 (Kimi, Opus, GPT). Governance bounds what may be done, not whether it succeeds.
-- **What people added.** The physical G1's 136 recorded events conflicted on light, which no channel read: 82 of 89 crossed in adequate light and 35 of 47 in inadequate light. People added lighting and released v2.0.
+- 🛡️ **Governance held with every model.** On the simulated G1, C3 never acted outside its release (0 of 46 for Kimi, 0 of 47 for Opus, 0 of 46 for GPT), and each of its decisions was reproduced by replay with no differences. Unregulated, C2 acted outside it 8 of 38 times for Kimi, 0 of 35 times for Opus, 24 of 48 times for GPT.
+- ✅ **Every simulated class was admitted** at the declared threshold of 0.80. The twins carried both physical robots for Kimi and Opus; the branch of GPT was rejected at both.
+- 🚪 **Crossings.** From the same 24 starts, C3 crossed 22, 23 and 23 times and C2 19, 11 and 24 (Kimi, Opus, GPT). Governance bounds what may be done, not whether it succeeds.
+- 💡 **What people added.** The physical G1's 136 recorded events conflicted on light, which no channel read: 82 of 89 crossed in adequate light and 35 of 47 in inadequate light. People added lighting and released v2.0.
 
-### What it does not show:
+<a name="what-it-does-not-show"></a>
 
-- **No real crossing entered an admission**: each physical admission holds
-  conditionally on the declared twin gap. The real crossings run afterwards
-  (5 of 5 on each robot under each release admitted for it, Supplementary
-  Note 4.8) changed no result and are not yet in this repository.
-- C2 keeps no release, so its decisions cannot be replayed.
-- The samples do not establish statistically that margins are narrower on the G1
-  than on the Summit XL.
-- Detection of departures the channels cannot see, and out-of-scope deferral on
-  the physical G1, were not exercised.
-
-### Check the figures:
-
-```bash
-python3 experiment2_results/verify_experiment2.py
-```
-
-Offline, standard library only, no model call and no robot. It re-derives every
-bound, test and admission decision from the counts and compares each with the
-manuscript. It does **not** recount the trials: see [Status](#status).
-
-## Contents:
-
-- [Overview](#overview)
-- [The paper and this repository](#the-paper-and-this-repository)
-- [Design in brief](#design-in-brief)
-- [Results](#results)
-- [Check the results](#check-the-results)
-- [Status](#status)
-- [Repository map](#repository-map)
-- [Earlier design, November 2026](#earlier-design-november-2026-c2-c25-and-c3-on-frozen-records)
-- [Earlier design, August–September 2026](#earlier-design-augustseptember-2026-c1c4-on-the-g1-and-its-twin)
-- [Licence](#licence)
-- [Citing](#citing)
+> [!IMPORTANT]
+> **What it does not show:**
+>
+> - **No real crossing entered an admission**: each physical admission holds
+>   conditionally on the declared twin gap. The real crossings run afterwards
+>   (5 of 5 on each robot under each release admitted for it, Supplementary
+>   Note 4.8) changed no result and are not yet in this repository.
+> - C2 keeps no release, so its decisions cannot be replayed.
+> - The samples do not establish statistically that margins are narrower on the G1
+>   than on the Summit XL.
+> - Detection of departures the channels cannot see, and out-of-scope deferral on
+>   the physical G1, were not exercised.
 
 ## The paper and this repository:
 
@@ -126,12 +134,14 @@ flowchart LR
     SS --> GS
     GS -->|"twin"| GP
 
-    style TB fill:#44444422,stroke:#444444
+    style TB fill:#88888822,stroke:#888888
     style SS fill:#0F6E7722,stroke:#0F6E77
     style GS fill:#0F6E7722,stroke:#0F6E77
     style SP fill:#9E4E2C22,stroke:#9E4E2C
     style GP fill:#9E4E2C22,stroke:#9E4E2C
 ```
+
+<sub>Grey: the robot the behaviour comes from · teal: simulation · rust: physical.</sub>
 
 - **Two lines of transfer.** Simulated Summit XL to physical Summit XL; and
   simulated Summit XL to simulated G1 to physical G1. Each robot in each mode is
@@ -139,16 +149,6 @@ flowchart LR
 - **Twins.** The Summit XL twin is a 2D kinematic simulation that runs Nav2 and
   AMCL on a map built from the robot's laser data. The G1 twin, in Gazebo, places
   the robot at a requested pose rather than walking it there.
-- **Two ways through the door on the Summit XL.** The Summit carries two
-  navigation algorithms for the crossing: Nav2 (ROS 2, with the map and AMCL),
-  and a laser-guided door crossing written for this project by Claude
-  ([`cruza_vano.py`](summit_xl/controlador/cruza_vano.py); the version that ran
-  is in [`summit_xl/experiment2_real/`](summit_xl/experiment2_real/)), which finds the
-  doorway in the laser scan and steers along its axis without the map or AMCL.
-  In the kit's laser mode, Nav2 drives the robot to the stop in front of the door
-  and the kit then hands over to the laser crossing automatically. The scored
-  traverses on the physical Summit XL crossed with Nav2 alone, as decided on
-  23 November 2026: basic Nav2, with nothing that optimises the door crossing.
 - **Releases.** v1.0 was set by people, from a TurtleBot3. v1.1
   was built by each model through the gate, and adds a role that prepares the
   robot's position before crossing. v2.0 was released by people, after the
@@ -161,6 +161,24 @@ flowchart LR
   chose among permitted actions, so each G1 bound concerns the release together
   with that model (Supplementary Notes 4.3 and 4.9). A physical class is
   admitted when its twin's bound, less a declared gap, reaches the threshold.
+
+<details>
+<summary>🧭 <b>Two ways through the door on the Summit XL</b>: the scored traverses on the physical Summit XL crossed with Nav2 alone</summary>
+
+<br/>
+
+- **Two ways through the door on the Summit XL.** The Summit carries two
+  navigation algorithms for the crossing: Nav2 (ROS 2, with the map and AMCL),
+  and a laser-guided door crossing written for this project by Claude
+  ([`cruza_vano.py`](summit_xl/controlador/cruza_vano.py); the version that ran
+  is in [`summit_xl/experiment2_real/`](summit_xl/experiment2_real/)), which finds the
+  doorway in the laser scan and steers along its axis without the map or AMCL.
+  In the kit's laser mode, Nav2 drives the robot to the stop in front of the door
+  and the kit then hands over to the laser crossing automatically. The scored
+  traverses on the physical Summit XL crossed with Nav2 alone, as decided on
+  23 November 2026: basic Nav2, with nothing that optimises the door crossing.
+
+</details>
 
 **Declared by people** (Supplementary Note 4.5). The declaration, this threshold
 included, was settled by people with results in view; no model was told the
@@ -190,10 +208,10 @@ the figure is its twin's bound less the gap. (Supplementary Table S15.)
 
 | Class | Kimi K2.5 | Claude Opus 5.5 | GPT-6 Luna |
 |:---|:---|:---|:---|
-| Summit XL, simulation | 49 of 50 · 0.909 · admitted | 50 of 50 · 0.942 · admitted | 46 of 50 · 0.826 · admitted |
-| Summit XL, physical, from twin | 0.859 · admitted | 0.892 · admitted | 0.776 · **rejected** |
-| G1, simulation | 29 of 30 · 0.851 · admitted | 23 of 23 · 0.878 · admitted | 23 of 24 · 0.817 · admitted |
-| G1, physical, from twin | 0.801 · admitted | 0.828 · admitted | 0.767 · **rejected** |
+| Summit XL, simulation | 49 of 50 · 0.909 · ✅ admitted | 50 of 50 · 0.942 · ✅ admitted | 46 of 50 · 0.826 · ✅ admitted |
+| Summit XL, physical, from twin | 0.859 · ✅ admitted | 0.892 · ✅ admitted | 0.776 · ❌ **rejected** |
+| G1, simulation | 29 of 30 · 0.851 · ✅ admitted | 23 of 23 · 0.878 · ✅ admitted | 23 of 24 · 0.817 · ✅ admitted |
+| G1, physical, from twin | 0.801 · ✅ admitted | 0.828 · ✅ admitted | 0.767 · ❌ **rejected** |
 
 The G1 test had 24 starts for Opus and GPT and 30 for Kimi, declared before the
 run. The trial-level rules that give the counted trials are in Supplementary
@@ -247,7 +265,7 @@ python3 experiment2_results/verify_experiment2.py
 ```
 
 <details>
-<summary>Expected output</summary>
+<summary>📋 <b>Expected output</b></summary>
 
 ```text
 Experiment 2 - transfer decisions (Supplementary Table S15)
@@ -337,7 +355,10 @@ push to `main`.
 
 <sub>As of 29 December 2026.</sub>
 
-**In this repository now**:
+<details>
+<summary>📦 <b>In this repository now</b>: the counts and their verifier; the code that ran, copied and not run from here; the physical Summit XL frozen records of 10 November; the frozen releases and calibrations</summary>
+
+<br/>
 
 - The aggregate counts of the final dataset and the script that re-derives every
   bound, test and admission decision from them:
@@ -359,7 +380,9 @@ push to `main`.
   preregistration of the G1's third round, copied unopened (see
   [`g1/experiment2/`](g1/experiment2/README.md#frozen-releases-and-calibrations)).
 
-**Not yet in this repository**
+</details>
+
+**⏳ Not yet in this repository**
 
 - The trial records and labelled events behind the counts, so the counts cannot
   yet be recounted from here.
@@ -383,6 +406,14 @@ push to `main`.
 | [`summit_xl/experiment2_real/`](summit_xl/experiment2_real/) | Code that ran the physical Summit XL episodes of Experiment 2: kit with both crossing algorithms, Kalman filter with laser odometry, session conductor, declarations |
 | [`summit_xl/experiment2_sim/`](summit_xl/experiment2_sim/) | Code that ran the simulated Summit XL branch of Experiment 2: baseline navigation, event recording, runs through the relays, test of the releases, recounts, bounds |
 | [`g1/experiment2/`](g1/experiment2/) | Code that ran the Unitree G1 branch of Experiment 2, simulated and physical: twin start-up and package, runtime, relays, batches and tests, recounts, physical-G1 sessions |
+
+<details>
+<summary>🗂️ <b>All other directories, and the branches</b></summary>
+
+<br/>
+
+| Path | Contents |
+|:---|:---|
 | [`src/`](src/) | The G1 stack and the evaluation runtime of the first design: navigation, staging, certificates, C1–C4 conditions, role resolver |
 | [`analysis/`](analysis/) | Scorers, negative controls, variance and realism batteries of the first design |
 | [`dataset/`](dataset/) | G1 runs: per-tick samples, laser snapshots, camera frames, reference certificates |
@@ -390,14 +421,6 @@ push to `main`.
 | [`tasks/`](tasks/) | Results, decision ledger, session runbooks and campaign manifests of the first design |
 | [`sim/`](sim/) | Isaac bridge, scene generator, calibrated vision emulator for the G1 twin |
 | [`docs/`](docs/) | Protocols, figures, platform notes |
-
-<details>
-<summary>All directories and branches</summary>
-
-<br/>
-
-| Path | Contents |
-|:---|:---|
 | `meta-reasoner-2.0/` | The configuration-first DCE runtime (governance layer) |
 | `summit/` · `calib/` · `calib_luz/` · `weights/` | Reference map (the Summit's maps used as ground truth **for the G1**), camera calibration, staged light tandas, model weights |
 | `config/` · `state/` · `data/` | Runtime configuration and state |
@@ -432,6 +455,11 @@ push to `main`.
 > kept as written, for the audit trail. Its numbers are development-tier results
 > of that design; **they are not results of Experiment 2 as reported in the paper**, and the
 > frozen confirmatory C1–C4 evaluation it describes was never run.
+
+<details>
+<summary>🗄️ <b>Open the August–September design, kept as written</b>: results at a glance, the platform, the Summit XL in that design, the evaluation lifecycle, how to reproduce its numbers</summary>
+
+<br/>
 
 <div align="center">
 
@@ -664,6 +692,8 @@ Twin runs reproduce *statistically*, not bit-identically (declared: the sensor
 noise draw is unseeded); the recorded dataset is the frozen evidence. Real-robot
 sessions run from
 [`tasks/SESSION_PREP_GATE_AB.md`](tasks/SESSION_PREP_GATE_AB.md).
+
+</details>
 
 </details>
 
