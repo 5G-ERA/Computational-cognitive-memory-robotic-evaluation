@@ -6,7 +6,7 @@ Supplementary Tables S14 and S15, Supplementary Notes 4.4 and 4.7).
 | File | What it is |
 |:---|:---|
 | [`counts.json`](counts.json) | Aggregate counts of the final dataset. Counts only: no model answer, no release text, no trial row |
-| [`verify_experiment2.py`](verify_experiment2.py) | Re-derives every bound, test and admission decision from those counts and compares each with the manuscript |
+| [`verify_experiment2.py`](verify_experiment2.py) | Re-derives the bounds, tests and admission decisions of Tables S14 and S15 and Note 4.4 from those counts, and compares them and the counts with the manuscript |
 
 ```bash
 python3 experiment2_results/verify_experiment2.py
@@ -26,9 +26,18 @@ agrees.
 - The exact McNemar test of C3 against C2 on the same starts, one-sided for C3
   crossing more.
 
+Of its 57 checks, 18 compute a value from the counts: the 12 bounds and
+decisions of Table S15, the 4 McNemar tests and the 2 bounds by light. The other
+39 compare a count in `counts.json` with the manuscript. It does not re-derive
+the figures under the other choices of Supplementary Note 4.5 (θ = 0.85, the
+shared-level bound 0.828, the counting of refusals), the error levels of Note 4.9
+(0.10 and 0.15), or the refutation thresholds of Note 4.8.
+
 The threshold, the level and the gap were declared by people, who settled them
 with results in view; no model was told them or could change them
-(Supplementary Note 4.5). They are constants at the top of the script.
+(Supplementary Note 4.5). They are constants at the top of the script. No dated
+declaration in this repository fixes them: the declarations published here fix
+θ = 0.85 (see the root README, [Status](../README.md#status)).
 
 ## What is in `counts.json`
 
@@ -49,8 +58,12 @@ with results in view; no model was told them or could change them
   governed-against-ungoverned comparison, the real-record reading and the
   physical G1's events were counted twice, the second time blind and with
   separate code; actions outside the release, with two scripts; replay, from the
-  run records. Those records, and the counting code, are not yet in this
-  repository, so `sources_sha256` names files you cannot yet open.
+  run records. Those records are not yet in this repository, so
+  `sources_sha256` names files you cannot yet open. Much of the counting code
+  is here, in the working folders of [`g1/experiment2/`](../g1/experiment2/) and
+  [`summit_xl/experiment2_sim/`](../summit_xl/experiment2_sim/), but nothing yet
+  maps each count to its script, and the scripts behind `recalculo_v7` and
+  `significacion_v7` are not here.
 - The counters worked from codes, counts and hashes, not from the models'
   answers.
 - The construction counts of Fig. 4a and Supplementary Table S13 are not in this file.

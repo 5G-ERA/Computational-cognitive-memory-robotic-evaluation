@@ -54,4 +54,8 @@ under 1 cm, and identical outcomes under a fixed seed.
   The 1 cm clearance rule applies to the door crossing only.
 - **Not run on the real robot.** The physical Summit XL runs Nav2 1.1.17 (bench: 1.1.20) and
   its DWB loop misses 20 Hz in more than half of its cycles. Applying B1 to the robot is a
-  separate, supervised step.
+  separate, supervised step. *(Written when B1 was frozen. From 11 December B1 was applied
+  to the physical Summit XL
+  ([`../experiment2_real/working_folders/summit-real-b1-2026-12-11/`](../experiment2_real/working_folders/summit-real-b1-2026-12-11/)),
+  and the episodes of 21–23 December ran its arrival variant
+  `b1_llegada_010_acuse1000.yaml`, named in each session declaration.)*

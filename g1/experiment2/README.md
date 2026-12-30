@@ -7,8 +7,8 @@ physical G1. Comments are mostly in Spanish.
 
 Files are copied **byte for byte** from the working folders where they ran and
 from the GPU workstation that hosts the twin. [`MANIFEST.json`](MANIFEST.json)
-gives the SHA-256 and the origin of each of the 828 files. Many are the same
-file in several folders (326 distinct files): each round and each model arm
+gives the SHA-256 and the origin of each of the 875 files. Many are the same
+file in several folders (349 distinct files): each round and each model arm
 carried its own copy of the machinery.
 
 **This copy has not been run from the repository.**
@@ -120,4 +120,9 @@ which the twin configuration cites, is here too.
   these files; the simulation relays read their keys from the environment.
 
 To launch the G1 runs you need more than this code: the twin image and the robot
-description listed above, and access to the models.
+description listed above, and access to the models. Also missing: the G1 stack at
+commit d880bab, which the runtime checks (only `g1_goto.py` is copied, in
+`working_folders/exp2-g1-real-llm-2026-12-18/pila/d880bab/`), with its
+configuration; the prompts and the frozen model configurations; and the events
+and trial records. Many scripts hold absolute paths of the machines where they
+ran.

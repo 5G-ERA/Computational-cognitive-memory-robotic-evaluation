@@ -30,9 +30,11 @@ Birmingham<br/>
 > python3 experiment2_results/verify_experiment2.py
 > ```
 >
-> Offline, standard library only, no model call and no robot. It re-derives every
-> bound, test and admission decision from the counts and compares each with the
-> manuscript. It does **not** recount the trials: see [Status](#status).
+> Offline, standard library only, no model call and no robot. It re-derives the
+> bounds, tests and admission decisions of Supplementary Tables S14 and S15 and
+> Note 4.4 from the counts, and compares them and the counts with the manuscript.
+> It does **not** recount the trials, and this repository does not yet let anyone
+> rerun the tests: see [Status](#status).
 
 ## Contents:
 
@@ -376,19 +378,22 @@ push to `main`.
 
 ## Status:
 
-<sub>As of 29 December 2026.</sub>
+<sub>As of 30 December 2026.</sub>
 
 <details>
 <summary><b>In this repository now</b>: the counts and their verifier; the code that ran, copied and not run from here; the physical Summit XL frozen records of 10 November; the frozen releases and calibrations</summary>
 
 <br/>
 
-- The aggregate counts of the final dataset and the script that re-derives every
-  bound, test and admission decision from them:
-  [`experiment2_results/`](experiment2_results/).
+- The aggregate counts of the final dataset and the script that re-derives the
+  bounds, tests and admission decisions of Tables S14 and S15 from them:
+  [`experiment2_results/`](experiment2_results/). Of its 57 checks, 18 compute
+  a value; the other 39 compare a stored count with the manuscript.
 - Physical Summit XL frozen records acquired on 10 November, with their
   manifests:
   [`experiment2_current/summit_xl_physical_2026-11-10/`](experiment2_current/summit_xl_physical_2026-11-10/).
+  These are three (T04, T05 and T06) of the eleven frozen stops that
+  Supplementary Note 4.7 reads.
 - The material of the two earlier designs, kept for the audit trail.
 - The code that ran Experiment 2, copied from where it ran, with manifests of
   hashes and origins: the physical Summit XL
@@ -398,7 +403,15 @@ push to `main`.
   with the simulator and bench of the simulated Summit XL test
   ([`summit_xl/experiment2_sim/test_bench/`](summit_xl/experiment2_sim/test_bench/)).
   None of it has been run from the repository.
-- The declarations of the physical Summit XL sessions, values only.
+- The declarations of the physical Summit XL sessions of 21–23 December
+  ([`summit_xl/experiment2_real/session/declarations/`](summit_xl/experiment2_real/session/declarations/)),
+  of the simulated Summit XL test of 10 and 15 December
+  ([`summit_xl/experiment2_sim/declarations/`](summit_xl/experiment2_sim/declarations/))
+  and of the simulated G1 test on 30 new starts
+  ([`g1/experiment2/declarations/`](g1/experiment2/declarations/)). The three
+  simulated ones fix θ = 0.85, and the G1's leaves its twin gap undeclared: they
+  are among the declarations people explored before settling the one the paper
+  reports (Supplementary Note 4.5).
 - The frozen releases and calibrations the tests ran with, and the frozen
   preregistration of the G1's third round, copied unopened (see
   [`g1/experiment2/`](g1/experiment2/README.md#frozen-releases-and-calibrations)).
@@ -409,15 +422,45 @@ push to `main`.
 
 - The trial records and labelled events behind the counts, so the counts cannot
   yet be recounted from here.
-- The release histories, the amendments, and the declarations other than those
-  of the physical Summit XL sessions.
+- The release histories and the amendments.
+- A dated document of the declaration the paper reports (θ = 0.80, twin gap 0.05
+  for both robots, the G1's success and refusal rules). Here it appears only as
+  constants of the verifier and in this README.
+- The declaration of the physical Summit XL session of 17 December, and the other
+  eight frozen stops that Supplementary Note 4.7 reads.
+- Release v2.0 of the physical G1.
 - The prompts and the frozen model configurations.
 - A map from each count to the script that produced it, and the construction
   counts of Supplementary Table S13.
-- The G1 twin's container image and Unitree's G1 description (see
-  [`g1/experiment2/`](g1/experiment2/)).
+- The G1 twin's container image, Unitree's G1 description, and the G1 stack at
+  the commit the runtime checks (d880bab), of which only `g1_goto.py` is copied
+  (see [`g1/experiment2/`](g1/experiment2/)).
+- The container image of the simulated Summit XL bench
+  (`summit-banco:humble-20261014`), and, for the physical Summit XL, the shadow
+  recorder, the laser-odometry patch and the environment file of the Kalman
+  filter.
 - The record of the two breaches of blindness that the paper mentions.
 - The records of the real crossings run after release (Supplementary Note 4.8).
+
+**What a re-run would need**
+
+Only the verifier runs as it is; the [`verify` workflow](.github/workflows/verify.yml)
+runs it, and the checks of the first design, on every push. To rerun a test
+you would also need, besides what is listed above:
+
+- ROS 2 Humble with Nav2: 1.1.20 on the simulated Summit XL bench, 1.1.17 on the
+  physical Summit XL ([`summit_xl/b1/`](summit_xl/b1/README.md)).
+- Python 3 with numpy, SciPy, Pillow, Matplotlib and PyYAML, and rclpy for the
+  scripts that run beside ROS.
+- The robots themselves, for the physical branches: a Robotnik Summit XL with the
+  vendor's containers, and a Unitree G1 driven through the vendor app's WebRTC
+  channel.
+- Paths rewritten: 384 of the 1,960 `.py` and `.sh` files under
+  `summit_xl/experiment2_real/`, `summit_xl/experiment2_sim/` and
+  `g1/experiment2/` hold absolute paths of the machines where they ran.
+
+There is no single run procedure yet: the order of each run is in the headers of
+its scripts and in the folder READMEs.
 
 ## Repository map:
 
@@ -629,6 +672,9 @@ pre-registration, no confirmatory run, and **nothing in it is a result of the
 paper**. What is there is the instrumentation, the controllers, a 2D bench on the
 real map driving the robot's own Nav2 parameters, and three pilot sessions kept
 in the open — including [the diagnoses that were withdrawn](summit_xl/#withdrawn).
+<sub>Written before [`summit_xl/experiment2_real/`](summit_xl/experiment2_real/)
+and [`summit_xl/experiment2_sim/`](summit_xl/experiment2_sim/) were added: those
+two folders hold code of Experiment 2.</sub>
 
 It shares this repository because it shares the data schema, not merely the
 subject: the Summit's run logger imports [`first_design/src/g1_metrics.py`](first_design/src/g1_metrics.py)
@@ -727,11 +773,14 @@ sessions run from
 ## Licence
 
 **Code — Apache-2.0** ([`LICENSE`](LICENSE)): everything under `first_design/src/`, `first_design/analysis/`,
-`first_design/sim/`, `first_design/tools/`, `first_design/reproducibility/` and `summit_xl/`, including the evaluation
-runtime, the scorers and the instruments.<br/>
+`first_design/sim/`, `first_design/tools/`, `first_design/reproducibility/`, `summit_xl/` and `g1/experiment2/`,
+and the scripts of `experiment2_results/` and `experiment2_current/`, including the evaluation
+runtime, the scorers and the instruments. One package says otherwise:
+`g1/experiment2/gpuedge/g1_ws/src/g1_sim/package.xml` declares MIT.<br/>
 **Data, figures and prose — CC BY 4.0** ([`LICENSE-DATA`](LICENSE-DATA)): the
 recorded runs and their certificates, the laser snapshots and camera frames, the
-figures and the documentation.
+counts of `experiment2_results/counts.json`, the declarations, the frozen records
+of `experiment2_current/`, the figures and the documentation.
 
 Reuse either with attribution — cite the paper as below.
 
