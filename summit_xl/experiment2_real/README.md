@@ -54,9 +54,12 @@ script ([`kit/sesion.sh`](kit/sesion.sh)) sets the mode.
 episodes of 23 December. `9bb92a997edef9c7`, the kit's current version, never
 ran a scored episode. The other versions are earlier states of the kit.
 
-**Declarations.** Values only. Each file keeps `_original_sha256`, the hash of
-the frozen original. The originals' note fields are withheld because they quote
-private messages. The order template
+**Declarations.** Published values-only copies. For the five files in
+`session/declarations/`, `MANIFEST.json` records the frozen original's hash,
+matching `_original_sha256`, not the hash of the published JSON. A direct hash
+check of those published copies against that manifest therefore differs by
+design. The originals' note fields are withheld because they quote private
+messages. The order template
 [`session/conductor/ordenes_kit_20261218.json`](session/conductor/ordenes_kit_20261218.json)
 has the SHA-256 that the declarations record.
 

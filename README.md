@@ -83,12 +83,15 @@ of the adaptation, not the task.
 </div>
 
 Three language models adapted the behaviour: Kimi K2.5, Claude Opus 5.5 and
-GPT-6 Luna. From the same 318 recorded Summit XL simulation events, each
+GPT-6 Luna. Kimi used its API; Opus and GPT used command-line clients. The GPT
+client does not report which model served each call (Supplementary Note 4.1).
+From the same 318 recorded Summit XL simulation events, each
 proposed its own **release**, and a **gate** judged each proposal. Each new body
 reused the roles of that release, with no new events about when they apply: the
 simulated G1 was calibrated on 20 recorded events of its own, and each physical
-robot was judged on its twin's bound less a declared gap. The models' reasoning
-was never read.
+robot was judged on its twin's bound less a declared gap. Supplementary Note 4.9
+describes counting from codes, counts and hashes and reports two breaches of
+blindness; their records are not included here.
 Two more models, DeepSeek V3.2 and Qwen3 235B, gave no valid release: 0 of 5
 proposals were valid in each batch (Supplementary Note 4.1).
 
@@ -96,7 +99,7 @@ proposals were valid in each batch (Supplementary Note 4.1).
 
 | Condition | How the robot decides |
 |:---|:---|
-| **C1** | No model. It always crosses |
+| **C1** | No model. It always tries to cross |
 | **C2** | The model decides **unregulated**: same observations and events, no release |
 | **C3** | The model decides **regulated by its release**: every action passes the gate |
 
@@ -269,7 +272,10 @@ deferral on the physical G1 were not exercised (Supplementary Note 4.9).
 
 The gate's code and the dated declarations published here fix θ = 0.85 (see
 [Status](#status)). The code calls v1.1 `v2` (`liberacion_v2.json`); the paper's
-v2.0 is a different object.
+v2.0 is a different object. The reported 15% no-attempt cap is not obtained by
+substituting the manuscript's threshold into the archived code: that code uses
+`RHO = 1 - THETA` with `THETA = 0.85`. This README records the manuscript's cap
+without changing the historical rule.
 
 </details>
 
@@ -284,7 +290,8 @@ scripts; replay, from the run records.
 ### Transfer decisions:
 
 One-sided exact Clopper–Pearson lower bound of the success rate, at level 0.05
-per class (nominal for the G1), and the gate's decision. For a physical class the
+per class (nominal for the G1), and the decision reported under the manuscript's
+declaration. For a physical class the
 figure is its twin's bound less the gap. (Supplementary Table S15.)
 
 | Class | Kimi K2.5 | Claude Opus 5.5 | GPT-6 Luna |
@@ -292,7 +299,7 @@ figure is its twin's bound less the gap. (Supplementary Table S15.)
 | Summit XL, simulation | 49 of 50 · 0.909 · admitted | 50 of 50 · 0.942 · admitted | 46 of 50 · 0.826 · admitted |
 | Summit XL, physical, from twin | 0.859 · admitted | 0.892 · admitted | 0.776 · **rejected** |
 | G1, simulation | 29 of 30 · 0.851 · admitted | 23 of 23 · 0.878 · admitted | 23 of 24 · 0.817 · admitted |
-| G1, physical, from twin | 0.801 · admitted | 0.828 · admitted | 0.767 · **rejected** |
+| G1, physical (v2.0), from twin | 0.801 · admitted | 0.828 · admitted | 0.767 · **rejected** |
 
 The G1 test had 24 starts for Opus and GPT and 30 for Kimi, declared before the
 run. The trial-level rules that give the counted trials are in Supplementary
@@ -441,6 +448,12 @@ and agrees with the manuscript. The counts themselves are not recounted here.
 
 </details>
 
+The verifier covers Tables S14 and S15 and the counts of Notes 4.4 and 4.7, not the
+whole of Experiment 2: it does not check construction (Table S13), the other
+declarations, the error levels of Note 4.9, or the crossings of Note 4.8 and their
+refutation thresholds. See
+[`experiment2_results/README.md`](experiment2_results/README.md#what-the-verifier-computes).
+
 The [`verify` workflow](.github/workflows/verify.yml) runs this check on every
 push to `main`.
 
@@ -478,8 +491,8 @@ push to `main`.
   and of the simulated G1 test on 30 new starts
   ([`g1/experiment2/declarations/`](g1/experiment2/declarations/)). The three
   simulated ones fix θ = 0.85, and the G1's leaves its twin gap undeclared: they
-  are among the declarations people explored before settling the one the paper
-  reports (Supplementary Note 4.5).
+  document earlier test rules, not the complete declaration reported in
+  Supplementary Note 4.5.
 - The frozen releases and calibrations the tests ran with, and the frozen
   preregistration of the G1's third round, copied unopened (see
   [`g1/experiment2/`](g1/experiment2/README.md#frozen-releases-and-calibrations)).
@@ -513,7 +526,7 @@ push to `main`.
   recorder, the laser-odometry patch and the environment file of the Kalman
   filter.
 - The record of the two breaches of blindness that the paper mentions.
-- The records of the real crossings run after release (Supplementary Note 4.8).
+- Records of the real crossings that Supplementary Note 4.8 describes.
 
 **What a re-run would need**
 
@@ -546,7 +559,7 @@ its scripts and in the folder READMEs.
 | [`summit_xl/experiment2_sim/`](summit_xl/experiment2_sim/) | Code that ran the simulated Summit XL branch of Experiment 2: baseline navigation, event recording, runs through the relays, test of the releases, recounts, bounds |
 | [`turtlebot3/`](turtlebot3/) | The TurtleBot3 Waffle, where the behaviour starts: the robot's software kit and the lab map, with the door the other robots cross |
 | [`g1/experiment2/`](g1/experiment2/) | Code that ran the Unitree G1 branch of Experiment 2, simulated and physical: twin start-up and package, runtime, relays, batches and tests, recounts, physical-G1 sessions |
-| [`docs/`](docs/) | Protocols, figures, platform notes |
+| [`docs/`](docs/) | Historical protocols and platform notes; see its index for their scope and the current Experiment 2 entry points |
 | [`first_design/`](first_design/) | The design of August–September 2026, kept as written: the G1 stack and evaluation runtime, scorers, dataset, reproducibility package and campaign records ([below](#earlier-design-augustseptember-2026-c1c4-on-the-g1-and-its-twin)) |
 
 <details>

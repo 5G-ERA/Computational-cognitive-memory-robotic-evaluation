@@ -22,7 +22,8 @@ agrees.
   successes and refusals were drawn from watching the robot, with outcomes in
   view (Supplementary Note 4.5).
 - The exact one-sided binomial test behind each bound.
-- The gate's decision for each class. A simulated class is admitted when its
+- The decision reported for each class under the manuscript's declaration.
+  A simulated class is admitted when its
   bound reaches the threshold, 0.80. A physical class is admitted when its
   twin's bound, less the declared gap of 0.05, reaches the threshold.
 - The exact McNemar test of C3 against C2 on the same starts, one-sided for C3
@@ -36,6 +37,10 @@ counting of refusals), Kimi's earlier G1 test of Note 4.6 (22 of 23 on 24 starts
 the error levels of Note 4.9 (0.10 and 0.15, nominal where they include the G1),
 or the refutation thresholds of Note 4.8.
 
+The verifier does not execute the archived gate or demonstrate that it used the
+manuscript's declaration. Its comparisons use manuscript values transcribed into
+the script, not a manuscript loaded at runtime.
+
 The threshold, the level and the gap are fixed with the memory but are not part
 of it (Supplementary Note 4.5; see the root README,
 [The CCM of this experiment](../README.md#the-ccm-of-this-experiment)). People
@@ -43,9 +48,10 @@ declared all three. The declarations they explored with results in view differed
 in the threshold and the twin gap, among other rules; the recorded outcomes were
 not changed, and no model was told the threshold or could change any of them. The
 bounds depend on neither the threshold nor the gap. They are constants at the top
-of the script. No dated
-declaration in this repository fixes them: the declarations published here fix
-θ = 0.85 (see the root README, [Status](../README.md#status)).
+of the script. No dated declaration in this repository fixes that complete set
+of reported values. The simulation-test declarations published here fix θ = 0.85;
+the G1 declaration explicitly leaves its twin gap undeclared (see the root README,
+[Status](../README.md#status)).
 
 ## What is in `counts.json`
 

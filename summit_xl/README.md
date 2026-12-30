@@ -25,7 +25,7 @@ where the Summit's shared-experience interface is **clearance**. Phase 1 is deli
 modest: repeated traversals in nominal conditions, with nominal safety, logged so that they
 can be compared run for run with the G1's.
 
-`summit/` (one level up) is a different thing: the Summit's maps used as ground truth *for
+[`first_design/summit/`](../first_design/summit/) is a different thing: the Summit's maps used as ground truth *for
 the G1*. This directory is the Summit as a subject.
 
 ## What is here

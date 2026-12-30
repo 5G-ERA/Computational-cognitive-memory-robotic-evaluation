@@ -58,8 +58,8 @@ are not here: they are not needed to rerun the tests.
 ## What is not here
 
 - Everything else the models produced: their requests and answers and their
-  reasoning. The models' reasoning was never read, and whether any of it is
-  published is for people to decide. The frozen releases and calibrations the
+  reasoning. Supplementary Note 4.9 describes blind counting and reports two
+  breaches of blindness; their records are not included here. The frozen releases and calibrations the
   tests ran with are in the G1 tree, copied unopened: see
   [`../../g1/experiment2/`](../../g1/experiment2/README.md#frozen-releases-and-calibrations).
 - Records and data: raw run folders, events, labels, logs, results. In

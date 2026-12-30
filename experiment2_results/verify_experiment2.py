@@ -35,7 +35,7 @@ GAP = Fraction(5, 100)         # declared twin gap, both robots
 
 ARMS = ["kimi", "claude-opus-cc", "gpt-luna-codex"]
 
-# Transcribed from the draft manuscript; every value checked unchanged in its version of 30 December 2026 (draft 13.60). (lower bound, p, decision)
+# Transcribed from the draft manuscript; every value checked unchanged in its version of 30 December 2026. (lower bound, p, decision)
 PAPER_S15 = {
     "summit_sim": {"kimi": ("0.909", "0.0002", "admitted"), "claude-opus-cc": ("0.942", "<0.0001", "admitted"),
                    "gpt-luna-codex": ("0.826", "0.0185", "admitted")},

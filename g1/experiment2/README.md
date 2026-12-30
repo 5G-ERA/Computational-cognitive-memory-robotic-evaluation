@@ -7,8 +7,8 @@ physical G1. Comments are mostly in Spanish.
 
 Files are copied **byte for byte** from the working folders where they ran and
 from the GPU workstation that hosts the twin. [`MANIFEST.json`](MANIFEST.json)
-gives the SHA-256 and the origin of each of the 875 files. Many are the same
-file in several folders (349 distinct files): each round and each model arm
+gives the SHA-256 and the origin of each of the 878 files. Many are the same
+file in several folders (352 distinct files): each round and each model arm
 carried its own copy of the machinery.
 
 **This copy has not been run from the repository.**
@@ -102,16 +102,17 @@ which the twin configuration cites, is here too.
 
 ## What is not here
 
-- Everything else the models produced: their requests and answers and their
-  reasoning. The models' reasoning was never read, and whether any of it is
-  published is for people to decide.
+- Other model outputs: requests, answers and reasoning. Supplementary Note 4.9
+  describes blind counting and reports two breaches of blindness; their records
+  are not included here.
 - Six scripts that build or inherit release v2.0
   (`exp2-real-transfer-2026-12-12/parte0/construye_v2_0*.py` and
   `hereda_v2_0*.py`). They are held back until people decide.
-- Data and records: trial records, events, labels, run logs, results files. Only
-  code and configuration were copied (`.py`, `.sh`, `.yaml`, `.yml`, `.urdf`,
-  `.world`, `.sdf`). The only YAML files are the map metadata. The deployment of
-  the test on 30 new starts
+- The trial records, labelled Summit XL and G1 events, run logs and results files
+  behind the reported counts. The TurtleBot3's two event files and the inputs
+  people set for v1.0 are included, copied unopened; see
+  [`turtlebot3/`](../../turtlebot3/README.md#its-place-in-the-experiment).
+  The deployment of the test on 30 new starts
   (`working_folders/exp2-g1sim-prueba30-2026-12-15/despliegue_p30/`) also has the
   inputs its runtime checks by hash: the minutes `ACTA_R3.json`, the starts, the
   range, the runtime and twin configuration, the target grid and its map.
