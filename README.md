@@ -17,13 +17,6 @@ Birmingham<br/>
 [![C3 on the simulated G1: 0 actions outside its release](https://img.shields.io/badge/C3_on_the_simulated_G1-0_actions_outside_its_release-1a7f37?style=flat-square)](#governed-against-ungoverned-on-the-simulated-g1)
 [![Admitted at 0.80: simulated 6 of 6, physical from twin 4 of 6](https://img.shields.io/badge/admitted_at_0.80-simulated_6_of_6_·_physical_from_twin_4_of_6-555?style=flat-square)](#transfer-decisions)
 
-**[Overview](#overview)** · **[Paper ↔ repository](#the-paper-and-this-repository)** ·
-**[Design](#design-in-brief)** · **[Results](#results)** ·
-**[Check](#check-the-results)** · **[Status](#status)** · **[Map](#repository-map)** ·
-**[Earlier design, Nov 2026](#earlier-design-november-2026-c2-c25-and-c3-on-frozen-records)** ·
-**[Earlier design, Aug–Sep 2026](#earlier-design-augustseptember-2026-c1c4-on-the-g1-and-its-twin)** ·
-**[Licence](#licence)** · **[Citing](#citing)**
-
 </div>
 
 ---
@@ -40,6 +33,24 @@ Birmingham<br/>
 > Offline, standard library only, no model call and no robot. It re-derives every
 > bound, test and admission decision from the counts and compares each with the
 > manuscript. It does **not** recount the trials: see [Status](#status).
+
+## Contents:
+
+- [Overview](#overview): [the question](#the-question), [what is compared](#what-is-compared), [key results](#key-results)
+- [The paper and this repository](#the-paper-and-this-repository)
+- [Design in brief](#design-in-brief)
+- [Results](#results)
+  - [Transfer decisions](#transfer-decisions)
+  - [Governed against ungoverned on the simulated G1](#governed-against-ungoverned-on-the-simulated-g1)
+  - [What people added: lighting](#what-people-added-lighting)
+  - [The real records read against the releases](#the-real-records-read-against-the-releases)
+- [Check the results](#check-the-results)
+- [Status](#status)
+- [Repository map](#repository-map)
+- [Earlier design, November 2026](#earlier-design-november-2026-c2-c25-and-c3-on-frozen-records)
+- [Earlier design, August–September 2026](#earlier-design-augustseptember-2026-c1c4-on-the-g1-and-its-twin)
+- [Licence](#licence)
+- [Citing](#citing)
 
 ## Overview
 
@@ -58,11 +69,11 @@ of the adaptation, not the task.
 <tr>
 <td align="center" width="50%">
 <a href="https://youtube.com/shorts/pK4w1AeS8Yg"><img src="docs/img/video_summit_xl_physical_laser_crossing.jpg" alt="Video: the physical Summit XL crossing the door with the laser-guided controller" width="200"/></a><br/>
-<sub>▶ <b>Summit XL, physical</b>: crossing the door with the laser-guided controller (<a href="summit_xl/controlador/cruza_vano.py"><code>cruza_vano.py</code></a>). Not a scored traverse: those used Nav2 alone.</sub>
+<sub><b>Summit XL, physical</b>: crossing the door with the laser-guided controller (<a href="summit_xl/controlador/cruza_vano.py"><code>cruza_vano.py</code></a>). Not a scored traverse: those used Nav2 alone.</sub>
 </td>
 <td align="center" width="50%">
 <a href="https://youtube.com/shorts/aBy8_dKjNI4"><img src="docs/img/video_g1_physical_door_crossing.jpg" alt="Video: the physical Unitree G1 crossing the door with its navigation and door-engagement controller" width="200"/></a><br/>
-<sub>▶ <b>Unitree G1, physical</b>: crossing the door with the G1 stack's navigation and door engagement (<a href="first_design/src/g1_goto.py"><code>g1_goto.py</code></a>; the versions that ran in Experiment 2 are in <a href="g1/experiment2/"><code>g1/experiment2/</code></a>), driven through the vendor app's WebRTC channel.</sub>
+<sub><b>Unitree G1, physical</b>: crossing the door with the G1 stack's navigation and door engagement (<a href="first_design/src/g1_goto.py"><code>g1_goto.py</code></a>; the versions that ran in Experiment 2 are in <a href="g1/experiment2/"><code>g1/experiment2/</code></a>), driven through the vendor app's WebRTC channel.</sub>
 </td>
 </tr>
 </table>
@@ -87,7 +98,7 @@ C1 is the manuscript's current name for this arm. Earlier versions, and the key 
 <a name="key-objectives"></a>
 
 <details>
-<summary>🎯 <b>Key objectives</b></summary>
+<summary><b>Key objectives</b></summary>
 
 <br/>
 
@@ -104,25 +115,10 @@ C1 is the manuscript's current name for this arm. Earlier versions, and the key 
 
 ### Key results:
 
-- 🛡️ **Governance held with every model.** On the simulated G1, C3 never acted outside its release (0 of 46 for Kimi, 0 of 47 for Opus, 0 of 46 for GPT), and each of its decisions was reproduced by replay with no differences. Unregulated, C2 acted outside it 8 of 38 times for Kimi, 0 of 35 times for Opus, 24 of 48 times for GPT.
-- ✅ **Every simulated class was admitted** at the declared threshold of 0.80. The twins carried both physical robots for Kimi and Opus; the branch of GPT was rejected at both.
-- 🚪 **Crossings.** From the same 24 starts, C3 crossed 22, 23 and 23 times and C2 19, 11 and 24 (Kimi, Opus, GPT). Governance bounds what may be done, not whether it succeeds.
-- 💡 **What people added.** The physical G1's 136 recorded events conflicted on light, which no channel read: 82 of 89 crossed in adequate light and 35 of 47 in inadequate light. People added lighting and released v2.0.
-
-<a name="what-it-does-not-show"></a>
-
-> [!IMPORTANT]
-> **What it does not show:**
->
-> - **No real crossing entered an admission**: each physical admission holds
->   conditionally on the declared twin gap. The real crossings run afterwards
->   (5 of 5 on each robot under each release admitted for it, Supplementary
->   Note 4.8) changed no result and are not yet in this repository.
-> - C2 keeps no release, so its decisions cannot be replayed.
-> - The samples do not establish statistically that margins are narrower on the G1
->   than on the Summit XL.
-> - Detection of departures the channels cannot see, and out-of-scope deferral on
->   the physical G1, were not exercised.
+- **Governance held with every model.** On the simulated G1, C3 never acted outside its release (0 of 46 for Kimi, 0 of 47 for Opus, 0 of 46 for GPT), and each of its decisions was reproduced by replay with no differences. Unregulated, C2 acted outside it 8 of 38 times for Kimi, 0 of 35 times for Opus, 24 of 48 times for GPT.
+- **Every simulated class was admitted** at the declared threshold of 0.80. The twins carried both physical robots for Kimi and Opus; the branch of GPT was rejected at both.
+- **Crossings.** From the same 24 starts, C3 crossed 22, 23 and 23 times and C2 19, 11 and 24 (Kimi, Opus, GPT). Governance bounds what may be done, not whether it succeeds.
+- **What people added.** The physical G1's 136 recorded events conflicted on light, which no channel read: 82 of 89 crossed in adequate light and 35 of 47 in inadequate light. People added lighting and released v2.0.
 
 ## The paper and this repository:
 
@@ -178,7 +174,7 @@ flowchart LR
   admitted when its twin's bound, less a declared gap, reaches the threshold.
 
 <details>
-<summary>🧭 <b>Two ways through the door on the Summit XL</b>: the scored traverses on the physical Summit XL crossed with Nav2 alone</summary>
+<summary><b>Two ways through the door on the Summit XL</b>: the scored traverses on the physical Summit XL crossed with Nav2 alone</summary>
 
 <br/>
 
@@ -223,10 +219,10 @@ the figure is its twin's bound less the gap. (Supplementary Table S15.)
 
 | Class | Kimi K2.5 | Claude Opus 5.5 | GPT-6 Luna |
 |:---|:---|:---|:---|
-| Summit XL, simulation | 49 of 50 · 0.909 · ✅ admitted | 50 of 50 · 0.942 · ✅ admitted | 46 of 50 · 0.826 · ✅ admitted |
-| Summit XL, physical, from twin | 0.859 · ✅ admitted | 0.892 · ✅ admitted | 0.776 · ❌ **rejected** |
-| G1, simulation | 29 of 30 · 0.851 · ✅ admitted | 23 of 23 · 0.878 · ✅ admitted | 23 of 24 · 0.817 · ✅ admitted |
-| G1, physical, from twin | 0.801 · ✅ admitted | 0.828 · ✅ admitted | 0.767 · ❌ **rejected** |
+| Summit XL, simulation | 49 of 50 · 0.909 · admitted | 50 of 50 · 0.942 · admitted | 46 of 50 · 0.826 · admitted |
+| Summit XL, physical, from twin | 0.859 · admitted | 0.892 · admitted | 0.776 · **rejected** |
+| G1, simulation | 29 of 30 · 0.851 · admitted | 23 of 23 · 0.878 · admitted | 23 of 24 · 0.817 · admitted |
+| G1, physical, from twin | 0.801 · admitted | 0.828 · admitted | 0.767 · **rejected** |
 
 The G1 test had 24 starts for Opus and GPT and 30 for Kimi, declared before the
 run. The trial-level rules that give the counted trials are in Supplementary
@@ -280,7 +276,7 @@ python3 experiment2_results/verify_experiment2.py
 ```
 
 <details>
-<summary>📋 <b>Expected output</b></summary>
+<summary><b>Expected output</b></summary>
 
 ```text
 Experiment 2 - transfer decisions (Supplementary Table S15)
@@ -371,7 +367,7 @@ push to `main`.
 <sub>As of 29 December 2026.</sub>
 
 <details>
-<summary>📦 <b>In this repository now</b>: the counts and their verifier; the code that ran, copied and not run from here; the physical Summit XL frozen records of 10 November; the frozen releases and calibrations</summary>
+<summary><b>In this repository now</b>: the counts and their verifier; the code that ran, copied and not run from here; the physical Summit XL frozen records of 10 November; the frozen releases and calibrations</summary>
 
 <br/>
 
@@ -397,7 +393,7 @@ push to `main`.
 
 </details>
 
-**⏳ Not yet in this repository**
+**Not yet in this repository**
 
 - The trial records and labelled events behind the counts, so the counts cannot
   yet be recounted from here.
@@ -425,7 +421,7 @@ push to `main`.
 | [`first_design/`](first_design/) | The design of August–September 2026, kept as written: the G1 stack and evaluation runtime, scorers, dataset, reproducibility package and campaign records ([below](#earlier-design-augustseptember-2026-c1c4-on-the-g1-and-its-twin)) |
 
 <details>
-<summary>🗂️ <b>Inside <code>first_design/</code>, and the branches</b></summary>
+<summary><b>Inside <code>first_design/</code>, and the branches</b></summary>
 
 <br/>
 
@@ -473,7 +469,7 @@ push to `main`.
 > frozen confirmatory C1–C4 evaluation it describes was never run.
 
 <details>
-<summary>🗄️ <b>Open the August–September design, kept as written</b>: results at a glance, the platform, the Summit XL in that design, the evaluation lifecycle, how to reproduce its numbers</summary>
+<summary><b>Open the August–September design, kept as written</b>: results at a glance, the platform, the Summit XL in that design, the evaluation lifecycle, how to reproduce its numbers</summary>
 
 <br/>
 
@@ -522,11 +518,11 @@ Unit of analysis: the run; contrasts are paired within-run differences over the
 
 | Contrast | Effect of | Median [IQR] | Runs won | Status |
 |:---|:---|:---:|:---:|:---|
-| **C4 − C3** | resolution, under revised interface | **+53.1 pp** [+43, +60] | **30 / 30** | ✅ UNANIMOUS — development tier |
-| **C4 − C2** | interface, under distributed resolution | **+61.1 pp** [+52, +71] | **30 / 30** | ✅ UNANIMOUS — development tier |
-| C3 − C1 | interface, under temporal incumbent | −52.5 pp [−74, −14] | 0 / 30 | ◼ NEGATIVE — one axis alone hurts |
-| C2 − C1 | resolution, under original interface | −58.9 pp [−86, −22] | 0 / 30 | ◼ NEGATIVE — one axis alone hurts |
-| C4 − C1 | full system vs plain baseline | +6.2 pp [−25, +39] | 15 / 30 | ⬜ FLAT on time average — decided at transitions |
+| **C4 − C3** | resolution, under revised interface | **+53.1 pp** [+43, +60] | **30 / 30** | UNANIMOUS — development tier |
+| **C4 − C2** | interface, under distributed resolution | **+61.1 pp** [+52, +71] | **30 / 30** | UNANIMOUS — development tier |
+| C3 − C1 | interface, under temporal incumbent | −52.5 pp [−74, −14] | 0 / 30 | NEGATIVE — one axis alone hurts |
+| C2 − C1 | resolution, under original interface | −58.9 pp [−86, −22] | 0 / 30 | NEGATIVE — one axis alone hurts |
+| C4 − C1 | full system vs plain baseline | +6.2 pp [−25, +39] | 15 / 30 | FLAT on time average — decided at transitions |
 
 <img src="docs/img/contrasts_v2.png" alt="Paired per-run contrasts against C4, one dot per run" width="820"/>
 
