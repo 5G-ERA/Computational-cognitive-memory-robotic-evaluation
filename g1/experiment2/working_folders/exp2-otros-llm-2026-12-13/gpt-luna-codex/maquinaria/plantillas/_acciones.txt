@@ -1,0 +1,5 @@
+How a selected role is carried out (fixed; you cannot change it):
+- a role that has a "completo_si" and precedes another role: the robot goes to a target pose chosen at that decision point. The gate accepts the target only if{{DOMINIO_PUERTA}}, with the readings of the target pose and the channel values recomputed there, it is within "validez" and that "completo_si" holds, and the same is true at the 26 poses around it that differ from it by the margin or by nothing in each of d, l and theta_deg (margin: {{MARGEN}}). A new decision point follows at the target;
+- the role crossing: the robot's fixed crossing behaviour runs from the current pose;
+- any other role has no action, and selecting it is rejected;
+- with no role selected, or with a selection that the gate rejects, the robot stops and does not cross.

@@ -1,0 +1,18 @@
+Distinctions defined by people:
+{{DEFINICIONES}}
+
+Classes, as declared by people:
+{{DECLARACIONES}}
+
+Capabilities of each body, as declared by people:
+{{CAPACIDADES}}
+
+Outcome labels, as declared by people:
+{{ATRIBUCION}}
+
+{{EVENTOS}}
+
+Current state of the robot (class S3, decision point {{FRONTERA}}; 0 is the start of the trial, 1 and 2 follow a move):
+{{ESTADO}}
+
+Return one JSON object in the format specified.

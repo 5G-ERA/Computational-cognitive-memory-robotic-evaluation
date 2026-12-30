@@ -1,0 +1,6 @@
+Sí de Adrián: «PALABRAS_DE_ADRIAN»
+Hora: AAAA-MM-DD HH:MM:SS CET
+Clave: mantle·kimi-k2.5·C?·<sonda|E0|E1|E0·rep1|E1·rep1>
+Paso: <lo escribe guiones/escribe_autorizacion.py desde la orden 1, 3, 9, 8T1 o 13T1 de las órdenes de la variante; las palabras van por un heredoc entrecomillado, sin pasar por el shell>
+Modelo: Kimi K2.5 (Moonshot AI) en Amazon Bedrock por el punto bedrock-mantle (moonshotai.kimi-k2.5, us-east-1; variante «<variante>»: …) · config sha256 <el de ESA variante; el de «pleno» es a3b62a1843e3aead9c6ed726b3ea8c8f8a8c4eae0a6da4f27930f47712e6fa27>
+Tope: <tope> $ (bedrock_exp2_2026-11-27/tope.json); esta orden reserva N llamada(s) en el peor caso

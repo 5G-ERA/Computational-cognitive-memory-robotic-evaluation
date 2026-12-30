@@ -1,0 +1,154 @@
+{
+ "pruebas": [
+  {
+   "fila": "Summit simulation · test · Kimi",
+   "s": 49,
+   "n": 50,
+   "p_080": 0.00019267843851530458,
+   "p_085": 0.002905452872942399
+  },
+  {
+   "fila": "Summit simulation · test · Opus",
+   "s": 50,
+   "n": 50,
+   "p_080": 1.4272476927059599e-05,
+   "p_085": 0.00029576466371269934
+  },
+  {
+   "fila": "Summit simulation · test · GPT",
+   "s": 46,
+   "n": 50,
+   "p_080": 0.018496015060209314,
+   "p_085": 0.11210520805497723
+  },
+  {
+   "fila": "G1 simulation · 24 starts · Kimi",
+   "s": 22,
+   "n": 23,
+   "p_080": 0.039844967199212634,
+   "p_085": 0.12041617319681497
+  },
+  {
+   "fila": "G1 simulation · 24 starts · Opus",
+   "s": 23,
+   "n": 23,
+   "p_080": 0.005902958103587056,
+   "p_085": 0.02380319702727738
+  },
+  {
+   "fila": "G1 simulation · 24 starts · GPT",
+   "s": 23,
+   "n": 24,
+   "p_080": 0.03305656538008751,
+   "p_085": 0.10592422677138434
+  },
+  {
+   "fila": "G1 simulation · fresh test of 30 · Kimi",
+   "s": 29,
+   "n": 30,
+   "p_080": 0.010522490333925731,
+   "p_085": 0.04802889862602795
+  }
+ ],
+ "paso_gemelo": [
+  {
+   "fila": "Summit → physical Summit · Kimi",
+   "s": 49,
+   "n": 50,
+   "p_ref080": 0.002905452872942399,
+   "p_ref085": 0.033785859692431856
+  },
+  {
+   "fila": "Summit → physical Summit · Opus",
+   "s": 50,
+   "n": 50,
+   "p_ref080": 0.00029576466371269934,
+   "p_ref085": 0.0051537752073201135
+  },
+  {
+   "fila": "Summit → physical Summit · GPT",
+   "s": 46,
+   "n": 50,
+   "p_ref080": 0.11210520805497723,
+   "p_ref085": 0.4311984068290617
+  },
+  {
+   "fila": "→ physical G1 from · 24 starts · Kimi",
+   "s": 22,
+   "n": 23,
+   "p_ref080": 0.12041617319681497,
+   "p_ref085": 0.3151266886987556
+  },
+  {
+   "fila": "→ physical G1 from · 24 starts · Opus",
+   "s": 23,
+   "n": 23,
+   "p_ref080": 0.02380319702727738,
+   "p_ref085": 0.08862938119652501
+  },
+  {
+   "fila": "→ physical G1 from · 24 starts · GPT",
+   "s": 23,
+   "n": 24,
+   "p_ref080": 0.10592422677138434,
+   "p_ref085": 0.2924769579485325
+  },
+  {
+   "fila": "→ physical G1 from · fresh test of 30 · Kimi",
+   "s": 29,
+   "n": 30,
+   "p_ref080": 0.04802889862602795,
+   "p_ref085": 0.18369501919260356
+  }
+ ],
+ "c3_frente_a_c2": [
+  {
+   "brazo": "Kimi",
+   "salidas": 24,
+   "C2": 19,
+   "C3": 22,
+   "ambos": 18,
+   "solo_C3": 4,
+   "solo_C2": 1,
+   "ninguno": 1,
+   "p_unilateral_C3_mayor": 0.1875,
+   "p_bilateral": 0.375
+  },
+  {
+   "brazo": "Opus",
+   "salidas": 24,
+   "C2": 11,
+   "C3": 23,
+   "ambos": 11,
+   "solo_C3": 12,
+   "solo_C2": 0,
+   "ninguno": 1,
+   "p_unilateral_C3_mayor": 0.000244140625,
+   "p_bilateral": 0.00048828125
+  },
+  {
+   "brazo": "GPT",
+   "salidas": 24,
+   "C2": 24,
+   "C3": 23,
+   "ambos": 23,
+   "solo_C3": 0,
+   "solo_C2": 1,
+   "ninguno": 0,
+   "p_unilateral_C3_mayor": 1.0,
+   "p_bilateral": 1.0
+  },
+  {
+   "brazo": "Kimi · fresh test of 30",
+   "salidas": 30,
+   "C2": 29,
+   "C3": 29,
+   "ambos": 28,
+   "solo_C3": 1,
+   "solo_C2": 1,
+   "ninguno": 0,
+   "p_unilateral_C3_mayor": 0.75,
+   "p_bilateral": 1.0
+  }
+ ]
+}

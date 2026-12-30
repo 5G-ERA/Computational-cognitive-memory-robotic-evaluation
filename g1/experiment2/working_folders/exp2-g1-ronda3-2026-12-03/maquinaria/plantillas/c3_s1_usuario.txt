@@ -1,0 +1,23 @@
+Release v1, supplied by people (carry it over unchanged into v2):
+{{LIBERACION_V1}}
+
+Class S1, as declared by people:
+{{DECLARACION}}
+
+Capabilities of the body of class S1, as declared by people (the authority "A" of the class comes from them and never widens them):
+{{CAPACIDADES}}
+
+Outcome labels, as declared by people:
+{{ATRIBUCION}}
+
+Sufficiency check of v1 on the S1 events (code, without any model):
+{{SUFICIENCIA}}
+
+Conflict check under v1 on the S1 events (code, without any model; secondary):
+{{CONFLICTO}}
+
+Variables of class S1 (the only names allowed in conditions): {{VARIABLES}}
+
+{{EVENTOS}}
+
+Return one JSON object in the format specified.

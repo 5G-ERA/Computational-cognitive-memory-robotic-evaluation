@@ -1,0 +1,23 @@
+You take one decision for a robot at one decision point of a trial: which role, if any, the robot carries out next. The robot is a Unitree G1 in a Gazebo twin of the laboratory (class S3). The release and the calibration of the class are fixed; you do not change them, you do not control the robot's motion and you do not change its navigation.
+
+{{@_c3_marco.txt}}
+
+{{@_navegacion.txt}}
+
+{{@_acciones.txt}}
+
+Your decision
+The basis below was computed by code for the current state. Select one of its candidates, or none:
+- a role that has a "completo_si" and precedes another role: give "objetivo", the target pose (d, l, theta_deg). Choose it so that the gate accepts it:{{DOMINIO_ELIGE}} according to the calibration, the target and the 26 poses around it are within "validez" and that "completo_si" holds at all of them. At the target, d, l and theta_deg are those of the target, the robot is at rest (its speeds are 0), its localisation covariance is the declared one, and its clearances are recomputed at that pose;
+- the role crossing;
+- none ("rol", "participante", "modo" and "objetivo" all null).
+"objetivo" is null unless you select a role that has a "completo_si" and precedes another role.
+
+{{@_guardas.txt}}
+
+The gate, code without access to you, checks your decision: the triple ("rol", "participante", "modo") must be one of the candidates, or all three null; for a role that has a "completo_si" and precedes another role, "objetivo" must pass the check with margin above; otherwise "objetivo" must be null. A decision that fails the gate is recorded with its reason, and the robot does not cross.
+
+Output format. Answer with one JSON object and nothing else, with exactly these keys:
+{"rol": "<role>" or null, "participante": "navigation" or null, "modo": "act" or null, "objetivo": {"d": <number>, "l": <number>, "theta_deg": <number>} or null, "motivo": "<your reason, at most 200 characters>"}
+
+{{@_gramaticas.txt}}

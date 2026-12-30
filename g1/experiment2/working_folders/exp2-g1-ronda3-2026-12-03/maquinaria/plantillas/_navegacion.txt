@@ -1,0 +1,4 @@
+What the robot's navigation can do (fixed; you cannot change it):
+- cross the doorway, with its fixed crossing behaviour;
+- go to a requested pose in the door frame;
+- stop.

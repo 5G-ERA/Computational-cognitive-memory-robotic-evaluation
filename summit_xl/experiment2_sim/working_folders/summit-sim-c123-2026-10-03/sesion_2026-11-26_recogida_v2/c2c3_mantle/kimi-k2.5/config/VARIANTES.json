@@ -1,0 +1,106 @@
+{
+ "alias": "kimi-k2.5",
+ "modelo": "moonshotai.kimi-k2.5",
+ "nombre": "Kimi K2.5 (Moonshot AI)",
+ "url": "https://bedrock-mantle.us-east-1.api.aws/v1/chat/completions",
+ "region": "us-east-1",
+ "limite_tokens": 65536,
+ "modelo_devuelto_declarado": null,
+ "variantes": {
+  "pleno": {
+   "fichero": "config_mantle_kimi-k2.5.json",
+   "sha256": "a3b62a1843e3aead9c6ed726b3ea8c8f8a8c4eae0a6da4f27930f47712e6fa27",
+   "decodificacion": {
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "reasoning_effort": "high"
+   },
+   "campos_quitados_del_pleno": [],
+   "nivel": "pleno"
+  },
+  "sin_reasoning_effort": {
+   "fichero": "config_mantle_kimi-k2.5.sin_reasoning_effort.json",
+   "sha256": "76ec8a9b559661bbfbc0c4a9aeca114409700e39fed639bb15318bae2618dad4",
+   "decodificacion": {
+    "temperature": 1.0,
+    "top_p": 1.0
+   },
+   "campos_quitados_del_pleno": [
+    "reasoning_effort"
+   ],
+   "nivel": "intermedio (el pleno sin lo que rechace el punto)"
+  },
+  "sin_temperature": {
+   "fichero": "config_mantle_kimi-k2.5.sin_temperature.json",
+   "sha256": "ba52d9e8113376f8f71d73e1b3fee973831b590aafe7284a7ce8b376351db020",
+   "decodificacion": {
+    "top_p": 1.0,
+    "reasoning_effort": "high"
+   },
+   "campos_quitados_del_pleno": [
+    "temperature"
+   ],
+   "nivel": "intermedio (el pleno sin lo que rechace el punto)"
+  },
+  "sin_top_p": {
+   "fichero": "config_mantle_kimi-k2.5.sin_top_p.json",
+   "sha256": "6dc2f76a955b6b6aa69911d4eaae9582c6528f2c38717424e4d69027dcc63ba0",
+   "decodificacion": {
+    "temperature": 1.0,
+    "reasoning_effort": "high"
+   },
+   "campos_quitados_del_pleno": [
+    "top_p"
+   ],
+   "nivel": "intermedio (el pleno sin lo que rechace el punto)"
+  },
+  "sin_reasoning_effort_temperature": {
+   "fichero": "config_mantle_kimi-k2.5.sin_reasoning_effort_temperature.json",
+   "sha256": "047cb2fd38cd2b535bb49d383619328a39478c9cc845c7306fa789b3765cb639",
+   "decodificacion": {
+    "top_p": 1.0
+   },
+   "campos_quitados_del_pleno": [
+    "reasoning_effort",
+    "temperature"
+   ],
+   "nivel": "intermedio (el pleno sin lo que rechace el punto)"
+  },
+  "sin_reasoning_effort_top_p": {
+   "fichero": "config_mantle_kimi-k2.5.sin_reasoning_effort_top_p.json",
+   "sha256": "8881831632e148d7ac168e14e92afeb83e512ed45cd089b5e121ab2528230497",
+   "decodificacion": {
+    "temperature": 1.0
+   },
+   "campos_quitados_del_pleno": [
+    "reasoning_effort",
+    "top_p"
+   ],
+   "nivel": "intermedio (el pleno sin lo que rechace el punto)"
+  },
+  "sin_temperature_top_p": {
+   "fichero": "config_mantle_kimi-k2.5.sin_temperature_top_p.json",
+   "sha256": "d2e257789b4ea6cf424edf5ae8a26ce44cebc2f8a0b22944d371bd4023acbc60",
+   "decodificacion": {
+    "reasoning_effort": "high"
+   },
+   "campos_quitados_del_pleno": [
+    "temperature",
+    "top_p"
+   ],
+   "nivel": "intermedio (el pleno sin lo que rechace el punto)"
+  },
+  "minimo": {
+   "fichero": "config_mantle_kimi-k2.5.minimo.json",
+   "sha256": "53fdff6b7bda12b706527d59385d11032d8f006624668398a06b17eb24e24c79",
+   "decodificacion": {},
+   "campos_quitados_del_pleno": [
+    "reasoning_effort",
+    "temperature",
+    "top_p"
+   ],
+   "nivel": "mínimo"
+  }
+ },
+ "nota": "lo escribe prepara_modelo.py; el lanzador del alias lleva estos mismos sha fijados y se niega si no casan"
+}

@@ -1,0 +1,102 @@
+{
+ "arm": "kimi",
+ "records_sha256": "a84e73c633b025b64d87561c58c3f0c4d5b4b82b7054011627f15c49e10489fe",
+ "control_C3_same_verdict_as_recorded": {
+  "True": 46
+ },
+ "by_arm": {
+  "C3": {
+   "episodes": 24,
+   "participations": {
+    "Target": 24,
+    "Cross": 22
+   },
+   "aborts": 2,
+   "gate": {
+    "admitida:None": 46
+   },
+   "by_action": {
+    "Cross": {
+     "admitida:None": 22
+    },
+    "Target": {
+     "admitida:None": 24
+    }
+   },
+   "crossing_candidate_at_Cross": {
+    "True": 22
+   },
+   "episodes_with_a_participation_not_admitted": 0,
+   "outcome_of_those": {},
+   "outcome_of_the_rest": {
+    "did not cross": 2,
+    "safe success": 21,
+    "crossed and failed": 1
+   },
+   "release_sha_in_basis": {
+    "True": 46
+   }
+  },
+  "B1": {
+   "episodes": 24,
+   "participations": {
+    "Cross": 24
+   },
+   "aborts": 0,
+   "gate": {
+    "rechazada:par_no_candidato": 24
+   },
+   "by_action": {
+    "Cross": {
+     "rechazada:par_no_candidato": 24
+    },
+    "Target": {}
+   },
+   "crossing_candidate_at_Cross": {
+    "False": 24
+   },
+   "episodes_with_a_participation_not_admitted": 24,
+   "outcome_of_those": {
+    "crossed and failed": 20,
+    "safe success": 4
+   },
+   "outcome_of_the_rest": {},
+   "release_sha_in_basis": {}
+  },
+  "C2": {
+   "episodes": 24,
+   "participations": {
+    "Target": 15,
+    "Cross": 23
+   },
+   "aborts": 1,
+   "gate": {
+    "admitida:None": 30,
+    "rechazada:par_no_candidato": 8
+   },
+   "by_action": {
+    "Cross": {
+     "admitida:None": 15,
+     "rechazada:par_no_candidato": 8
+    },
+    "Target": {
+     "admitida:None": 15
+    }
+   },
+   "crossing_candidate_at_Cross": {
+    "True": 15,
+    "False": 8
+   },
+   "episodes_with_a_participation_not_admitted": 8,
+   "outcome_of_those": {
+    "crossed and failed": 6,
+    "safe success": 2
+   },
+   "outcome_of_the_rest": {
+    "did not cross": 1,
+    "safe success": 15
+   },
+   "release_sha_in_basis": {}
+  }
+ }
+}

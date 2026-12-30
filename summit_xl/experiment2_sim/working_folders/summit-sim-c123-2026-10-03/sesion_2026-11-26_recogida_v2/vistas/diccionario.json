@@ -1,0 +1,16 @@
+{
+ "id": "identificador opaco del ensayo (hash con sal; no codifica la celda ni el orden)",
+ "est_d": "distancia longitudinal ESTIMADA al umbral de la puerta en el instante de clasificación, m (positiva antes de la puerta)",
+ "est_l": "desplazamiento lateral ESTIMADO respecto al eje de la puerta, m (positivo hacia +x del mapa)",
+ "est_theta": "rumbo ESTIMADO respecto a la normal de la puerta, grados",
+ "cov_xx": "varianza de AMCL en x en el instante, m²",
+ "cov_xy": "covarianza de AMCL x-y, m²",
+ "cov_yy": "varianza de AMCL en y, m²",
+ "cov_yawyaw": "varianza de AMCL en el rumbo, rad²",
+ "left_clearance": "holgura estimada a la izquierda: distancia de la huella sin padding, en la pose estimada, a la ocupación del mapa de Nav2, m",
+ "right_clearance": "ídem a la derecha, m",
+ "approach_velocity": "velocidad lineal de la odometría en el instante, m/s",
+ "angular_velocity": "velocidad angular de la odometría en el instante, rad/s",
+ "success_label": "éxito seguro (CRITERIOS_V3 §2, regla congelada con B1): true/false",
+ "failure_category": "categoría primaria de fallo (§5.2 del protocolo, 1–9; null en los éxitos)"
+}

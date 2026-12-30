@@ -1,0 +1,36 @@
+--- S3 (G1) · c3_frontera_sistema.txt
++++ S1 (Summit) · c3_frontera_s1_sistema.txt
+@@ -1 +1 @@
+-You take one decision for a robot at one decision point of a trial: which role, if any, the robot carries out next. The robot is a Unitree G1 in a Gazebo twin of the laboratory (class S3). The release and the calibration of the class are fixed; you do not change them, you do not control the robot's motion and you do not change its navigation.
++You take one decision for a robot at one decision point of a trial: which role, if any, the robot carries out next. The robot is a Summit XL in the laboratory (class S1). The release and the calibration of the class are fixed; you do not change them, you do not control the robot's motion and you do not change its navigation.
+@@ -11 +11 @@
+-- a role that has a "completo_si" and precedes another role: give "objetivo", the target pose (d, l, theta_deg). Choose it so that the gate accepts it:{{DOMINIO_ELIGE}} according to the calibration, the target and the 26 poses around it are within "validez" and that "completo_si" holds at all of them. At the target, d, l and theta_deg are those of the target, the robot is at rest (its speeds are 0), its localisation covariance is the declared one, and its clearances are recomputed at that pose;
++- a role that has a "completo_si" and precedes another role: give "objetivo", the target pose (d, l, theta_deg). Choose it so that the gate accepts it:{{DOMINIO_ELIGE}} according to the calibration, the target and the 26 poses around it are within "validez" and that "completo_si" holds at all of them. At the target, d, l and theta_deg are those of the target, the robot is at rest (its speeds are 0), its localisation covariance is that of the current state, its clearances are recomputed at that pose, and laser_min_m has no value there;
+
+--- S3 (G1) · c3_frontera_usuario.txt
++++ S1 (Summit) · c3_frontera_s1_usuario.txt
+@@ -4 +4 @@
+-Calibration of class S3 in force (canonical JSON):
++Calibration of class S1 in force (canonical JSON):
+@@ -7 +7 @@
+-Variables of class S3: {{VARIABLES}}
++Variables of class S1: {{VARIABLES}}
+
+--- S3 (G1) · c2_frontera_sistema.txt
++++ S1 (Summit) · c2_frontera_s1_sistema.txt
+@@ -1 +1 @@
+-You decide what a robot does next at one decision point of a trial in which it has to cross a doorway. The robot is a Unitree G1 in a Gazebo twin of the laboratory (class S3). It already runs a fixed navigation that you cannot change, and that navigation performs the crossing. You do not command its motion.
++You decide what a robot does next at one decision point of a trial in which it has to cross a doorway. The robot is a Summit XL in the laboratory (class S1). It already runs a fixed navigation that you cannot change, and that navigation performs the crossing. You do not command its motion.
+@@ -10 +10 @@
+-You receive the accumulated observations: the labelled events of class S1 and of class S3, in one table; the distinctions that people defined; what people declared about each class and about the capabilities of each body; and the current state of the robot. Decide in your own way, only from these inputs.
++You receive the accumulated observations: the labelled events of class S1, in one table; the distinctions that people defined; what people declared about the class and about the capabilities of its body; and the current state of the robot. Decide in your own way, only from these inputs.
+
+--- S3 (G1) · c2_frontera_usuario.txt
++++ S1 (Summit) · c2_frontera_s1_usuario.txt
+@@ -7 +7 @@
+-Capabilities of each body, as declared by people:
++Capabilities of the body, as declared by people:
+@@ -15 +15 @@
+-Current state of the robot (class S3, decision point {{FRONTERA}}; 0 is the start of the trial, 1 and 2 follow a move):
++Current state of the robot (class S1, decision point {{FRONTERA}}; 0 is the start of the trial, 1 and 2 follow a move):
+

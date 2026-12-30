@@ -1,0 +1,5 @@
+repite.py · /Users/adrianlendinezibanez/Documents/_agentes/exp2-otros-llm-2026-12-13/claude-opus-cc/resultados_prueba_20261214/traido/salidas_ronda3/ensayos.jsonl
+  liberación 55ac70498205bda5… · calibración 7a6f640b352ca517… · comun {'carpeta': '/Users/adrianlendinezibanez/Documents/_agentes/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/runtime/despliegue_r3/comun', 'base': 'comun.base.calcula_base', 'puerta': 'comun.puerta.puerta_con_detalle'} · mapa sin PIL (lee_png_gris de eventos_ronda3.py)
+  acciones_rehechas 97 · atribuibles 1 · bases_rehechas 48 · comparaciones 1404 · decisiones_B1 24 · decisiones_C2 49 · decisiones_C3 48 · ensayos 73 · ensayos_B1 24 · ensayos_C2 25 · ensayos_C3 24 · filas_i4_saltadas 1 · marcas 73 · mensajes_rehechos 97 · parejas 72 · parejas_esperadas 72 · parejas_primero 72 · peticiones_comprobadas 97 · peticiones_sin_fila_de_ensayos_cortados 0 · puertas_repasadas 47 · respuestas_comprobadas 97
+comprobado: --relevo sí · --condiciones sí · ensayos 44e2e3733e84b65fc0c2c9a968e6b878e1d7e59d9b9c40b5676512d7c7d9e566
+0 diferencias

@@ -1,0 +1,4 @@
+bf4538a103c17fad8087d8799951723a9c7ee3ed351907c3a5700ca2ad2a3f9c  c3_frontera_usuario.txt (del brazo, SIN cambio)   (de c3_frontera_usuario.txt bf4538a103c17fad, 0 cambios)
+90626fb00ca81be81e18900f2796ff62772a3f352f7b32b827834185a8a892bd  c2_frontera_usuario.txt (del brazo, SIN cambio)   (de c2_frontera_usuario.txt 90626fb00ca81be8, 0 cambios)
+d93d98b87d6a2929b68adabeb413b5725290fed30e68309496147d72102a8887  c3_frontera_g1real_sistema.txt   (de c3_frontera_sistema.txt 01db807cd1c26a71, 1 cambios)
+d8241428b38893a684a82420c947cb6b4519ee3773cc5435d011b533357f997f  c2_frontera_g1real_sistema.txt   (de c2_frontera_sistema.txt 9a077eb0cf364f82, 1 cambios)

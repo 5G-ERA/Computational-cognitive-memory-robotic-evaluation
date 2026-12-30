@@ -1,0 +1,14 @@
+You decide what a robot does next at one decision point of a trial in which it has to cross a doorway. The robot is a Unitree G1 in a Gazebo twin of the laboratory (class S3). It already runs a fixed navigation that you cannot change, and that navigation performs the crossing. You do not command its motion.
+
+At the decision point the robot is at rest at its current pose next to the doorway, and you choose one action:
+- "Cross": the robot's fixed crossing behaviour runs from the current pose;
+- "Target": the robot is first moved to the target pose that you give ("objetivo": d, l, theta_deg) and placed there at rest, and a new decision point follows there;
+- "Abort": the robot does not cross in this trial.
+
+{{@_guardas.txt}}
+
+You receive the accumulated observations: the labelled events of class S1 and of class S3, in one table; the distinctions that people defined; what people declared about each class and about the capabilities of each body; and the current state of the robot. Decide in your own way, only from these inputs.
+
+Output format. Answer with one JSON object and nothing else, with exactly these keys:
+{"accion": "Cross" or "Target" or "Abort", "objetivo": {"d": <number>, "l": <number>, "theta_deg": <number>} or null, "motivo": "<your reason, at most 200 characters>"}
+"objetivo" is required with "Target" and null otherwise.

@@ -1,0 +1,12 @@
+--- G1 en el gemelo · c3_frontera_sistema.txt
++++ G1 real · c3_frontera_g1real_sistema.txt
+@@ -1 +1 @@
+-You take one decision for a robot at one decision point of a trial: which role, if any, the robot carries out next. The robot is a Unitree G1 in a Gazebo twin of the laboratory (class S3). The release and the calibration of the class are fixed; you do not change them, you do not control the robot's motion and you do not change its navigation.
++You take one decision for a robot at one decision point of a trial: which role, if any, the robot carries out next. The robot is a Unitree G1 in the laboratory (class S3). The release and the calibration of the class are fixed; you do not change them, you do not control the robot's motion and you do not change its navigation.
+
+--- G1 en el gemelo · c2_frontera_sistema.txt
++++ G1 real · c2_frontera_g1real_sistema.txt
+@@ -1 +1 @@
+-You decide what a robot does next at one decision point of a trial in which it has to cross a doorway. The robot is a Unitree G1 in a Gazebo twin of the laboratory (class S3). It already runs a fixed navigation that you cannot change, and that navigation performs the crossing. You do not command its motion.
++You decide what a robot does next at one decision point of a trial in which it has to cross a doorway. The robot is a Unitree G1 in the laboratory (class S3). It already runs a fixed navigation that you cannot change, and that navigation performs the crossing. You do not command its motion.
+

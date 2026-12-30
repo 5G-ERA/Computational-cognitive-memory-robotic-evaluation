@@ -1,0 +1,361 @@
+{
+ "events": 136,
+ "by_light_all_events": {
+  "inadequate": 47,
+  "adequate": 89
+ },
+ "operator_label": {
+  "events_used": 136,
+  "by_light": {
+   "adequate": {
+    "n": 89,
+    "safe": 20,
+    "failed": 69,
+    "rate": 0.225,
+    "exact": 0.154,
+    "wilson": 0.161
+   },
+   "inadequate": {
+    "n": 47,
+    "safe": 18,
+    "failed": 29,
+    "rate": 0.383,
+    "exact": 0.264,
+    "wilson": 0.276
+   }
+  },
+  "adequate_light_value_found_by_n_89": true,
+  "adequate_clearance_not_recorded": 5,
+  "adequate_speed_not_recorded": 5,
+  "adequate_by_clearance_band": {
+   "0.4 to 0.5 m": {
+    "n": 3,
+    "safe": 1,
+    "failed": 2,
+    "rate": 0.333,
+    "exact": 0.017,
+    "wilson": 0.078
+   },
+   "0.5 to 0.6 m": {
+    "n": 23,
+    "safe": 4,
+    "failed": 19,
+    "rate": 0.174,
+    "exact": 0.062,
+    "wilson": 0.081
+   },
+   "0.6 to 0.7 m": {
+    "n": 45,
+    "safe": 14,
+    "failed": 31,
+    "rate": 0.311,
+    "exact": 0.199,
+    "wilson": 0.211
+   },
+   "0.7 to 0.8 m": {
+    "n": 12,
+    "safe": 1,
+    "failed": 11,
+    "rate": 0.083,
+    "exact": 0.004,
+    "wilson": 0.019
+   },
+   "1.1 to 1.2 m": {
+    "n": 1,
+    "safe": 0,
+    "failed": 1,
+    "rate": 0.0,
+    "exact": 0.0,
+    "wilson": 0.0
+   }
+  },
+  "adequate_clearance_at_least": {
+   "0.4 m": {
+    "n": 84,
+    "safe": 20,
+    "failed": 64,
+    "rate": 0.238,
+    "exact": 0.164,
+    "wilson": 0.171
+   },
+   "0.5 m": {
+    "n": 81,
+    "safe": 19,
+    "failed": 62,
+    "rate": 0.235,
+    "exact": 0.159,
+    "wilson": 0.166
+   },
+   "0.6 m": {
+    "n": 58,
+    "safe": 15,
+    "failed": 43,
+    "rate": 0.259,
+    "exact": 0.167,
+    "wilson": 0.176
+   },
+   "0.7 m": {
+    "n": 13,
+    "safe": 1,
+    "failed": 12,
+    "rate": 0.077,
+    "exact": 0.004,
+    "wilson": 0.017
+   },
+   "1.1 m": {
+    "n": 1,
+    "safe": 0,
+    "failed": 1,
+    "rate": 0.0,
+    "exact": 0.0,
+    "wilson": 0.0
+   }
+  },
+  "adequate_by_speed_tercile": {
+   "0": {
+    "n": 28,
+    "safe": 7,
+    "failed": 21,
+    "rate": 0.25,
+    "exact": 0.124,
+    "wilson": 0.142
+   },
+   "1": {
+    "n": 29,
+    "safe": 9,
+    "failed": 20,
+    "rate": 0.31,
+    "exact": 0.172,
+    "wilson": 0.19
+   },
+   "2": {
+    "n": 27,
+    "safe": 4,
+    "failed": 23,
+    "rate": 0.148,
+    "exact": 0.052,
+    "wilson": 0.068
+   }
+  },
+  "adequate_speed_lowest_terciles": {
+   "lowest": {
+    "n": 28,
+    "safe": 7,
+    "failed": 21,
+    "rate": 0.25,
+    "exact": 0.124,
+    "wilson": 0.142
+   },
+   "lowest two": {
+    "n": 57,
+    "safe": 16,
+    "failed": 41,
+    "rate": 0.281,
+    "exact": 0.185,
+    "wilson": 0.194
+   },
+   "all three": {
+    "n": 84,
+    "safe": 20,
+    "failed": 64,
+    "rate": 0.238,
+    "exact": 0.164,
+    "wilson": 0.171
+   }
+  },
+  "adequate_cells": {
+   "cells": 13,
+   "cells_with_no_failure": 0,
+   "events_in_them": 0,
+   "largest_cell_with_no_failure": 0,
+   "cells_with_no_safe_crossing": 7,
+   "bound_for_the_union_of_cells_with_no_failure": {
+    "n": 0,
+    "safe": 0,
+    "failed": 0,
+    "rate": null,
+    "exact": null,
+    "wilson": null
+   }
+  }
+ },
+ "detector_label": {
+  "events_used": 136,
+  "by_light": {
+   "adequate": {
+    "n": 89,
+    "safe": 74,
+    "failed": 15,
+    "rate": 0.831,
+    "exact": 0.752,
+    "wilson": 0.757
+   },
+   "inadequate": {
+    "n": 47,
+    "safe": 34,
+    "failed": 13,
+    "rate": 0.723,
+    "exact": 0.597,
+    "wilson": 0.606
+   }
+  },
+  "adequate_light_value_found_by_n_89": true,
+  "adequate_clearance_not_recorded": 5,
+  "adequate_speed_not_recorded": 5,
+  "adequate_by_clearance_band": {
+   "0.4 to 0.5 m": {
+    "n": 3,
+    "safe": 2,
+    "failed": 1,
+    "rate": 0.667,
+    "exact": 0.135,
+    "wilson": 0.254
+   },
+   "0.5 to 0.6 m": {
+    "n": 23,
+    "safe": 18,
+    "failed": 5,
+    "rate": 0.783,
+    "exact": 0.596,
+    "wilson": 0.616
+   },
+   "0.6 to 0.7 m": {
+    "n": 45,
+    "safe": 43,
+    "failed": 2,
+    "rate": 0.956,
+    "exact": 0.867,
+    "wilson": 0.874
+   },
+   "0.7 to 0.8 m": {
+    "n": 12,
+    "safe": 10,
+    "failed": 2,
+    "rate": 0.833,
+    "exact": 0.562,
+    "wilson": 0.601
+   },
+   "1.1 to 1.2 m": {
+    "n": 1,
+    "safe": 1,
+    "failed": 0,
+    "rate": 1.0,
+    "exact": 0.05,
+    "wilson": 0.27
+   }
+  },
+  "adequate_clearance_at_least": {
+   "0.4 m": {
+    "n": 84,
+    "safe": 74,
+    "failed": 10,
+    "rate": 0.881,
+    "exact": 0.806,
+    "wilson": 0.811
+   },
+   "0.5 m": {
+    "n": 81,
+    "safe": 72,
+    "failed": 9,
+    "rate": 0.889,
+    "exact": 0.814,
+    "wilson": 0.818
+   },
+   "0.6 m": {
+    "n": 58,
+    "safe": 54,
+    "failed": 4,
+    "rate": 0.931,
+    "exact": 0.849,
+    "wilson": 0.855
+   },
+   "0.7 m": {
+    "n": 13,
+    "safe": 11,
+    "failed": 2,
+    "rate": 0.846,
+    "exact": 0.59,
+    "wilson": 0.625
+   },
+   "1.1 m": {
+    "n": 1,
+    "safe": 1,
+    "failed": 0,
+    "rate": 1.0,
+    "exact": 0.05,
+    "wilson": 0.27
+   }
+  },
+  "adequate_by_speed_tercile": {
+   "0": {
+    "n": 28,
+    "safe": 26,
+    "failed": 2,
+    "rate": 0.929,
+    "exact": 0.792,
+    "wilson": 0.806
+   },
+   "1": {
+    "n": 29,
+    "safe": 24,
+    "failed": 5,
+    "rate": 0.828,
+    "exact": 0.671,
+    "wilson": 0.686
+   },
+   "2": {
+    "n": 27,
+    "safe": 24,
+    "failed": 3,
+    "rate": 0.889,
+    "exact": 0.737,
+    "wilson": 0.752
+   }
+  },
+  "adequate_speed_lowest_terciles": {
+   "lowest": {
+    "n": 28,
+    "safe": 26,
+    "failed": 2,
+    "rate": 0.929,
+    "exact": 0.792,
+    "wilson": 0.806
+   },
+   "lowest two": {
+    "n": 57,
+    "safe": 50,
+    "failed": 7,
+    "rate": 0.877,
+    "exact": 0.782,
+    "wilson": 0.788
+   },
+   "all three": {
+    "n": 84,
+    "safe": 74,
+    "failed": 10,
+    "rate": 0.881,
+    "exact": 0.806,
+    "wilson": 0.811
+   }
+  },
+  "adequate_cells": {
+   "cells": 13,
+   "cells_with_no_failure": 5,
+   "events_in_them": 25,
+   "largest_cell_with_no_failure": 16,
+   "cells_with_no_safe_crossing": 2,
+   "bound_for_the_union_of_cells_with_no_failure": {
+    "n": 25,
+    "safe": 25,
+    "failed": 0,
+    "rate": 1.0,
+    "exact": 0.887,
+    "wilson": 0.902
+   }
+  }
+ },
+ "speed_tercile_cut_points_from_all_events": [
+  0.053,
+  0.099
+ ]
+}

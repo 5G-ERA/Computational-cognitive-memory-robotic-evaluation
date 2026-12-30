@@ -1,0 +1,315 @@
+{
+ "alias": "kimi-k2.5",
+ "modelo": "moonshotai.kimi-k2.5",
+ "nombre": "Kimi K2.5 (Moonshot AI)",
+ "cond": "C2 y C3",
+ "hecho": "2026-11-28 23:19:46 CET",
+ "que": "C2 y C3 del Experimento 2 con Kimi K2.5 (Moonshot AI) en Amazon Bedrock por el punto bedrock-mantle (moonshotai.kimi-k2.5, us-east-1). Sale del intento con GPT-5.6 Terra (c2c3_terra/, que queda como registro): Terra no está disponible para esta cuenta (HTTP 400 por bedrock-runtime a las 17:06 y HTTP 401 por mantle a las 19:08 del 28-nov). La preparación no llama a nada; las llamadas hechas con el lanzador de este alias están en «llamadas_hechas».",
+ "url": "https://bedrock-mantle.us-east-1.api.aws/v1/chat/completions",
+ "limite_tokens": 65536,
+ "modelo_devuelto_declarado": null,
+ "variantes": {
+  "pleno": {
+   "fichero": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.json",
+   "sha256": "a3b62a1843e3aead9c6ed726b3ea8c8f8a8c4eae0a6da4f27930f47712e6fa27",
+   "decodificacion": {
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "reasoning_effort": "high"
+   },
+   "nivel": "pleno",
+   "ordenes": {
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/ordenes_C2_kimi-k2.5.txt": "63aec305101ec6a435937f3491866c1e25c17a62ad586fd4880efe7926f42167",
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/ordenes_C3_kimi-k2.5.txt": "53630cdc079726173ef048af25bbe4c32165965f72933abb796d428b5cd5f4bc"
+   }
+  },
+  "sin_reasoning_effort": {
+   "fichero": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.sin_reasoning_effort.json",
+   "sha256": "76ec8a9b559661bbfbc0c4a9aeca114409700e39fed639bb15318bae2618dad4",
+   "decodificacion": {
+    "temperature": 1.0,
+    "top_p": 1.0
+   },
+   "nivel": "intermedio (el pleno sin lo que rechace el punto)",
+   "ordenes": {
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/variantes/sin_reasoning_effort/ordenes_C2_kimi-k2.5.sin_reasoning_effort.txt": "c09493d739c6c35d3e1f1a7b42de0deecac07a98f20598959b9437e40cace579",
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/variantes/sin_reasoning_effort/ordenes_C3_kimi-k2.5.sin_reasoning_effort.txt": "a43c03e484751ac840eb2e7f3d72e1135ba48396bda15a7b6accf3b471711365"
+   }
+  },
+  "sin_temperature": {
+   "fichero": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.sin_temperature.json",
+   "sha256": "ba52d9e8113376f8f71d73e1b3fee973831b590aafe7284a7ce8b376351db020",
+   "decodificacion": {
+    "top_p": 1.0,
+    "reasoning_effort": "high"
+   },
+   "nivel": "intermedio (el pleno sin lo que rechace el punto)",
+   "ordenes": {
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/variantes/sin_temperature/ordenes_C2_kimi-k2.5.sin_temperature.txt": "a9b391b3eabcc82ddcf88c8840edfd56f492c84c08a8530554b27dfc0109ec25",
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/variantes/sin_temperature/ordenes_C3_kimi-k2.5.sin_temperature.txt": "69755cc263e30b885c3e40cd224740730e1fd9e5a69d1ceb45c5bd22eafcc62c"
+   }
+  },
+  "sin_top_p": {
+   "fichero": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.sin_top_p.json",
+   "sha256": "6dc2f76a955b6b6aa69911d4eaae9582c6528f2c38717424e4d69027dcc63ba0",
+   "decodificacion": {
+    "temperature": 1.0,
+    "reasoning_effort": "high"
+   },
+   "nivel": "intermedio (el pleno sin lo que rechace el punto)",
+   "ordenes": {
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/variantes/sin_top_p/ordenes_C2_kimi-k2.5.sin_top_p.txt": "1413659de974b3461c190ff33d15b904bfb8b7924dc1369341ab74f6584f006f",
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/variantes/sin_top_p/ordenes_C3_kimi-k2.5.sin_top_p.txt": "3bb77abded7ecfea1e4c68d78c05566aaa00c0e561d7fd2500cc9ac5448eccf8"
+   }
+  },
+  "sin_reasoning_effort_temperature": {
+   "fichero": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.sin_reasoning_effort_temperature.json",
+   "sha256": "047cb2fd38cd2b535bb49d383619328a39478c9cc845c7306fa789b3765cb639",
+   "decodificacion": {
+    "top_p": 1.0
+   },
+   "nivel": "intermedio (el pleno sin lo que rechace el punto)",
+   "ordenes": {
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/variantes/sin_reasoning_effort_temperature/ordenes_C2_kimi-k2.5.sin_reasoning_effort_temperature.txt": "a4a6985ac9be188aaa663dcb794eba4b6d645808677fe4f3dd860d2e5ec36fda",
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/variantes/sin_reasoning_effort_temperature/ordenes_C3_kimi-k2.5.sin_reasoning_effort_temperature.txt": "3f1cf0369a791c73614fd1b968856d647f40eddd7ff58c15b45b23dc9e50bad6"
+   }
+  },
+  "sin_reasoning_effort_top_p": {
+   "fichero": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.sin_reasoning_effort_top_p.json",
+   "sha256": "8881831632e148d7ac168e14e92afeb83e512ed45cd089b5e121ab2528230497",
+   "decodificacion": {
+    "temperature": 1.0
+   },
+   "nivel": "intermedio (el pleno sin lo que rechace el punto)",
+   "ordenes": {
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/variantes/sin_reasoning_effort_top_p/ordenes_C2_kimi-k2.5.sin_reasoning_effort_top_p.txt": "40186315127a6fb60dc831f34f5878afbecebf86de13ba36605f28f214c07f43",
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/variantes/sin_reasoning_effort_top_p/ordenes_C3_kimi-k2.5.sin_reasoning_effort_top_p.txt": "428237d156dfcbd973dddf09481ba13fa6298f1f4e1fda28d8cb8d42fc432e18"
+   }
+  },
+  "sin_temperature_top_p": {
+   "fichero": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.sin_temperature_top_p.json",
+   "sha256": "d2e257789b4ea6cf424edf5ae8a26ce44cebc2f8a0b22944d371bd4023acbc60",
+   "decodificacion": {
+    "reasoning_effort": "high"
+   },
+   "nivel": "intermedio (el pleno sin lo que rechace el punto)",
+   "ordenes": {
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/variantes/sin_temperature_top_p/ordenes_C2_kimi-k2.5.sin_temperature_top_p.txt": "f633e22ddfb7c1ffbf108f83bf50cd5173ec1f26d821993a4c1e63d23d276a89",
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/variantes/sin_temperature_top_p/ordenes_C3_kimi-k2.5.sin_temperature_top_p.txt": "be22f690e69dd61a940de8abdb0e334576d4f6df5478bc4aa065c9c23129a83f"
+   }
+  },
+  "minimo": {
+   "fichero": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.minimo.json",
+   "sha256": "53fdff6b7bda12b706527d59385d11032d8f006624668398a06b17eb24e24c79",
+   "decodificacion": {},
+   "nivel": "mínimo",
+   "ordenes": {
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/variantes/minimo/ordenes_C2_kimi-k2.5.minimo.txt": "f7bccd361fa654ed380196c5ccab38ff2b81bf584d93cdf01c7c28ac48052988",
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/variantes/minimo/ordenes_C3_kimi-k2.5.minimo.txt": "f8f888a48cc7c4857c7a47fcd13df17ae54383adb308581cf03bc53a12474158"
+   }
+  }
+ },
+ "config": {
+  "VARIANTES.json": {
+   "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/VARIANTES.json": "a9278711fbd6f3d9262c1e526ebd4a60d0f7655cf1b5cb3b48334e221cb7103c"
+  },
+  "base_config_bedrock": {
+   "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5_base.json": "baf8c0a27b290a8ee4e84b2277ac998c8781aedaf1edd9e9b56fbc657f38b437"
+  },
+  "plantilla": {
+   "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-25_fases_4_a_13/llm/config/config_bedrock_PLANTILLA.json": "ab8bbef0d97e457805f8ddeb5513969919b2105ac51cad9674c511b5b64763ad"
+  }
+ },
+ "lanzador": {
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/lanza_kimi-k2.5.py": "b89dd5b16074c7355a15369a7baa52d20b8b23a15d661a181b3fe5b444011f72"
+ },
+ "plantilla_autorizacion": {
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/AUTORIZACION_PLANTILLA.txt": "fd3903c0c281c2c36c39a218c43c238d8b89335877d5b9c0979a39bf475e31cf"
+ },
+ "preparaciones": {
+  "C2": {
+   "prep": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2_preparado/prep_C2_v2",
+   "ficheros": {
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2_preparado/prep_C2_v2/mensajes.json": "fdb7dd9ee77cd728faf657fd70211d4a0ff61ab613aa863906b6bf26f61dd8c1",
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2_preparado/prep_C2_v2/manifiesto.json": "e94d52bb15b5fbf2e865c46e9e5574201dfaca571181f08402761dc31075f4bb"
+   }
+  },
+  "C3": {
+   "prep": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_local/recorte_C3/prep_C3_recorte",
+   "ficheros": {
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_local/recorte_C3/prep_C3_recorte/mensajes.json": "574ccf37962bf13f9c292226e0b5f6e833f1992ea2414f5d9092e45c7e388548",
+    "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_local/recorte_C3/prep_C3_recorte/manifiesto.json": "62738e83f2ba7a6fdacbb8ee900a2386c47aca5717e4e673fca3008057af1350"
+   }
+  }
+ },
+ "sonda_mensajes": {
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2_preparado/sonda/mensajes_sonda.json": "fc3cb03bfcfbdf5522e9a79c991be731267e214721c7adfafba99b114612bef1"
+ },
+ "guiones": {
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/guiones/aparta_sonda.py": "89bdc276671ba7939bd5674a0efcdf4d2d01909c883ea5668a77bdd994507e9b",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/guiones/compara_precio.py": "60374f88febc50a3758161f4d69ef066942907f690afc629154179a1168ddac6",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/guiones/comprueba_autorizacion.py": "56753d6e48f1e487a112ecc95cfe5f256d161d33547d3a068c402a2fead1d7ab",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/guiones/comprueba_sonda.py": "a2c9967e115678722bec2c678ab95e6f71066fc20c8d584cd11d059cbaaad2ee",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/guiones/corre_mantle.py": "98c96c5313663f4ca62bf9e6e09d3112083b306421e657ca30a21c200a1ca6ff",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/guiones/diag_D3.py": "96196bed905c0a9ee36232ddd0980be63a07e8c8cc06ae3e581880314df71243",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/guiones/ensayo_seco_mantle.py": "1138d24231f4b167cafd72e4eccf2c066e19a2c7fd7b41d8077fe040c643ca7b",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/guiones/escribe_autorizacion.py": "036a5cdaca5c9441c3e284047c02666ce17497e6bacb1105fc7be2f235f23d51",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/guiones/escribe_manifiesto_mantle.py": "4eab53b6480b7c8e8965a7e97ff698d2d59cc2a40e0b6f4cbd0a8821f166854c",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/guiones/escribe_ordenes_mantle.py": "7ceb42925f9495da5df8d7ba47c18f7b4926ee50c03c84d34933f56642da535c",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/guiones/mantle_comun.py": "6db8382de128857fd95f8654095e33094a6c814268c696277615bd477180bce9",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/guiones/prepara_modelo.py": "43b3a669a22e4604ac84702de3cf42db3a34264c777dcabb6315d31b23dc57b5",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/guiones/presupuesto_mantle.py": "665cf866c5391fdcc56c3bfcfd72453bf60297ba4cda87a05e5fcdd8aad60a13",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/guiones/que_quitar.py": "16194e214ebc80f54cf0ddae70804da845da840ef78ac63fd9da4157418dc147",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/guiones/servidor_falso_mantle.py": "f2f120587b821bb50f2ca8d2a3e2da2d2c637667c721de4a02663795f6149bbf",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/guiones/sonda_mantle.py": "142e7c2101a400b86acf20717f9b885efe060a8a05f1c343beee00e974c7df1d",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/guiones/tokens_transporte.py": "debcbe59aa676887553a51eff18212dbb79741f8ed043c8f32d1db84eb29d972"
+ },
+ "guiones_derivan_de_c2c3_terra": {
+  "compara_precio.py": {
+   "de": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/guiones/compara_precio.py",
+   "sha256_del_de_terra": "4d1e2ea6d2e317571859d670f829a0e7ed76c1c8a2d96b6101c23d7badf12650"
+  },
+  "comprueba_autorizacion.py": {
+   "de": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/guiones/comprueba_autorizacion.py",
+   "sha256_del_de_terra": "880f7da245e73e3ff42853e63d9235b5152d543afb4dcf3fe769001d16878e0c"
+  },
+  "comprueba_sonda.py": {
+   "de": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/guiones/comprueba_sonda.py",
+   "sha256_del_de_terra": "d9cfcc622a3dc59f84742f54d886bd4219ae6a3d0c39465573e2deb6b1153c54"
+  },
+  "corre_mantle.py": {
+   "de": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/guiones/corre_terra.py",
+   "sha256_del_de_terra": "dafc617c1aab03924f1053b35950597cbf5652bf81f395a3d55477a11d3edcb2"
+  },
+  "diag_D3.py": {
+   "de": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/guiones/diag_D3.py",
+   "sha256_del_de_terra": "96196bed905c0a9ee36232ddd0980be63a07e8c8cc06ae3e581880314df71243"
+  },
+  "ensayo_seco_mantle.py": {
+   "de": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/guiones/ensayo_seco_terra.py",
+   "sha256_del_de_terra": "069aaae94e01a204f84ddbe2446bb00ecb404e801ccfdf47858bbe19baab0e8a"
+  },
+  "escribe_autorizacion.py": {
+   "de": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/guiones/escribe_autorizacion.py",
+   "sha256_del_de_terra": "6a9f57c18398b16ba079cfc9e0005f6bd5b5c44950ec9c2e4886b372af8d388b"
+  },
+  "escribe_manifiesto_mantle.py": {
+   "de": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/guiones/escribe_manifiesto_terra.py",
+   "sha256_del_de_terra": "7e89fe9dc3841b7b0f7d1cbc46d4d3e7974bb0b5feb0c3164e19e4371de23958"
+  },
+  "escribe_ordenes_mantle.py": {
+   "de": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/guiones/escribe_ordenes_terra.py",
+   "sha256_del_de_terra": "626d10be5dfe057d61da39665e419289794ea86386a6cb49c4731272723afb55"
+  },
+  "prepara_modelo.py": {
+   "de": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/guiones/ajusta_config_terra.py",
+   "sha256_del_de_terra": "be1a17a014a18ff26af98a5b0ace4439496a0f3ecb7f6233ee4520aa30eb86c4"
+  },
+  "presupuesto_mantle.py": {
+   "de": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/guiones/presupuesto_terra.py",
+   "sha256_del_de_terra": "a7b6ae37c09304d1082f2129e425d498dfbb557115ad665a0582806ce245a11e"
+  },
+  "servidor_falso_mantle.py": {
+   "de": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/guiones/servidor_falso_terra.py",
+   "sha256_del_de_terra": "18ba3ad7369946a195cd0b7189dfcd488fb304f06f72093175bd28912e1cb8f7"
+  },
+  "sonda_mantle.py": {
+   "de": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/guiones/sonda_terra.py",
+   "sha256_del_de_terra": "6d1b476f3693eddaeee28c6572911488f6f8a702d53ca262abd7fe9bb95fc0b8"
+  },
+  "tokens_transporte.py": {
+   "de": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/guiones/tokens_transporte.py",
+   "sha256_del_de_terra": "5597c1a3d7049e17acbf25f615521ec27f9454abd158c5370528dc6e49e3223a"
+  }
+ },
+ "guiones_nuevos": [
+  "mantle_comun.py",
+  "que_quitar.py",
+  "aparta_sonda.py"
+ ],
+ "codigo_sin_tocar": {
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-25_fases_4_a_13/llm/llm_comun.py": "91ef27af9a0d31e7d08a51be22b377ed69fc3ac12dd53cb86363c6ff4b23dcb6",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-25_fases_4_a_13/llm/corre_llm.py": "98bed5d6a5a45e443c3246071fd06e006edc5fb64cdb9474f24dbb64848765d9",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-25_fases_4_a_13/escalera/escalera.py": "10d0eefc5d019a943814744190a44156027040ff57e57eac133931c9912e7d56",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/arnes/arnes_api.py": "6dcd1efa16d9c8d9ed3b9e8a3b67247eff23ad8e925749020e6d4ab2bdefde2e",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-25_fases_4_a_13/llm/prompts/c2_sistema.txt": "0c80d0c7c316327b8dd1a6ae9bb3074f6eba34fead0e53334203707ed1a45bd0",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-25_fases_4_a_13/llm/prompts/c2_usuario.txt": "ef61a3bbeabc445fa03b284fe5099ec45863c0c6d2d775f590e6a64552571673",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-25_fases_4_a_13/llm/prompts/c3_sistema.txt": "0accabb31fae48a2c139262ec5b43292c2cb9cebdd5fac7d370f074271fbf88e",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-25_fases_4_a_13/llm/prompts/c3_usuario.txt": "aecf68d71058269cb67ce149ed261f00800f6b0832d452767b4d5fd51d2fe6d5",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-25_fases_4_a_13/llm/esquemas/c2_politica.schema.json": "f8c23e8d36cba1f5301071ec676997d1481adbae45337893ee8e871ed84b55e1",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-25_fases_4_a_13/llm/esquemas/c3_politica.schema.json": "5dcaa9323c1f0c5a21aafb1371723c177564e7b2a00ecc5dd134e336ef470269"
+ },
+ "bedrock": {
+  "ficheros": {
+   "/Users/adrianlendinezibanez/Documents/_agentes/bedrock_exp2_2026-11-27/con_bedrock.sh": "a22636c7ce10c5c95c26187ae57ecb3a49ed1ab7f90b15777f5edaaf3626f09a",
+   "/Users/adrianlendinezibanez/Documents/_agentes/bedrock_exp2_2026-11-27/tope.json": "b6c52aa5565218991630747b7c13923cfc20fb14177b03b316de4d9adef98bde"
+  },
+  "nota": "son del agente principal; esta preparación no los toca. tope.json reserva con el precio pesimista de GPT-5.6 Terra (Exp. 1 + 25 %): para este modelo es, según el encargo, muy holgado [R], pero no hay fuente anclada de su precio [H]. Bajar el precio pesimista o subir el tope necesita el sí de Adrián en el momento"
+ },
+ "fuente_precio": {
+  "/Users/adrianlendinezibanez/Documents/_agentes/exp1-reconstruccion-2026-11-08/repo/bedrock_terra/config/model_terra_bedrock.json": "690ad4911396de15d5be79182945fcb16442646db936a9d52a56ef9144275988"
+ },
+ "gasto_jsonl_real": {
+  "sha256": "8b29400cd385d7b5cb9043b76d8fc7664dcb3c8b2db03168b6927dc1d575de17",
+  "filas": 7,
+  "llamadas": 21,
+  "reservado_usd": 21.9037,
+  "nota": "esta preparación no lo toca; lo escribe con_bedrock.sh"
+ },
+ "autorizaciones_gastadas_antes_del_sello": [
+  {
+   "instante": "2026-11-28 17:05:54",
+   "sello": "8411f6a7308a3f290f13714c5bb720e91eb547c2f7e851347eaf9981df4a0bd3",
+   "fila_del_libro": 1,
+   "llamadas": 1,
+   "que": "sonda de Terra por bedrock-runtime (17:06, HTTP 400)",
+   "fichero": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/real/C2/AUTORIZACION_sonda_fallida_1.txt",
+   "sha256_declarado": "e016d11ccb8ff12558e06bef39fc34e77226a75f4f02119f49ce5e0c38351c19",
+   "sha256_medido": "e016d11ccb8ff12558e06bef39fc34e77226a75f4f02119f49ce5e0c38351c19"
+  },
+  {
+   "instante": "2026-11-28 19:08:03",
+   "sello": "4e63aea38961d76f5098188abcbb2b1f2d2841904504e38699b60cb9247e6d93",
+   "fila_del_libro": 2,
+   "llamadas": 1,
+   "que": "sonda de Terra por bedrock-mantle (19:08, HTTP 401)",
+   "fichero": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/real/C2/AUTORIZACION_sonda.txt",
+   "sha256_declarado": "de7c1644c6a2be534dfeaece5a15a6d85006ce34d27bbd032045f768b657250e",
+   "sha256_medido": "de7c1644c6a2be534dfeaece5a15a6d85006ce34d27bbd032045f768b657250e"
+  },
+  {
+   "instante": "2026-11-28 19:33:35",
+   "sello": "f660fc67b5eab5eff3fad34defe7ecb53ad2beb48fcab490427eb62d717705f8",
+   "fila_del_libro": 3,
+   "llamadas": 3,
+   "que": "tres sondas de disponibilidad por mantle (19:33: Kimi K2.5, DeepSeek V3.2, Qwen3 235B)",
+   "fichero": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/real/sondas_modelos/AUTORIZACION_sondas_modelos.txt",
+   "sha256_declarado": "0689ea521ed54da2495f506393aa6f878ad80edfcc02da6252bb392093f55891",
+   "sha256_medido": "0689ea521ed54da2495f506393aa6f878ad80edfcc02da6252bb392093f55891"
+  }
+ ],
+ "sondas_de_disponibilidad_1933": {
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/real/sondas_modelos/resultado_1.json": "d6e2e160b6c4378b02cdfcdc6095b88e986b0b0ee0cdcd794621f9e270fa5fde",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/real/sondas_modelos/AUTORIZACION_sondas_modelos.txt": "0689ea521ed54da2495f506393aa6f878ad80edfcc02da6252bb392093f55891",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/real/sondas_modelos/sonda_modelos.py": "adac7ad128380c5f55a1f9fc8601f920edceea47a4a1ad15e2cac1a63fcc31eb"
+ },
+ "politicas_gptoss_registro": {
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_local/real/C2/corridas/C2_E0/politica_consenso_C2.json": "12d984210764d94919e13c7a1f0be90b4d55a5611fecc3f1be5572e0652d67cf",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_local/recorte_C3/real/C3/corridas/C3_E0/politica_consenso_C3.json": "006f391dc24fb25c4ffb91ec2600f1edfa273e177eb24c8b06e10bb2e4942735"
+ },
+ "D3": {
+  "ruta": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/vistas/vista_D3.jsonl",
+  "sha256_del_manifiesto_de_prep_C2_v2": "b65b534ce4a1c7613e1638b2404d5003f0463d9e357e70e62beffb90dd704a12",
+  "nota": "no abierta en esta preparación; diag_D3.py la leerá cuando existan las políticas"
+ },
+ "documentos": {
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/LISTO_MANTLE.md": "d565577b22d5ca51daf809b6fee92c904118c2afed73189e427eda79d7599bf0",
+  "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/DESVIACION_MANTLE.md": "a374f57bc464995b7b9ad35476a8065c1d2d2b3714a933a9d4dc1cd01a115f64"
+ },
+ "llamadas_hechas": {
+  "filas_del_libro_con_el_lanzador_de_este_alias": 4,
+  "llamadas_reservadas_con_el_lanzador_de_este_alias": 16,
+  "nota": "contadas en gasto.jsonl por su motivo («Mantle · kimi-k2.5 (…»). Aparte está la sonda de disponibilidad de este modelo del 28-nov a las 19:33 (la lanzó el agente principal, fuera del arnés; HTTP 200) [R]"
+ },
+ "ensayo_en_seco": "sin hacer con esta preparación"
+}

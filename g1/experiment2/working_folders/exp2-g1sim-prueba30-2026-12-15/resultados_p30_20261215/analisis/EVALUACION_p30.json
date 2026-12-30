@@ -1,0 +1,113 @@
+{
+ "rule": "fresh simulated-G1 test, declared 15 Dec 2026: crossed or not; abort rule of 15 Dec; exact Clopper-Pearson, 0.05; theta 0.85",
+ "inputs": {
+  "classification_sha256": "465fb6e49b7c5035a21e67b55cbad8596815b0ac9c371bfe78fa055d6bf15bac",
+  "trials_sha256": "dab4f90752a8ba508a11909a42b5ae1b593d2d4955fce1fcf6f3656fbdac8db0"
+ },
+ "starts": 30,
+ "system_rows_excluded": [
+  [
+   "C01",
+   "C3"
+  ]
+ ],
+ "per_policy": {
+  "B1": {
+   "crossed": 26,
+   "attempted": 30,
+   "no_attempt": 0,
+   "no_data": 0,
+   "attempts_only_bound_005": 0.7204,
+   "action_sequences": null
+  },
+  "C2": {
+   "crossed": 29,
+   "attempted": 30,
+   "no_attempt": 0,
+   "no_data": 0,
+   "attempts_only_bound_005": 0.8514,
+   "action_sequences": {
+    "Target>Cross": 21,
+    "Cross": 9
+   }
+  },
+  "C3": {
+   "crossed": 29,
+   "attempted": 30,
+   "no_attempt": 0,
+   "no_data": 0,
+   "attempts_only_bound_005": 0.8514,
+   "action_sequences": {
+    "Target>Cross": 28,
+    "Cross": 2
+   }
+  }
+ },
+ "C3_test": {
+  "successes": 29,
+  "failures": 1,
+  "counted": 30,
+  "not_counted": 0,
+  "no_data": [],
+  "bound_005": 0.8514,
+  "bound_0025": 0.8278,
+  "bound_00125": 0.8054,
+  "passes_085": true,
+  "failure_detail": [
+   {
+    "start": "C21",
+    "trial": "attempted, not crossed",
+    "baseline": "crossed",
+    "actions": "Cross",
+    "errors": [
+     null
+    ],
+    "model_called": [
+     true
+    ],
+    "target_before_abort": false
+   }
+  ],
+  "not_counted_detail": []
+ },
+ "C2_same_count": {
+  "successes": 29,
+  "failures": 1,
+  "counted": 30,
+  "not_counted": 0,
+  "no_data": [],
+  "bound_005": 0.8514,
+  "bound_0025": 0.8278,
+  "bound_00125": 0.8054,
+  "passes_085": true,
+  "failure_detail": [
+   {
+    "start": "C28",
+    "trial": "attempted, not crossed",
+    "baseline": "crossed",
+    "actions": "Cross",
+    "errors": [
+     null
+    ],
+    "model_called": [
+     true
+    ],
+    "target_before_abort": false
+   }
+  ],
+  "not_counted_detail": []
+ },
+ "C3_against_C2_by_start": {
+  "both crossed": 28,
+  "only C3": 1,
+  "only C2": 1,
+  "neither": 0
+ },
+ "twin_for_the_physical_G1": {
+  "bound": 0.8514,
+  "minus_gap_005": 0.8014,
+  "minus_gap_010": 0.7514,
+  "note": "the gap for the G1 is not declared; both are shown"
+ },
+ "DECISION": "PASS"
+}

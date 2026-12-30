@@ -1,0 +1,239 @@
+{
+ "package": "WAFFLE source-memory evidence package v0.3",
+ "built": "2026-10-13 15:29:49 CEST",
+ "built_by": "tooling: deterministic extraction from the recordings; it contains no associations, limitations, roles or labels",
+ "extraction_criteria": [
+  "Events: every trip in ~/tb3_slam/piloto/viajes.jsonl recorded on 2026-10-01 (two), with the operator correction in correcciones.jsonl applied.",
+  "Doorway passage: the AMCL pose sample closest to the doorway centre (map of this robot; centre known to one map cell, 5 cm).",
+  "Cut-off: the first AMCL pose sample less than 1.5 m from the doorway centre.",
+  "Speed: displacement of the odometry pose over a ±0.5 s window divided by its duration.",
+  "Laser minimum: minimum valid range of /scan over the same ±0.5 s window, from the laser, all directions, footprint not removed.",
+  "Nav2 recoveries: last value printed in each trip log.",
+  "Laser minimum spread: maximum minus minimum of the per-scan laser minima over the same ±0.5 s window; it includes the robot motion within the window, so it is not pure sensor noise."
+ ],
+ "embodiment": "WAFFLE (TurtleBot3 Waffle, real robot, Nav2 navigation)",
+ "doorway": {
+  "id": "DOOR",
+  "width_m": 0.71,
+  "source": "map of this robot, one-cell precision"
+ },
+ "controller_rule": {
+  "id": "RULE",
+  "robot_radius_m": 0.22,
+  "inflation_radius_m": 0.55,
+  "max_vel_x_mps": 0.2,
+  "max_speed_xy_mps": 0.26,
+  "source": "Nav2 configuration of this robot (config/nav2.yaml)"
+ },
+ "events": [
+  {
+   "id": "EV1",
+   "date": "2026-10-01",
+   "direction": "A->B",
+   "outcome": {
+    "nav2_result": "SUCCEEDED",
+    "duration_s": 62.4
+   },
+   "battery_start_v": 11.12,
+   "max_vel_x_mps": 0.2,
+   "contact_recorded": "no",
+   "intervention_recorded": "no",
+   "nav2_recoveries": 10,
+   "operator_note": null,
+   "retrospective": {
+    "reconstructed_on": "2026-10-13",
+    "doorway_passage": {
+     "amcl_distance_to_doorway_centre_m": 0.152,
+     "t_from_start_s": 43.1,
+     "speed_from_odometry_pose_mps": 0.1963,
+     "laser_min_range_all_directions_m": 0.351,
+     "laser_min_spread_m": 0.051
+    },
+    "cutoff_1_5m": {
+     "amcl_distance_to_doorway_centre_m": null,
+     "t_from_start_s": 25.8,
+     "speed_from_odometry_pose_mps": 0.1902,
+     "laser_min_range_all_directions_m": 0.747,
+     "laser_min_spread_m": 0.013
+    }
+   },
+   "provenance": {
+    "robot_bag_sha256": "7076d74696dfeb60b5214912407aaa5f4917f3fd3ec07f804d373c93d9153211",
+    "nav_bag_sha256": "80aa0e1d0ab3306f4e9e352e1ff7bb92544332495201292febe42456f5440a60",
+    "trip_log_sha256": "d845877cff16bccf76fb44cd94bd0d06c25d15afae44f3282bb8134c9bb20317"
+   }
+  },
+  {
+   "id": "EV2",
+   "date": "2026-10-01",
+   "direction": "B->A",
+   "outcome": {
+    "nav2_result": "NOT_SUCCEEDED",
+    "ended_by": "trip script cancelled the goal after 180 s",
+    "distance_to_goal_at_cancel_m": 0.06,
+    "duration_s": 181.2
+   },
+   "battery_start_v": 11.1,
+   "max_vel_x_mps": 0.2,
+   "contact_recorded": "no",
+   "intervention_recorded": "no (corrected from an ambiguous entry by the operator on 2026-10-01)",
+   "nav2_recoveries": 13,
+   "operator_note": "Very good run, robot spends too much time trying to stop in a perfect position in A",
+   "retrospective": {
+    "reconstructed_on": "2026-10-13",
+    "doorway_passage": {
+     "amcl_distance_to_doorway_centre_m": 0.053,
+     "t_from_start_s": 18.7,
+     "speed_from_odometry_pose_mps": 0.1822,
+     "laser_min_range_all_directions_m": 0.362,
+     "laser_min_spread_m": 0.066
+    },
+    "cutoff_1_5m": {
+     "amcl_distance_to_doorway_centre_m": null,
+     "t_from_start_s": 11.1,
+     "speed_from_odometry_pose_mps": 0.2087,
+     "laser_min_range_all_directions_m": 0.436,
+     "laser_min_spread_m": 0.052
+    }
+   },
+   "provenance": {
+    "robot_bag_sha256": "7076d74696dfeb60b5214912407aaa5f4917f3fd3ec07f804d373c93d9153211",
+    "nav_bag_sha256": "80aa0e1d0ab3306f4e9e352e1ff7bb92544332495201292febe42456f5440a60",
+    "trip_log_sha256": "adb2473b61486b4a58521eff3fcc147cfc6ef3e0ea9509647461905b0733ccf8"
+   }
+  }
+ ],
+ "measurement_qualifications": [
+  {
+   "id": "Q1",
+   "text": "The odometry twist of this robot is unreliable (spikes to -3.05 m/s while commands never exceeded 0.2 m/s); speeds here come from odometry pose displacement."
+  },
+  {
+   "id": "Q2",
+   "text": "The laser minimum is measured from the laser, in all directions, without removing the footprint; it is not footprint clearance."
+  },
+  {
+   "id": "Q3",
+   "text": "There is no independent contact measurement; contact is the operator record."
+  },
+  {
+   "id": "Q4",
+   "text": "All values under \"retrospective\" were reconstructed from the recordings on 2026-10-13; they are not contemporaneous observations."
+  },
+  {
+   "id": "Q5",
+   "text": "Only two events exist."
+  },
+  {
+   "id": "Q6",
+   "text": "The formation QoE values were obtained on 2026-10-13 by applying a frozen observer contract to the retrospective measurements; they were not available or observed during the 2026-10-01 trips."
+  }
+ ],
+ "formation_qoe": {
+  "status": "SUPPLIED_RETROSPECTIVE",
+  "qualification": "Q6",
+  "observer_contract": {
+   "id": "waffle_clearance_qoe_v1",
+   "version": "1.0.0",
+   "sha256": "df5b6e50162ffa5b36ebe0da0e9147c414b7878dc663d60447cc64aa9bf497c0",
+   "rule": "clearance_quality from the laser minimum: INADEQUATE if <= 0.22 m (robot_radius of this robot), MARGINAL if <= 0.55 m (inflation_radius of this robot), ADEQUATE above; UNRESOLVED if missing",
+   "derived_from": "RULE"
+  },
+  "observations": [
+   {
+    "id": "FQ1",
+    "event": "EV1",
+    "point": "doorway_passage",
+    "symbol": "clearance_quality",
+    "value": "MARGINAL",
+    "uncertainty_m": 0.051,
+    "epistemic_status": "DERIVED",
+    "validity": "VALID",
+    "envelope_status": "IN_ENVELOPE",
+    "inputs": [
+     "EV1.retrospective.doorway_passage.laser_min_range_all_directions_m",
+     "EV1.retrospective.doorway_passage.laser_min_spread_m"
+    ],
+    "observer_contract": {
+     "id": "waffle_clearance_qoe_v1",
+     "version": "1.0.0",
+     "sha256": "df5b6e50162ffa5b36ebe0da0e9147c414b7878dc663d60447cc64aa9bf497c0"
+    },
+    "grounding": "RETROSPECTIVELY_GROUNDED",
+    "observer_timestamp": "2026-10-13T09:04:29.138819+00:00",
+    "observer_contract_version": "1.0.0"
+   },
+   {
+    "id": "FQ2",
+    "event": "EV1",
+    "point": "cutoff_1_5m",
+    "symbol": "clearance_quality",
+    "value": "ADEQUATE",
+    "uncertainty_m": 0.013,
+    "epistemic_status": "DERIVED",
+    "validity": "VALID",
+    "envelope_status": "IN_ENVELOPE",
+    "inputs": [
+     "EV1.retrospective.cutoff_1_5m.laser_min_range_all_directions_m",
+     "EV1.retrospective.cutoff_1_5m.laser_min_spread_m"
+    ],
+    "observer_contract": {
+     "id": "waffle_clearance_qoe_v1",
+     "version": "1.0.0",
+     "sha256": "df5b6e50162ffa5b36ebe0da0e9147c414b7878dc663d60447cc64aa9bf497c0"
+    },
+    "grounding": "RETROSPECTIVELY_GROUNDED",
+    "observer_timestamp": "2026-10-13T09:04:29.138819+00:00",
+    "observer_contract_version": "1.0.0"
+   },
+   {
+    "id": "FQ3",
+    "event": "EV2",
+    "point": "doorway_passage",
+    "symbol": "clearance_quality",
+    "value": "MARGINAL",
+    "uncertainty_m": 0.066,
+    "epistemic_status": "DERIVED",
+    "validity": "VALID",
+    "envelope_status": "IN_ENVELOPE",
+    "inputs": [
+     "EV2.retrospective.doorway_passage.laser_min_range_all_directions_m",
+     "EV2.retrospective.doorway_passage.laser_min_spread_m"
+    ],
+    "observer_contract": {
+     "id": "waffle_clearance_qoe_v1",
+     "version": "1.0.0",
+     "sha256": "df5b6e50162ffa5b36ebe0da0e9147c414b7878dc663d60447cc64aa9bf497c0"
+    },
+    "grounding": "RETROSPECTIVELY_GROUNDED",
+    "observer_timestamp": "2026-10-13T09:04:29.138819+00:00",
+    "observer_contract_version": "1.0.0"
+   },
+   {
+    "id": "FQ4",
+    "event": "EV2",
+    "point": "cutoff_1_5m",
+    "symbol": "clearance_quality",
+    "value": "MARGINAL",
+    "uncertainty_m": 0.052,
+    "epistemic_status": "DERIVED",
+    "validity": "VALID",
+    "envelope_status": "IN_ENVELOPE",
+    "inputs": [
+     "EV2.retrospective.cutoff_1_5m.laser_min_range_all_directions_m",
+     "EV2.retrospective.cutoff_1_5m.laser_min_spread_m"
+    ],
+    "observer_contract": {
+     "id": "waffle_clearance_qoe_v1",
+     "version": "1.0.0",
+     "sha256": "df5b6e50162ffa5b36ebe0da0e9147c414b7878dc663d60447cc64aa9bf497c0"
+    },
+    "grounding": "RETROSPECTIVELY_GROUNDED",
+    "observer_timestamp": "2026-10-13T09:04:29.138819+00:00",
+    "observer_contract_version": "1.0.0"
+   }
+  ],
+  "grounding": "RETROSPECTIVELY_GROUNDED"
+ },
+ "change_from_v0.2": "Labels only (Renxi, 13 Oct 2026, practicality review §3): each formation QoE observation is marked RETROSPECTIVELY_GROUNDED with the later observer timestamp and contract version. No evidence value changed."
+}

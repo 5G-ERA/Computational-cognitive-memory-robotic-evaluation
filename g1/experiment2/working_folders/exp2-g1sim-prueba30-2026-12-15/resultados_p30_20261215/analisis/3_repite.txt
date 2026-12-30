@@ -1,0 +1,5 @@
+repite.py · /Users/adrianlendinezibanez/Documents/_agentes/exp2-g1sim-prueba30-2026-12-15/resultados_p30_20261215/analisis/salidas_ronda3/ensayos.jsonl
+  liberación 7f94d43390b5ea87… · calibración 44daa6adcfa1f886… · comun {'carpeta': '/Users/adrianlendinezibanez/Documents/_agentes/exp2-g1sim-prueba30-2026-12-15/despliegue_p30/comun', 'base': 'comun.base.calcula_base', 'puerta': 'comun.puerta.puerta_con_detalle'} · mapa sin PIL (lee_png_gris de eventos_ronda3.py)
+  acciones_rehechas 109 · atribuibles 1 · bases_rehechas 58 · comparaciones 1614 · decisiones_B1 30 · decisiones_C2 51 · decisiones_C3 58 · ensayos 91 · ensayos_B1 30 · ensayos_C2 30 · ensayos_C3 31 · ensayos_cortados 1 · filas_i4_saltadas 0 · marcas 91 · mensajes_rehechos 109 · parejas 90 · parejas_esperadas 90 · parejas_primero 89 · parejas_repeticion 1 · peticiones_comprobadas 109 · peticiones_sin_fila_de_ensayos_cortados 0 · puertas_repasadas 58 · respuestas_comprobadas 109
+comprobado: --relevo sí · --condiciones sí · ensayos dab4f90752a8ba508a11909a42b5ae1b593d2d4955fce1fcf6f3656fbdac8db0
+0 diferencias

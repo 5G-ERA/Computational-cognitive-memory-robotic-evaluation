@@ -1,0 +1,14 @@
+Release in force (its structured fields, as canonical JSON):
+{{LIBERACION}}
+
+Calibration of class S3 in force (canonical JSON):
+{{CALIBRACION}}
+
+Variables of class S3: {{VARIABLES}}
+Data dictionary of these variables:
+{{DICCIONARIO}}
+
+Basis for this decision, computed by code (decision point {{FRONTERA}}; 0 is the start of the trial, 1 and 2 follow a move; canonical JSON):
+{{BASE}}
+
+Return one JSON object in the format specified.

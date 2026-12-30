@@ -1,0 +1,299 @@
+{
+ "eventos_sha256": "dbc426844b96927d17919984c5c0c6911d6a6edc1816fe291e7315573a2d4051",
+ "plan_sha256": "fdf8cd7efbc10f314981de5355c548504f0937621742ada3cd89ab793c4ee962",
+ "semilla": 3100230702,
+ "bootstrap": 10000,
+ "cortes_velocidad_terciles": [
+  0.0533,
+  0.099
+ ],
+ "sentidos": [
+  "AB",
+  "BA"
+ ],
+ "luces": [
+  "adequate",
+  "inadequate"
+ ],
+ "primaria": {
+  "N": 136,
+  "exitos": 38,
+  "por_luz": {
+   "adequate": {
+    "N": 89,
+    "exitos": 20
+   },
+   "inadequate": {
+    "N": 47,
+    "exitos": 18
+   }
+  },
+  "v1": {
+   "Q": 0.7353,
+   "IC95_bootstrap": [
+    0.6912,
+    0.8162
+   ],
+   "clases": 14,
+   "clases_n_menor_5": 4,
+   "eventos_en_clases_n_menor_5": 8,
+   "tam_mediana": 10.0,
+   "tam_max": 20,
+   "conflictos_C": 362,
+   "celdas_en_conflicto": 10
+  },
+  "v2": {
+   "Q": 0.8824,
+   "IC95_bootstrap": [
+    0.875,
+    0.9632
+   ],
+   "clases": 72,
+   "clases_n_menor_5": 68,
+   "eventos_en_clases_n_menor_5": 103,
+   "tam_mediana": 1.0,
+   "tam_max": 14,
+   "conflictos_C": 37,
+   "celdas_en_conflicto": 15
+  },
+  "v3": {
+   "Q": 0.9044,
+   "IC95_bootstrap": [
+    0.9044,
+    0.9706
+   ],
+   "clases": 82,
+   "clases_n_menor_5": 79,
+   "eventos_en_clases_n_menor_5": 115,
+   "tam_mediana": 1.0,
+   "tam_max": 9,
+   "conflictos_C": 24,
+   "celdas_en_conflicto": 13
+  }
+ },
+ "sensibilidad_detector": {
+  "N": 136,
+  "exitos": 108,
+  "por_luz": {
+   "adequate": {
+    "N": 89,
+    "exitos": 74
+   },
+   "inadequate": {
+    "N": 47,
+    "exitos": 34
+   }
+  },
+  "v1": {
+   "Q": 0.8971,
+   "IC95_bootstrap": [
+    0.8456,
+    0.9485
+   ],
+   "clases": 14,
+   "clases_n_menor_5": 4,
+   "eventos_en_clases_n_menor_5": 8,
+   "tam_mediana": 10.0,
+   "tam_max": 20,
+   "conflictos_C": 155,
+   "celdas_en_conflicto": 8
+  },
+  "v2": {
+   "Q": 0.9485,
+   "IC95_bootstrap": [
+    0.9338,
+    0.9926
+   ],
+   "clases": 72,
+   "clases_n_menor_5": 68,
+   "eventos_en_clases_n_menor_5": 103,
+   "tam_mediana": 1.0,
+   "tam_max": 14,
+   "conflictos_C": 17,
+   "celdas_en_conflicto": 7
+  },
+  "v3": {
+   "Q": 0.9559,
+   "IC95_bootstrap": [
+    0.9485,
+    0.9926
+   ],
+   "clases": 82,
+   "clases_n_menor_5": 79,
+   "eventos_en_clases_n_menor_5": 115,
+   "tam_mediana": 1.0,
+   "tam_max": 9,
+   "conflictos_C": 10,
+   "celdas_en_conflicto": 6
+  }
+ },
+ "a_posteriori_solo_A_a_B": {
+  "N_sentido_A_a_B": 80,
+  "N": 80,
+  "exitos": 17,
+  "por_luz": {
+   "adequate": {
+    "N": 54,
+    "exitos": 9
+   },
+   "inadequate": {
+    "N": 26,
+    "exitos": 8
+   }
+  },
+  "v1": {
+   "Q": 0.7875,
+   "IC95_bootstrap": [
+    0.7375,
+    0.8875
+   ],
+   "clases": 13,
+   "clases_n_menor_5": 7,
+   "eventos_en_clases_n_menor_5": 16,
+   "tam_mediana": 4.0,
+   "tam_max": 14,
+   "conflictos_C": 118,
+   "celdas_en_conflicto": 7
+  },
+  "v2": {
+   "Q": 0.8625,
+   "IC95_bootstrap": [
+    0.8375,
+    0.95
+   ],
+   "clases": 36,
+   "clases_n_menor_5": 32,
+   "eventos_en_clases_n_menor_5": 50,
+   "tam_mediana": 1.0,
+   "tam_max": 11,
+   "conflictos_C": 31,
+   "celdas_en_conflicto": 10
+  },
+  "v3": {
+   "Q": 0.8875,
+   "IC95_bootstrap": [
+    0.875,
+    0.975
+   ],
+   "clases": 44,
+   "clases_n_menor_5": 41,
+   "eventos_en_clases_n_menor_5": 62,
+   "tam_mediana": 1.0,
+   "tam_max": 7,
+   "conflictos_C": 19,
+   "celdas_en_conflicto": 9
+  }
+ },
+ "a_posteriori_con_juicio_humano": {
+  "N": 90,
+  "exitos": 8,
+  "por_luz": {
+   "adequate": {
+    "N": 68,
+    "exitos": 5
+   },
+   "inadequate": {
+    "N": 22,
+    "exitos": 3
+   }
+  },
+  "v1": {
+   "Q": 0.9111,
+   "IC95_bootstrap": [
+    0.8556,
+    0.9667
+   ],
+   "clases": 14,
+   "clases_n_menor_5": 6,
+   "eventos_en_clases_n_menor_5": 12,
+   "tam_mediana": 5.0,
+   "tam_max": 16,
+   "conflictos_C": 76,
+   "celdas_en_conflicto": 6
+  },
+  "v2": {
+   "Q": 0.9889,
+   "IC95_bootstrap": [
+    0.9778,
+    1.0
+   ],
+   "clases": 59,
+   "clases_n_menor_5": 57,
+   "eventos_en_clases_n_menor_5": 79,
+   "tam_mediana": 1.0,
+   "tam_max": 6,
+   "conflictos_C": 1,
+   "celdas_en_conflicto": 1
+  },
+  "v3": {
+   "Q": 0.9889,
+   "IC95_bootstrap": [
+    0.9778,
+    1.0
+   ],
+   "clases": 65,
+   "clases_n_menor_5": 64,
+   "eventos_en_clases_n_menor_5": 84,
+   "tam_mediana": 1.0,
+   "tam_max": 6,
+   "conflictos_C": 1,
+   "celdas_en_conflicto": 1
+  }
+ },
+ "a_posteriori_lecturas_completas": {
+  "N": 122,
+  "exitos": 38,
+  "por_luz": {
+   "adequate": {
+    "N": 84,
+    "exitos": 20
+   },
+   "inadequate": {
+    "N": 38,
+    "exitos": 18
+   }
+  },
+  "v1": {
+   "Q": 0.7049,
+   "IC95_bootstrap": [
+    0.6639,
+    0.7951
+   ],
+   "clases": 13,
+   "clases_n_menor_5": 4,
+   "eventos_en_clases_n_menor_5": 8,
+   "tam_mediana": 8.0,
+   "tam_max": 20,
+   "conflictos_C": 362,
+   "celdas_en_conflicto": 10
+  },
+  "v2": {
+   "Q": 0.8689,
+   "IC95_bootstrap": [
+    0.8607,
+    0.9508
+   ],
+   "clases": 71,
+   "clases_n_menor_5": 68,
+   "eventos_en_clases_n_menor_5": 103,
+   "tam_mediana": 1.0,
+   "tam_max": 7,
+   "conflictos_C": 37,
+   "celdas_en_conflicto": 15
+  },
+  "v3": {
+   "Q": 0.8934,
+   "IC95_bootstrap": [
+    0.8934,
+    0.9672
+   ],
+   "clases": 80,
+   "clases_n_menor_5": 79,
+   "eventos_en_clases_n_menor_5": 115,
+   "tam_mediana": 1.0,
+   "tam_max": 7,
+   "conflictos_C": 24,
+   "celdas_en_conflicto": 13
+  }
+ }
+}

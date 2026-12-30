@@ -1,0 +1,115 @@
+{
+ "api": "chat_completions",
+ "url": "https://bedrock-mantle.us-east-1.api.aws/v1/chat/completions",
+ "modelo": "moonshotai.kimi-k2.5",
+ "cabecera_clave": "bearer",
+ "variable_clave": "AWS_BEARER_TOKEN_BEDROCK",
+ "campo_limite_tokens": "max_completion_tokens",
+ "http_sin_tls_autorizado": false,
+ "url_propiedades": "NO_OBSERVABLE",
+ "propiedades_esperadas": null,
+ "generico": null,
+ "decodificacion": {
+  "reasoning_effort": "high"
+ },
+ "limite_tokens": 65536,
+ "tiempo_espera_s": 1800,
+ "reintentos": 0,
+ "pausa_reintento_s": 5,
+ "estados_http_reintentables": [],
+ "extraccion": null,
+ "marca_prueba": null,
+ "_proveedor": "Amazon Bedrock",
+ "_llm_semilla": false,
+ "_url_plantilla": "https://bedrock-runtime.{region}.amazonaws.com/openai/v1/chat/completions",
+ "_que": "PLANTILLA (25-nov-2026) para C2 y C3 por Amazon Bedrock, decisión de Adrián del 25-nov («luna por ejemplo»). modelo y url van a null A PROPÓSITO: el id del modelo en Bedrock no está comprobado y no tiene valor por defecto; el arnés se niega con la puerta PH-20 pendiente mientras falten. Se rellena con `corre_llm.py config-bedrock --modelo ID --region REGION --salida CFG.json` y luego se ancla su sha256. Sin comprobar [H]: que el punto OpenAI-compatible de bedrock-runtime sirva ese modelo, que acepte top_p y max_tokens con estos nombres, el límite de salida del modelo (32768 es nuestro), y la clave de API de Bedrock en AWS_BEARER_TOKEN_BEDROCK. Sin semilla (_llm_semilla false): no consta que el punto la acepte, y así las cinco peticiones son idénticas (§9.4 «same sampling settings»). Cada llamada o sonda la autoriza Adrián en el momento.",
+ "_cond": "C2 y C3 (la misma configuración; cada condición en su proceso y su carpeta)",
+ "_que_mantle": "C2 y C3 del Experimento 2 con Kimi K2.5 (Moonshot AI) en Amazon Bedrock, por el punto bedrock-mantle de us-east-1 (id «moonshotai.kimi-k2.5», alias kimi-k2.5). GPT-5.6 Terra no está disponible para esta cuenta (28-nov-2026: HTTP 400 por bedrock-runtime a las 17:06 y HTTP 401 por mantle a las 19:08); con el sí de Adrián de las 19:33 («la 4, en el pasado a funcionado perfectamente.») se probó la disponibilidad de otros modelos de la cuenta por mantle. Los mismos ajustes que la corrida local de gpt-oss-120b (26-nov: razonamiento «high», 65 536 de salida, temperatura 1, top_p 1) hasta donde el punto los acepte, y eso no se sabe hasta la sonda [H]: por eso hay una configuración por variante. Sin semilla. Sin versión fijable salvo la que lleve el propio id. Se ancla por su sha256 antes de la primera llamada.",
+ "_punto_mantle": "«_url_plantilla» es la de la plantilla de corre_llm.py config-bedrock (bedrock-runtime) y NO es la url de esta configuración: la url es la del punto bedrock-mantle. El precio de este modelo por este punto NO está comprobado.",
+ "_variante": {
+  "nombre": "sin_temperature_top_p",
+  "nivel": "intermedio (el pleno sin lo que rechace el punto)",
+  "campos_quitados_del_pleno": [
+   "temperature",
+   "top_p"
+  ],
+  "pleno": {
+   "temperature": 1.0,
+   "top_p": 1.0,
+   "reasoning_effort": "high"
+  },
+  "que": "el nivel pleno sin temperature, top_p (para quitar sólo lo que el punto rechace); lo que no se envía queda en el valor por defecto del servidor, que no se conoce [H]",
+  "cuando_se_usa": "sólo si la sonda de otra variante da un HTTP 400 por un parámetro, que_quitar.py dice ésta y Adrián da otro sí"
+ },
+ "_modelo_devuelto_declarado": null,
+ "_ajustes_mantle": {
+  "plantilla": {
+   "ruta": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-25_fases_4_a_13/llm/config/config_bedrock_PLANTILLA.json",
+   "sha256": "ab8bbef0d97e457805f8ddeb5513969919b2105ac51cad9674c511b5b64763ad"
+  },
+  "base": "config_mantle_kimi-k2.5_base.json: lo que escribe `corre_llm.py config-bedrock --modelo moonshotai.kimi-k2.5 --region us-east-1`. Esta configuración es esa base (sin su hora) con los cambios de abajo",
+  "cambios": [
+   {
+    "campo": "url",
+    "plantilla": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1/chat/completions",
+    "ahora": "https://bedrock-mantle.us-east-1.api.aws/v1/chat/completions",
+    "motivo": "el punto bedrock-mantle, el de las sondas de disponibilidad del 28-nov a las 19:33 (HTTP 200). corre_llm.py config-bedrock sólo escribe la url de bedrock-runtime: se cambia aquí, sin tocar ese programa. El arnés no restringe el host en modo real: sólo exige https [C]"
+   },
+   {
+    "campo": "campo_limite_tokens",
+    "plantilla": "max_tokens",
+    "ahora": "max_completion_tokens",
+    "motivo": "el campo que llevaron las sondas de disponibilidad (HTTP 200) [C: sonda_modelos.py]"
+   },
+   {
+    "campo": "limite_tokens",
+    "plantilla": 32768,
+    "ahora": 65536,
+    "motivo": "65 536 es el de la corrida local de gpt-oss (26-nov). Que este modelo lo admita por mantle es [H] hasta la sonda: las de disponibilidad pidieron 512"
+   },
+   {
+    "campo": "decodificacion",
+    "plantilla": {
+     "temperature": 1.0,
+     "top_p": 1.0
+    },
+    "ahora": {
+     "reasoning_effort": "high"
+    },
+    "motivo": "variante «sin_temperature_top_p»: 65536 de salida, razonamiento high, sin enviar temperature, top_p, sin semilla. Qué acepta el punto para este modelo no se sabe [H]: la sonda prueba el pleno y, si da HTTP 400 por un parámetro, se quita sólo ése"
+   },
+   {
+    "campo": "reintentos",
+    "plantilla": 1,
+    "ahora": 0,
+    "motivo": "con_bedrock.sh reserva por llamada; con 1 reintento de transporte una llamada podía hacer 2 peticiones HTTP con una sola reserva. Con 0, una llamada = una petición; un TIMEOUT o un error de conexión deja la llamada sin texto → la escalera pide REPETIR_TANDA_TRANSPORTE (hoja §1.T) y la repetición va con su propio sí y su propia reserva"
+   }
+  ],
+  "sin_cambiar": "sin semilla (_llm_semilla false); tiempo_espera_s 1800; pausa_reintento_s 5 (sin efecto con 0 reintentos); sin estados HTTP reintentables; url_propiedades NO_OBSERVABLE; cabecera bearer con AWS_BEARER_TOKEN_BEDROCK (la clave de con_bedrock.sh)",
+  "hipotesis_hasta_la_sonda": [
+   "que el punto acepte los campos que envía esta variante (max_completion_tokens 65536, reasoning_effort high)",
+   "que los honre: en el Exp. 1 (ago-2026, por bedrock-runtime) temperature, top_p y seed se aceptaban y NO se respetaban en ningún modelo [R: ficha «Brazos Bedrock» del vault]",
+   "qué devuelve como «model»: la sonda exige el id configurado letra a letra (o un valor declarado aquí)",
+   "si devuelve el razonamiento, y dónde (un campo aparte se separa; marcas dentro del contenido que no sean las admitidas dejan la respuesta inválida)",
+   "cuánto tarda con 65 536 de salida (el plazo es de 1800 s por llamada, sin reintento)",
+   "el precio por este punto: no está comprobado (tope.json reserva con el de Terra del Exp. 1 + 25 %)"
+  ],
+  "sonda_de_disponibilidad_del_28_nov": {
+   "cuando": "2026-11-28 19:33:48 CET",
+   "http": 200,
+   "modelo_devuelto": "moonshotai.kimi-k2.5",
+   "finish_reason": "stop",
+   "uso": {
+    "completion_tokens": 10,
+    "prompt_tokens": 44,
+    "total_tokens": 54
+   },
+   "segundos": 0.9,
+   "forma_del_texto": "el JSON dentro de un bloque cercado (```json … ```)",
+   "cuerpo_enviado": "model, messages (los de la sonda) y max_completion_tokens 512; ningún otro parámetro [C: sonda_modelos.py]",
+   "fuente": "/Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_terra/real/sondas_modelos/resultado_1.json",
+   "sha256": "d6e2e160b6c4378b02cdfcdc6095b88e986b0b0ee0cdcd794621f9e270fa5fde",
+   "quien": "la lanzó el agente principal con el sí de Adrián de las 19:33, fuera del arnés [R]"
+  }
+ }
+}

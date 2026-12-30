@@ -1,0 +1,87 @@
+PRUEBAS de los paquetes de eventos de la ronda 3 · 2026-12-03 13:37:52 CET
+guion: /Users/adrianlendinezibanez/Documents/_agentes/exp2-g1-ronda3-2026-12-03/eventos/eventos_ronda3.py (sha256 cce1b8a5131d3668ef11cfc71bfe99e8fe4d80ce23a0cc7e300d4786df2761a7)
+python: /Users/adrianlendinezibanez/Documents/_agentes/summit-sim-c123-2026-10-03/sesion_2026-11-25_fases_4_a_13/c25/.venv/bin/python3 3.11.15 · numpy 1.26.4
+tolerancias fijadas antes de correr: regresión S3 ±0.0001 m · informativa D2-A ±0.0005 m · corte de láser en la pose ±0.01 m y ±1°
+
+[PASA] huella de vista_D2-A.jsonl
+        3ad4e5cb7edc388d61ed5b6c20b78ca70c68ffe5c07408cd7a1b64946246dab9 (documentada 3ad4e5cb…)
+[PASA] huella de calibracion_g1_vista_20.jsonl
+        9d759d1bc4896fe40ed793f4923608c5829f9ffdbdbd1aa96bebd7242daa6c9f (documentada 9d759d1b…)
+[PASA] huella de marco_gemelo.json
+        4f250811690040d4a1c82ed76e8d8f69cdaaaf2e40d557ea6ce22f99c2872e89 (documentada 4f250811…)
+[PASA] huella de g1_goto.py
+        cf0e3051ce28cad6fb226743118cfd1d9e8399af6143eb2d6807e7dbd198389e (documentada cf0e3051…)
+[PASA] g1_goto.py copiado = commit d880bab de la pila
+        PROCEDENCIA.txt l.1
+[PASA] huellas: Summit (fondo, ancho) y G1 (fondo, ancho)
+        Summit (0.722, 0.613) (rt/geometria HL, HW × 2) · G1 (0.3, 0.44) (paquete_calibracion.CUERPO)
+[PASA] mapa de Nav2 del Summit leído sin PIL
+        4274 celdas ocupadas · resolución 0.05 m
+[PASA] S1 · registros crudos de D2-A
+        318 filas (se esperan 318)
+[PASA] S1 · todos de la partición D2-A y ninguno excluido
+        0 fuera
+[PASA] S1 · emparejamiento crudo ↔ vista por las 11 entradas, 1 a 1
+        claves únicas en la vista: True · sin pareja: 0 · ids usados: 318 de 318
+[PASA] S1 · reproduce campo a campo los 14 campos de la vista de hoy (comparten los 14)
+        diferencias por campo: {'id': 0, 'est_d': 0, 'est_l': 0, 'est_theta': 0, 'cov_xx': 0, 'cov_xy': 0, 'cov_yy': 0, 'cov_yawyaw': 0, 'left_clearance': 0, 'right_clearance': 0, 'approach_velocity': 0, 'angular_velocity': 0, 'success_label': 0, 'failure_category': 0} (el id sale del emparejamiento: su igualdad es por construcción)
+[PASA] S1 · laser_min_m presente en los 318
+        mín 0.450 · mediana 0.681 · máx 0.821 m · eventos con rayos inf: 20 (rayos: 107), con el rango válido más corto junto a ellos entre 0.451 y 0.539 m
+[PASA] S1 · (informativa) rt/geometria.lados con la huella del Summit en (d, l, θ) redondeados reproduce las holguras de D2-A ±0.0005 m
+        máx |Δ| 0.0000 m · fuera de tolerancia 0 de 318 · mediana 0.0000 m
+[PASA] S3 · 20 eventos y los mismos ids que la vista de 20
+        20 eventos · ids de la vista: 20
+[PASA] S3 · reproduce la vista de 20 campo a campo salvo las holguras (12 campos)
+        diferencias por campo: {'id': 0, 'est_d': 0, 'est_l': 0, 'est_theta': 0, 'cov_xx': 0, 'cov_xy': 0, 'cov_yy': 0, 'cov_yawyaw': 0, 'approach_velocity': 0, 'angular_velocity': 0, 'success_label': 0, 'failure_category': 0}
+[PASA] S3 · REGRESIÓN: con la huella del Summit, el cálculo reproduce las holguras de la vista de 20 ±0.0001 m
+        20 eventos × 2 lados · máx |Δ| 0.0000 m
+[PASA] S3 · 8 éxitos seguros y 12 fallos
+        éxitos 8 · fallos 12 · categorías {6: 2, 7: 9, 8: 1}
+[PASA] S3 · velocidad 0 en el estado de la decisión (el robot parte parado)
+        estados con v ≠ 0: 0 · primera muestra del registro con spd ≠ 0: 0
+[PASA] S3 · ¿hay láser en el instante de decisión? (si no, laser_min_m = null)
+        primer corte del registro a t = 0.52–0.75 s; cortes en la pose de decisión (±0.01 m y ±1°): 0 de 20; distancia al corte 0.000–0.120 m, giro 0.0–14.0° → null en los 20
+[PASA] S3 · la primera muestra del registro está en la pose de decisión (para leer ahí la holgura de la pila)
+        distancia máx 0.0006 m · giro máx 0.05° · t 0.01–0.02 s
+[PASA] las constantes de la huella del runtime quedan como estaban
+        HL, HW, ESQ_LOC
+[PASA] TB · 2 eventos; EV1 éxito; EV2 fallo atribuible (P4)
+        EV1: éxito True, atribuible None, láser 0.747 m, v 0.1902 m/s; EV2: éxito False, atribuible 'tiempo de navegación junto a la meta, sin contacto ni intervención', láser 0.436 m, v 0.2087 m/s
+[PASA] ids únicos en cada paquete y entre los tres
+        340 ids, 340 distintos
+[PASA] formato común en las 340 líneas; todo null lleva su motivo (salvo categoría y atribuible de un éxito, y atribuible null = no atribuible)
+        0 faltas
+
+S3 · holguras: huella del Summit (regresión) / huella del G1 (paquete) / la pila (primera muestra) · m
+   id                cond  éxito cat  | Summit izq  der  | G1 izq   der   | pila clearL clearR | G1−Summit izq  der
+   5d4c9f583dadeac3  K01  False 7    | 0.3123   0.3122   | 0.4980   0.5232   | 0.74    1.01    | +0.1857  +0.2110
+   2c59582ebdefe4ab  K02  False 7    | 0.3950   0.1835   | 0.6202   0.4102   | 0.92    0.63    | +0.2252  +0.2267
+   fbad3cf8b3c9caf7  K03  True  -    | 0.4146   0.3626   | 0.5597   0.5846   | 0.74    0.84    | +0.1451  +0.2220
+   3c217b24d17f4899  K04  True  -    | 0.3678   0.4102   | 0.5525   0.6348   | 0.79    1.17    | +0.1847  +0.2246
+   c9c6c901b7e231bf  K05  False 6    | 0.3176   0.4824   | 0.4461   0.6968   | 0.72    1.23    | +0.1285  +0.2144
+   c56ea48280b45569  K06  False 7    | 0.2698   0.0335   | 0.4977   0.2603   | 0.76    0.83    | +0.2279  +0.2268
+   0abd17456d62d085  K07  False 7    | 0.2114   0.3057   | 0.4394   0.5033   | 0.65    0.79    | +0.2280  +0.1976
+   c1d2af865d7db9f0  K08  False 7    | 0.1778   0.1790   | 0.3556   0.3900   | 0.63    0.97    | +0.1778  +0.2110
+   4b6f6cb89c4f1ece  K09  True  -    | 0.1242   0.1346   | 0.3417   0.3621   | 0.60    0.63    | +0.2175  +0.2275
+   3f7955ea4cc9176d  K10  True  -    | 0.2077   0.3563   | 0.4143   0.5695   | 0.67    1.15    | +0.2066  +0.2132
+   8290e5e0342860e6  K11  True  -    | 0.4886   0.3232   | 0.6797   0.5436   | 0.86    0.79    | +0.1911  +0.2204
+   6c6201c5d7eeb4e8  K12  False 7    | 0.1956   0.1557   | 0.3826   0.3667   | 0.61    0.93    | +0.1870  +0.2110
+   eee0e65e5cbe3904  K13  True  -    | 0.3176   0.4188   | 0.4461   0.6345   | 0.71    0.91    | +0.1285  +0.2157
+   1d3d407a69447182  K14  True  -    | 0.3738   0.4288   | 0.5426   0.6477   | 0.79    1.17    | +0.1688  +0.2189
+   fbdb3f7614c9e651  K15  False 7    | 0.3777   0.4784   | 0.5197   0.6894   | 0.79    1.17    | +0.1420  +0.2110
+   6e8e2f365d3fd61a  K16  False 8    | 0.5471   0.2591   | 0.7597   0.4853   | 0.94    0.99    | +0.2126  +0.2262
+   f1c899c5270d00c6  K17  False 7    | 0.2335   0.2704   | 0.4547   0.4885   | 0.69    0.76    | +0.2212  +0.2181
+   2b49b070ff571f05  K18  True  -    | 0.2256   0.3274   | 0.4424   0.5418   | 0.69    1.11    | +0.2168  +0.2144
+   5902eeec4239b1cc  K19  False 6    | 0.4031   0.3660   | 0.5661   0.5928   | 0.74    0.84    | +0.1630  +0.2268
+   b09d407c25b6ac03  K20  False 7    | 0.2452   0.2883   | 0.4730   0.4790   | 0.69    0.76    | +0.2278  +0.1907
+   G1 − Summit: izq +0.1285…+0.2280 (mediana +0.1890) · der +0.1907…+0.2275 (mediana +0.2169)
+   pila − G1:   izq +0.174…+0.300 (mediana +0.245) · der +0.220…+0.580 (mediana +0.484)
+   No son la misma magnitud: la nuestra es borde de la caja del cuerpo → celda ocupada del mapa del Summit, a cada
+   lado del eje; la de la pila es centro del robot → centro de la celda de 0,2 m más cercana en un cono de ±25° a ±60°,
+   sobre su propio mapa de obstáculos. No se elige aquí (pregunta en LEEME_EVENTOS.md).
+
+[PASA] relectura: los tres ficheros escritos se leen igual que lo construido
+[PASA] los tres paquetes, en sólo lectura y fijados por huella en MANIFIESTO_EVENTOS.txt:
+        fd5bdfd336b3cd8ae1fafe2a5f6a61bfc60f4871889eaff39e1a98b6c8b0305b  eventos_S1.jsonl  (318 líneas)
+        42788c6d12a22c7fbde9bb15c66a2ee760a1c1e7171197ec95572ed56a8650e7  eventos_S3.jsonl  (20 líneas)
+        55a53deb9e989072af007e51137b071f3c4a5f77163dc7239e154ff9e845990c  eventos_TB.jsonl  (2 líneas)

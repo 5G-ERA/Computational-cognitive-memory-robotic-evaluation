@@ -1,0 +1,14 @@
+Terms (fixed)
+- Reading: a value that a body observes in its own terms, such as its pose relative to the doorway or a laser range. Readings differ by body and mode, and they are never part of the release.
+- Channel: a grounded value that a body's own instruments provide, such as its speed, its clearance on each side or its localisation covariance.
+- Meta-parameter: a distinction that matters for crossing the doorway, the same fact on every body. Its domain is {yes, no, na}; "na" means that its value is not available or not valid in the current state.
+- Role: a persistent identity through which earlier cognition takes part again. A role has an applicability rule over meta-parameters ("aplicable_si"), an optional completion rule over meta-parameters ("completo_si"), "precede" relations with other roles, and authority envelopes, which say which participant may take part in the role and in which mode.
+- Release: the meta-parameters, roles, rules, relations and envelopes. It is shared by every class, and it holds no reading, no channel and no number of any body.
+- Class: one body in one mode. Each class has its own calibration, learnt from the labelled events of that class. In it, "c" maps the class's readings and channel values to a value of every meta-parameter of the release, "validez" says where the calibration is valid, and "A" attaches the authority of the class. Which readings ground a meta-parameter, and with which numbers, differs by body and lives only in the calibration.
+
+How a release and a calibration are used (fixed; you cannot change it)
+At every decision point of a trial, code that has no access to any model:
+1. gives each meta-parameter z its value: "na" if the current state is outside "validez"; otherwise "yes" if c[z].yes_si holds; otherwise "no" if c[z].no_si is null or holds; otherwise "na". A condition that needs a variable which the state lacks cannot be evaluated, and the value is then "na" (every value, if it is "validez");
+2. gives each role its state: "unresolved" if its "aplicable_si" names a meta-parameter whose value is "na"; otherwise "inapplicable" if a role that precedes it (a "precede" relation in which it is "despues") has a "completo_si" that does not hold; otherwise "applicable" or "inapplicable", as its "aplicable_si" says. A rule that names a meta-parameter whose value is "na" does not hold;
+3. lists the candidates: each participant and mode of "A" whose role is applicable.
+Then one candidate is selected, or none, and code checks the selection (the gate).

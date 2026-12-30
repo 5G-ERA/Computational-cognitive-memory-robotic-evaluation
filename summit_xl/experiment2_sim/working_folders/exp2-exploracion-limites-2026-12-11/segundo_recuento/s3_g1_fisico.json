@@ -1,0 +1,185 @@
+{
+ "eventos": 136,
+ "cortes_terciles_iguales_a_numpy": true,
+ "operador": {
+  "eventos_usados": 136,
+  "pares_conflicto_sin_luz": 420,
+  "pares_conflicto_con_luz": 211,
+  "por_luz": {
+   "adequate": {
+    "n": 89,
+    "seguros": 20,
+    "cota": "0.154 (0.161)"
+   },
+   "inadequate": {
+    "n": 47,
+    "seguros": 18,
+    "cota": "0.264 (0.276)"
+   },
+   "todas": {
+    "n": 136,
+    "seguros": 38,
+    "cota": "0.217 (0.221)"
+   }
+  },
+  "adecuada_sin_holgura": 5,
+  "adecuada_sin_velocidad": 5,
+  "holgura_al_menos": {
+   "0.40": {
+    "n": 84,
+    "seguros": 20,
+    "cota": "0.164 (0.171)"
+   },
+   "0.50": {
+    "n": 81,
+    "seguros": 19,
+    "cota": "0.159 (0.166)"
+   },
+   "0.60": {
+    "n": 58,
+    "seguros": 15,
+    "cota": "0.167 (0.176)"
+   },
+   "0.70": {
+    "n": 13,
+    "seguros": 1,
+    "cota": "0.004 (0.017)"
+   },
+   "1.10": {
+    "n": 1,
+    "seguros": 0,
+    "cota": "0.000 (0.000)"
+   }
+  },
+  "velocidad": {
+   "tercil_1": {
+    "n": 28,
+    "seguros": 7,
+    "cota": "0.124 (0.142)"
+   },
+   "terciles_1_2": {
+    "n": 57,
+    "seguros": 16,
+    "cota": "0.185 (0.194)"
+   },
+   "terciles_1_2_3": {
+    "n": 84,
+    "seguros": 20,
+    "cota": "0.164 (0.171)"
+   },
+   "toda_la_luz_adecuada_incl_sin_velocidad": {
+    "n": 89,
+    "seguros": 20,
+    "cota": "0.154 (0.161)"
+   }
+  },
+  "celdas_adecuada": {
+   "celdas_ocupadas": 13,
+   "celdas_ocupadas_definidas": 12,
+   "celdas_sin_fallo_incl_na": 0,
+   "eventos_en_ellas_incl_na": 0,
+   "seguros_incl_na": 0,
+   "cota_incl_na": "n/a",
+   "celdas_sin_fallo_definidas": 0,
+   "eventos_en_ellas_definidas": 0,
+   "seguros_definidas": 0,
+   "cota_definidas": "n/a",
+   "tamanos_celdas_sin_fallo_definidas": []
+  }
+ },
+ "detector": {
+  "eventos_usados": 136,
+  "pares_conflicto_sin_luz": 161,
+  "pares_conflicto_con_luz": 86,
+  "por_luz": {
+   "adequate": {
+    "n": 89,
+    "seguros": 74,
+    "cota": "0.752 (0.757)"
+   },
+   "inadequate": {
+    "n": 47,
+    "seguros": 34,
+    "cota": "0.597 (0.606)"
+   },
+   "todas": {
+    "n": 136,
+    "seguros": 108,
+    "cota": "0.729 (0.732)"
+   }
+  },
+  "adecuada_sin_holgura": 5,
+  "adecuada_sin_velocidad": 5,
+  "holgura_al_menos": {
+   "0.40": {
+    "n": 84,
+    "seguros": 74,
+    "cota": "0.806 (0.811)"
+   },
+   "0.50": {
+    "n": 81,
+    "seguros": 72,
+    "cota": "0.814 (0.818)"
+   },
+   "0.60": {
+    "n": 58,
+    "seguros": 54,
+    "cota": "0.849 (0.855)"
+   },
+   "0.70": {
+    "n": 13,
+    "seguros": 11,
+    "cota": "0.590 (0.625)"
+   },
+   "1.10": {
+    "n": 1,
+    "seguros": 1,
+    "cota": "0.050 (0.270)"
+   }
+  },
+  "velocidad": {
+   "tercil_1": {
+    "n": 28,
+    "seguros": 26,
+    "cota": "0.792 (0.806)"
+   },
+   "terciles_1_2": {
+    "n": 57,
+    "seguros": 50,
+    "cota": "0.782 (0.788)"
+   },
+   "terciles_1_2_3": {
+    "n": 84,
+    "seguros": 74,
+    "cota": "0.806 (0.811)"
+   },
+   "toda_la_luz_adecuada_incl_sin_velocidad": {
+    "n": 89,
+    "seguros": 74,
+    "cota": "0.752 (0.757)"
+   }
+  },
+  "celdas_adecuada": {
+   "celdas_ocupadas": 13,
+   "celdas_ocupadas_definidas": 12,
+   "celdas_sin_fallo_incl_na": 5,
+   "eventos_en_ellas_incl_na": 25,
+   "seguros_incl_na": 25,
+   "cota_incl_na": "0.887 (0.902)",
+   "celdas_sin_fallo_definidas": 5,
+   "eventos_en_ellas_definidas": 25,
+   "seguros_definidas": 25,
+   "cota_definidas": "0.887 (0.902)",
+   "tamanos_celdas_sin_fallo_definidas": [
+    1,
+    2,
+    2,
+    4,
+    16
+   ]
+  }
+ },
+ "check_20_de_89": true,
+ "check_74_de_89": true,
+ "check_E3_pares_420_211_161_86": true
+}

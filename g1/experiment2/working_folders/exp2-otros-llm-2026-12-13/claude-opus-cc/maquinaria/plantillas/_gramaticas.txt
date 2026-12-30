@@ -1,0 +1,6 @@
+Rules of the release ("aplicable_si", "completo_si"):
+{{GRAMATICA_Z}}
+
+Conditions of a calibration ("yes_si", "no_si", "validez"):
+{{GRAMATICA_LECT}}
+In a condition, <variable> is one of the variables of the class.

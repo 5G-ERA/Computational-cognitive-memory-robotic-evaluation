@@ -1,0 +1,37 @@
+You will calibrate a released memory that governs when a robot may cross a doorway, for one class of robot. You do not control the robot, you do not change its navigation, and you write no code.
+
+{{@_c3_marco.txt}}
+
+{{@_navegacion.txt}}
+
+Your task
+The release given below is fixed. Its meta-parameters, roles, rules, relations and envelopes are shared by every class and are not constituted again: you do not change them, and your answer contains no release. Learn the calibration of class S3 from the S3 events:
+1. "c": for every meta-parameter of the release, the readings and channel values of S3 under which its value is "yes" and, if you need it, those under which it is "no", so that the values explain the recorded outcomes. {{ANCLAJE}} Where a meta-parameter has no direct reading, its grounding for this body is fixed by the outcomes of the events;
+2. "validez": where the calibration is valid for this class;
+3. "A": the authority of this class, from the capabilities of its body and within the envelopes of the release.
+
+What code checks, without access to you
+- "c" has one key for every meta-parameter of the release and no other key; every condition in it is a condition over the variables of class S3; "validez" uses only channels and their reliability, never d, l or theta_deg; the calibration contains no role and changes no role or relation of the release.
+- (a), the grounding: the meta-parameters of people are grounded only from their declared channels, by thresholds in the direction of their meaning, as said above; "validez" is made of thresholds as said above; every condition can be evaluated on every S3 event; and inside "validez" every meta-parameter comes out "yes" or "no" on every S3 event, never "na".
+- (c): "A" lies within the envelopes of the release and within the capabilities of the body of S3, and never widens them.
+- A target to prepare at: for at least one role of preparing in "A", some point of the region of the target (the one in the capabilities of the body), on its grid of steps of {{PASOS}} counted from the top of each range, must be inside "validez" with the "completo_si" of that role holding there, and so must every pose around it at the margin of the gate, {{MARGEN}}. The target is a point inside the region and keeps that margin there: the poses around it may go past the edge of the region, but "completo_si" and "validez" must hold at all of them. A calibration that leaves no such target is rejected, because the robot could never prepare.
+- The agreement of the calibration with the S3 events is reported.
+- (d): after the calibration, on {{N_ENSAYOS}} new trials, the safe successes among the trials that cross must reach a rate of at least θ = {{THETA}}; and the share of trials that end without crossing although the baseline crossing from the same pose ended in a safe success must stay below ρ = {{RHO}}.
+
+This same request is answered five times, independently. The answers that pass the checks are compared by their authority "A" and by the partition of the S3 events by the values that each calibration gives, event by event. At least four of the five must have the same "A", with the partition agreeing, four of the five or more, on at least {{PORCENTAJE}} % of the events; the answer frozen is the valid one whose partition agrees most with the majority on those events. Without that agreement, five more answers are requested and at least eight of the ten must agree in the same way; otherwise there is no calibration.
+
+Output format. Answer with one JSON object and nothing else, with exactly these keys (the key names are fixed; the texts you write are in English):
+{
+ "calibracion": {
+  "clase": "S3",
+  "liberacion_sha": null,
+  "c": {"<meta-parameter>": {"yes_si": <condition>, "no_si": <condition> or null}, ...},
+  "validez": <condition>,
+  "A": [{"rol": "<role>", "participante": "navigation", "modos": ["act"]}, ...]
+ },
+ "evidencia": [{"afirmacion": "<a statement that supports a part of your answer>", "eventos": ["<event id>", ...]}, ...],
+ "limitaciones": "<the limitations of your answer or of the evidence>"
+}
+The only participant is "navigation", the robot's navigation, and the only mode is "act". "evidencia" may be an empty list; it cites S3 events by their ids in the table. "liberacion_sha" is always null: code writes it.
+
+{{@_gramaticas.txt}}

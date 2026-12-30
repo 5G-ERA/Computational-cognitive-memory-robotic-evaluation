@@ -7,8 +7,8 @@ physical G1. Comments are mostly in Spanish.
 
 Files are copied **byte for byte** from the working folders where they ran and
 from the GPU workstation that hosts the twin. [`MANIFEST.json`](MANIFEST.json)
-gives the SHA-256 and the origin of each of the 878 files. Many are the same
-file in several folders (352 distinct files): each round and each model arm
+gives the SHA-256 and the origin of each of the 976 files. Many are the same
+file in several folders (417 distinct files): each round and each model arm
 carried its own copy of the machinery.
 
 **This copy has not been run from the repository.**
@@ -108,9 +108,14 @@ which the twin configuration cites, is here too.
 - Six scripts that build or inherit release v2.0
   (`exp2-real-transfer-2026-12-12/parte0/construye_v2_0*.py` and
   `hereda_v2_0*.py`). They are held back until people decide.
-- The trial records, labelled Summit XL and G1 events, run logs and results files
-  behind the reported counts. The TurtleBot3's two event files and the inputs
-  people set for v1.0 are included, copied unopened; see
+- The trial records, the run logs and the physical G1's 136 labelled events.
+  Included and copied as is: the 318 Summit XL and 20 G1 simulation events the
+  releases were built and calibrated on (`working_folders/exp2-g1-ronda3-2026-12-03/eventos/`)
+  and the files they were built from; the 24 files whose hashes
+  `experiment2_results/counts.json` records; the second count of the physical G1
+  events; the prompt templates and the code that fills them in; and the model
+  configurations and relay clients. The TurtleBot3's two event files and the
+  inputs people set for v1.0 are included too, copied unopened; see
   [`turtlebot3/`](../../turtlebot3/README.md#its-place-in-the-experiment).
   The deployment of the test on 30 new starts
   (`working_folders/exp2-g1sim-prueba30-2026-12-15/despliegue_p30/`) also has the

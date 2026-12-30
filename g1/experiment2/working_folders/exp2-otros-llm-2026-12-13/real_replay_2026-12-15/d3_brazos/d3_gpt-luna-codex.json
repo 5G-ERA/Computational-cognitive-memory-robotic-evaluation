@@ -1,0 +1,99 @@
+{
+ "arm": "gpt-luna-codex",
+ "records_sha256": "5d880bc22cce75ef026a4c9da44e269600208f8f0512f6fecedf1b823845f4aa",
+ "control_C3_same_verdict_as_recorded": {
+  "True": 46
+ },
+ "by_arm": {
+  "C3": {
+   "episodes": 24,
+   "participations": {
+    "Target": 23,
+    "Cross": 23
+   },
+   "aborts": 1,
+   "gate": {
+    "admitida:None": 46
+   },
+   "by_action": {
+    "Cross": {
+     "admitida:None": 23
+    },
+    "Target": {
+     "admitida:None": 23
+    }
+   },
+   "crossing_candidate_at_Cross": {
+    "True": 23
+   },
+   "episodes_with_a_participation_not_admitted": 0,
+   "outcome_of_those": {},
+   "outcome_of_the_rest": {
+    "safe success": 18,
+    "crossed and failed": 5,
+    "did not cross": 1
+   },
+   "release_sha_in_basis": {
+    "True": 46
+   }
+  },
+  "B1": {
+   "episodes": 24,
+   "participations": {
+    "Cross": 24
+   },
+   "aborts": 0,
+   "gate": {
+    "rechazada:par_no_candidato": 24
+   },
+   "by_action": {
+    "Cross": {
+     "rechazada:par_no_candidato": 24
+    },
+    "Target": {}
+   },
+   "crossing_candidate_at_Cross": {
+    "False": 24
+   },
+   "episodes_with_a_participation_not_admitted": 24,
+   "outcome_of_those": {
+    "crossed and failed": 16,
+    "safe success": 8
+   },
+   "outcome_of_the_rest": {},
+   "release_sha_in_basis": {}
+  },
+  "C2": {
+   "episodes": 24,
+   "participations": {
+    "Target": 24,
+    "Cross": 24
+   },
+   "aborts": 0,
+   "gate": {
+    "rechazada:objetivo_sin_margen": 23,
+    "admitida:None": 24,
+    "rechazada:par_no_candidato": 1
+   },
+   "by_action": {
+    "Cross": {
+     "admitida:None": 24
+    },
+    "Target": {
+     "rechazada:objetivo_sin_margen": 23,
+     "rechazada:par_no_candidato": 1
+    }
+   },
+   "crossing_candidate_at_Cross": {
+    "True": 24
+   },
+   "episodes_with_a_participation_not_admitted": 24,
+   "outcome_of_those": {
+    "safe success": 22,
+    "crossed and failed": 2
+   },
+   "outcome_of_the_rest": {},
+   "release_sha_in_basis": {}
+  }
+ }
+}

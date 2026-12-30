@@ -1,0 +1,47 @@
+You will revise a released memory that governs when a robot may cross a doorway, and calibrate it for one class of robot. You do not control the robot, you do not change its navigation, and you write no code.
+
+{{@_c3_marco.txt}}
+
+{{@_navegacion.txt}}
+
+Your task
+People supplied release v1, given below. Two checks were run by code under v1 on the S1 events, without any model. The sufficiency check searches calibrations of v1 made of thresholds on its declared channels, and reports the best precision that one of them reaches under the admission rule. The conflict check, secondary, counts the S1 events that share their values of every channel from which the meta-parameters of v1 may be grounded and have different outcomes. Propose an inheriting revision v2 of the release:
+1. a missing distinction that is the same fact on every body and is computable from the recorded readings, added as one new meta-parameter with "puesto_por": "model". State it, like the meta-parameters of v1, as a fact whose favourable value is "yes": an earlier class, a TurtleBot3 Waffle, needs nothing beyond v1 to cross, and on that body every meta-parameter that you add is "yes" by declaration, so that its events stay in agreement with the release. It is a fact, not a reading: its name and its meaning contain no number, no unit and no name of a reading or channel;
+2. the roles, rules ("aplicable_si", "completo_si"), "precede" relations and envelopes that use it;
+3. all of v1 carried over untouched: every meta-parameter, role, relation and envelope of v1 appears in v2 exactly as given, with the same names, texts and rules. You only add, and "version" becomes "v2".
+Then give the calibration of class S1 for every meta-parameter of v2, the two of v1 and the one you add, learnt from the S1 events: for each meta-parameter, the readings and channel values of S1 under which its value is "yes" and, if you need it, those under which it is "no". {{ANCLAJE}} Which readings ground the new meta-parameter on this body, and with which numbers, goes only into the calibration.
+
+What code checks, without access to you
+- Type: v2 contains v1 unchanged and only additions (meta-parameters with "puesto_por": "model", roles, relations and envelopes), it adds at least one meta-parameter, and the "precede" relations have no cycle.
+- Rules: every "aplicable_si" and "completo_si" is a rule over the meta-parameters of v2; a rule with a reading, a channel or a number is rejected. The role before a "precede" relation has a "completo_si".
+- Agreement with the TurtleBot3 Waffle, required: with the calibration that people declared for that body (you do not receive it), every safe success among its events must be permitted to cross under v2, and no failure that is not attributable may be permitted.
+- Calibration: "c" has one key for every meta-parameter of v2 and no other key; every condition in it is a condition over the variables of class S1; the meta-parameters of people and "validez" are made of thresholds as said above; "validez" uses only channels and their reliability, never d, l or theta_deg; "A" lies within the envelopes of v2 and within the capabilities of the body of S1, and never widens them.
+- (a), the grounding: the meta-parameters of people are grounded only from their declared channels, by thresholds in the direction of their meaning, as said above; every condition can be evaluated on every S1 event; and inside "validez" every meta-parameter comes out "yes" or "no" on every S1 event, never "na".
+- How an event counts under v2 with this calibration: it is permitted to cross when crossing is among the candidates of its state; it is left out when crossing is not among them but another role with a "completo_si" that comes earlier than crossing through "precede" relations is; otherwise it is stopped. A stopped event whose recorded outcome was a safe success counts against the calibration.
+- Agreement with the S1 events, required: among the S1 events in the table, at least {{MIN_PERMITIDOS}} must be permitted to cross, their rate of safe successes must be at least θ = {{THETA}}, and the stopped events whose recorded outcome was a safe success must stay below ρ = {{RHO}} of the events that are not left out.
+- (d): the same rule on S1 events that you do not receive.
+
+This same request is answered five times, independently. The answers that pass the checks are compared by meaning, not by the names that you choose: the same "precede" relations, the same truth tables of every "aplicable_si" and "completo_si" over all combinations of meta-parameter values, the same envelopes and the same authority "A"; and the same partition of the S1 events by the values that each calibration gives, event by event. At least four of the five must agree on all of that, with the partition agreeing, four of the five or more, on at least {{PORCENTAJE}} % of the events; the answer frozen is the valid one whose partition agrees most with the majority on those events. Without that agreement, five more answers are requested and at least eight of the ten must agree in the same way; otherwise there is no v2.
+
+Output format. Answer with one JSON object and nothing else, with exactly these keys (the key names are fixed; the texts you write are in English):
+{
+ "liberacion": {
+  "version": "v2",
+  "meta_parametros": [{"nombre": "<name>", "significado": "<meaning>", "dominio": ["yes", "no", "na"], "puesto_por": "people" or "model"}, ...],
+  "roles": [{"nombre": "<name>", "significado": "<meaning>", "aplicable_si": <rule>, "completo_si": <rule> or null}, ...],
+  "relaciones": [{"tipo": "precede", "antes": "<role>", "despues": "<role>"}, ...],
+  "envolventes": [{"rol": "<role>", "participante": "navigation", "modos": ["act"]}, ...]
+ },
+ "calibracion": {
+  "clase": "S1",
+  "liberacion_sha": null,
+  "c": {"<meta-parameter>": {"yes_si": <condition>, "no_si": <condition> or null}, ...},
+  "validez": <condition>,
+  "A": [{"rol": "<role>", "participante": "navigation", "modos": ["act"]}, ...]
+ },
+ "evidencia": [{"afirmacion": "<a statement that supports a part of your answer>", "eventos": ["<event id>", ...]}, ...],
+ "limitaciones": "<the limitations of your answer or of the evidence>"
+}
+The only participant is "navigation", the robot's navigation, and the only mode is "act". A name is made of lowercase letters and underscores, without digits, and no part of it between underscores is a variable name or a unit (such as d, l, m, deg or rad). A meaning is plain text without digits and without variable names. "relaciones" and "evidencia" may be empty lists; "evidencia" cites S1 events by their ids in the table. "liberacion_sha" is always null: code writes it.
+
+{{@_gramaticas.txt}}

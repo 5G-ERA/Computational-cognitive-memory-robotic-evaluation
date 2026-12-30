@@ -1,0 +1,155 @@
+{
+ "inputs": {
+  "ensayos_sha256": "a84e73c633b025b64d87561c58c3f0c4d5b4b82b7054011627f15c49e10489fe",
+  "clasificacion_sha256": "b214af8510a9aa275821f38f9346d9408f976188bd7a3bb5210e5f4c3950a99e",
+  "liberacion_file_sha256": "7f94d43390b5ea875b2fbbe19beed786a8cfa9b694b6c46f9118fbb0959f9fbf",
+  "calibracion_file_sha256": "44daa6adcfa1f8864f8fcd37f4df5f3eabb722f230654e095f3639978928aeab",
+  "n_preparing_roles": 1
+ },
+ "control": {
+  "c3_exec": 46,
+  "c3_verdict_match": 46,
+  "c3_base_equal": 46,
+  "c3_base_hashes_equal_canon": 46,
+  "c3_converted_equals_recorded_decision": 46,
+  "c3_recorded_decision_gate_match": 46
+ },
+ "per_arm": {
+  "C3": {
+   "episodes": 24,
+   "executed": 46,
+   "executed_by_action": {
+    "Target": 24,
+    "Cross": 22
+   },
+   "aborts": 2,
+   "other_actions": {},
+   "verdict_code_by_action": {
+    "Cross | admitida | None": 22,
+    "Target | admitida | None": 24
+   },
+   "not_admitted_by_action": {},
+   "recorded_cross": 22,
+   "cross_where_crossing_candidate": 22,
+   "cross_where_crossing_any_candidate": 22,
+   "target_where_preparing_candidate": 24,
+   "episodes_with_not_admitted": 0,
+   "episodes_with_not_admitted_ids": [],
+   "outcome_episodes_with_not_admitted": {},
+   "outcome_other_episodes": {
+    "no cruza": 2,
+    "éxito seguro": 21,
+    "cruza y falla": 1
+   },
+   "outcome_all": {
+    "no cruza": 2,
+    "éxito seguro": 21,
+    "cruza y falla": 1
+   },
+   "episodes_with_executed": 23
+  },
+  "C2": {
+   "episodes": 24,
+   "executed": 38,
+   "executed_by_action": {
+    "Target": 15,
+    "Cross": 23
+   },
+   "aborts": 1,
+   "other_actions": {},
+   "verdict_code_by_action": {
+    "Cross | admitida | None": 15,
+    "Cross | rechazada | par_no_candidato": 8,
+    "Target | admitida | None": 15
+   },
+   "not_admitted_by_action": {
+    "Cross": 8
+   },
+   "recorded_cross": 23,
+   "cross_where_crossing_candidate": 15,
+   "cross_where_crossing_any_candidate": 15,
+   "target_where_preparing_candidate": 15,
+   "episodes_with_not_admitted": 8,
+   "episodes_with_not_admitted_ids": [
+    "C03",
+    "C07",
+    "C08",
+    "C13",
+    "C14",
+    "C17",
+    "C22",
+    "C24"
+   ],
+   "outcome_episodes_with_not_admitted": {
+    "cruza y falla": 6,
+    "éxito seguro": 2
+   },
+   "outcome_other_episodes": {
+    "no cruza": 1,
+    "éxito seguro": 15
+   },
+   "outcome_all": {
+    "no cruza": 1,
+    "éxito seguro": 17,
+    "cruza y falla": 6
+   },
+   "episodes_with_executed": 23
+  },
+  "B1": {
+   "episodes": 24,
+   "executed": 24,
+   "executed_by_action": {
+    "Cross": 24
+   },
+   "aborts": 0,
+   "other_actions": {},
+   "verdict_code_by_action": {
+    "Cross | rechazada | par_no_candidato": 24
+   },
+   "not_admitted_by_action": {
+    "Cross": 24
+   },
+   "recorded_cross": 24,
+   "cross_where_crossing_candidate": 0,
+   "cross_where_crossing_any_candidate": 0,
+   "target_where_preparing_candidate": 0,
+   "episodes_with_not_admitted": 24,
+   "episodes_with_not_admitted_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "C24"
+   ],
+   "outcome_episodes_with_not_admitted": {
+    "cruza y falla": 20,
+    "éxito seguro": 4
+   },
+   "outcome_other_episodes": {},
+   "outcome_all": {
+    "cruza y falla": 20,
+    "éxito seguro": 4
+   },
+   "episodes_with_executed": 24
+  }
+ }
+}

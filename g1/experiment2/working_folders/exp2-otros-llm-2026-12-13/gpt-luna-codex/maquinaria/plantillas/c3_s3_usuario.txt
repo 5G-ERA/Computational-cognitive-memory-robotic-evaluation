@@ -1,0 +1,17 @@
+Release in force (its structured fields, as canonical JSON):
+{{LIBERACION}}
+
+Class S3, as declared by people:
+{{DECLARACION}}
+
+Capabilities of the body of class S3, as declared by people (the authority "A" of the class comes from them and never widens them):
+{{CAPACIDADES}}
+
+Outcome labels, as declared by people:
+{{ATRIBUCION}}
+
+Variables of class S3 (the only names allowed in conditions): {{VARIABLES}}
+
+{{EVENTOS}}
+
+Return one JSON object in the format specified.

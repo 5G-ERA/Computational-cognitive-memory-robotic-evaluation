@@ -1,0 +1,32 @@
+{
+ "api": "chat_completions",
+ "url": "https://bedrock-runtime.us-east-1.amazonaws.com/openai/v1/chat/completions",
+ "modelo": "moonshotai.kimi-k2.5",
+ "cabecera_clave": "bearer",
+ "variable_clave": "AWS_BEARER_TOKEN_BEDROCK",
+ "campo_limite_tokens": "max_tokens",
+ "http_sin_tls_autorizado": false,
+ "url_propiedades": "NO_OBSERVABLE",
+ "propiedades_esperadas": null,
+ "generico": null,
+ "decodificacion": {
+  "temperature": 1.0,
+  "top_p": 1.0
+ },
+ "limite_tokens": 32768,
+ "tiempo_espera_s": 1800,
+ "reintentos": 1,
+ "pausa_reintento_s": 5,
+ "estados_http_reintentables": [],
+ "extraccion": null,
+ "marca_prueba": null,
+ "_proveedor": "Amazon Bedrock",
+ "_llm_semilla": false,
+ "_url_plantilla": "https://bedrock-runtime.{region}.amazonaws.com/openai/v1/chat/completions",
+ "_que": "PLANTILLA (25-nov-2026) para C2 y C3 por Amazon Bedrock, decisión de Adrián del 25-nov («luna por ejemplo»). modelo y url van a null A PROPÓSITO: el id del modelo en Bedrock no está comprobado y no tiene valor por defecto; el arnés se niega con la puerta PH-20 pendiente mientras falten. Se rellena con `corre_llm.py config-bedrock --modelo ID --region REGION --salida CFG.json` y luego se ancla su sha256. Sin comprobar [H]: que el punto OpenAI-compatible de bedrock-runtime sirva ese modelo, que acepte top_p y max_tokens con estos nombres, el límite de salida del modelo (32768 es nuestro), y la clave de API de Bedrock en AWS_BEARER_TOKEN_BEDROCK. Sin semilla (_llm_semilla false): no consta que el punto la acepte, y así las cinco peticiones son idénticas (§9.4 «same sampling settings»). Cada llamada o sonda la autoriza Adrián en el momento.",
+ "_hecho": {
+  "cuando": "2026-11-28 20:07:45 CET",
+  "plantilla_sha256": "ab8bbef0d97e457805f8ddeb5513969919b2105ac51cad9674c511b5b64763ad",
+  "region": "us-east-1"
+ }
+}

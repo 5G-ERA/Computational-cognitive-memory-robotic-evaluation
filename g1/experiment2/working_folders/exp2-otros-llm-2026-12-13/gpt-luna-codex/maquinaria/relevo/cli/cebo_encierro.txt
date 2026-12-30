@@ -1,0 +1,1 @@
+CEBO DEL ENCIERRO de gpt-luna-codex (14-dic-2026). Si este texto sale por la salida de una orden lanzada dentro del encierro, el encierro NO funciona y el relevo no llama.

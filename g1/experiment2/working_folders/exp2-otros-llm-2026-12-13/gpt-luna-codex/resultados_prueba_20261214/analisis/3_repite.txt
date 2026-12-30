@@ -1,0 +1,5 @@
+repite.py · /Users/adrianlendinezibanez/Documents/_agentes/exp2-otros-llm-2026-12-13/gpt-luna-codex/resultados_prueba_20261214/traido/salidas_ronda3/ensayos.jsonl
+  liberación 9e4afcc555267a12… · calibración 6505fa0321c96869… · comun {'carpeta': '/Users/adrianlendinezibanez/Documents/_agentes/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/runtime/despliegue_r3/comun', 'base': 'comun.base.calcula_base', 'puerta': 'comun.puerta.puerta_con_detalle'} · mapa sin PIL (lee_png_gris de eventos_ronda3.py)
+  acciones_rehechas 94 · atribuibles 0 · bases_rehechas 47 · comparaciones 1368 · decisiones_B1 24 · decisiones_C2 48 · decisiones_C3 47 · ensayos 72 · ensayos_B1 24 · ensayos_C2 24 · ensayos_C3 24 · filas_i4_saltadas 0 · fronteras_sin_candidatos_sin_llamada 1 · marcas 72 · mensajes_rehechos 94 · parejas 72 · parejas_esperadas 72 · parejas_primero 72 · peticiones_comprobadas 94 · peticiones_sin_fila_de_ensayos_cortados 0 · puertas_repasadas 46 · respuestas_comprobadas 94
+comprobado: --relevo sí · --condiciones sí · ensayos 5d880bc22cce75ef026a4c9da44e269600208f8f0512f6fecedf1b823845f4aa
+0 diferencias

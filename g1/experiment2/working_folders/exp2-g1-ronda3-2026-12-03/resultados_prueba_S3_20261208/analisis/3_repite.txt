@@ -1,0 +1,5 @@
+repite.py · /Users/adrianlendinezibanez/Documents/_agentes/exp2-g1-ronda3-2026-12-03/resultados_prueba_S3_20261208/analisis/salidas_ronda3/ensayos.jsonl
+  liberación 7f94d43390b5ea87… · calibración 44daa6adcfa1f886… · comun {'carpeta': '/Users/adrianlendinezibanez/Documents/_agentes/exp2-g1-ronda3-2026-12-03/maquinaria/runtime/despliegue_r3/comun', 'base': 'comun.base.calcula_base', 'puerta': 'comun.puerta.puerta_con_detalle'} · mapa sin PIL (lee_png_gris de eventos_ronda3.py)
+  acciones_rehechas 87 · atribuibles 0 · bases_rehechas 48 · comparaciones 1294 · decisiones_B1 24 · decisiones_C2 39 · decisiones_C3 48 · ensayos 72 · ensayos_B1 24 · ensayos_C2 24 · ensayos_C3 24 · filas_i4_saltadas 0 · marcas 72 · mensajes_rehechos 87 · parejas 72 · parejas_esperadas 72 · parejas_primero 72 · peticiones_comprobadas 87 · peticiones_sin_fila_de_ensayos_cortados 0 · puertas_repasadas 46 · respuestas_comprobadas 87
+comprobado: --relevo sí · --condiciones sí · ensayos a84e73c633b025b64d87561c58c3f0c4d5b4b82b7054011627f15c49e10489fe
+0 diferencias

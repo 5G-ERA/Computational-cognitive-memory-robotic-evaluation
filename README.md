@@ -239,7 +239,7 @@ its robot behaves, as a rule the gate can apply.
 | Level | 0.05 per class, on one-sided exact Clopper–Pearson bounds, with one stratum; nominal for the G1 |
 | Twin gap | 0.05 for both robots; for the G1, declared for adequate light |
 | Refusals, G1 | a trial in which the robot refused both to cross and to reposition is a failure; one in which it repositioned and then declined to cross is left out; trials with no attempt are capped at 15% (Supplementary Note 4.6) |
-| Who declares what | the models build the roles and calibrations; people declare the distinctions, labels, threshold and twin gap; no model could change the memory or the rules, or was told the threshold |
+| Who declares what | the models build the roles and calibrations; people declare the distinctions, labels, threshold and twin gap; no model could change the memory or the rules. The prompts with which the models built their roles and calibrations stated θ = 0.85, the archived gate's value; the prompts of the trials state no threshold, and no model was told 0.80 |
 | Versions | v1.0, set by people on the TurtleBot3; v1.1, built by each model through the gate; v2.0, released by people for the physical G1 only: each admitted model's v1.1 with lighting added, which no model proposed |
 
 People settled how the recorded trials are judged, this threshold included,
@@ -505,8 +505,10 @@ push to `main`.
 
 **Not yet in this repository**
 
-- The trial records and labelled events behind the counts, so the counts cannot
-  yet be recounted from here.
+- The trial records and the physical G1's 136 labelled events, so the counts
+  cannot yet be recounted from here. The 318 Summit XL and 20 G1 simulation
+  events, and the 24 files whose hashes `experiment2_results/counts.json`
+  records, are included.
 - The release histories and the amendments.
 - A dated document of the declaration the paper reports. Its threshold, level
   and twin gap appear here only as constants of the verifier, and its rule for
@@ -515,7 +517,10 @@ push to `main`.
 - The declaration of the physical Summit XL session of 17 December, and the other
   eight frozen stops that Supplementary Note 4.7 reads.
 - Release v2.0 of the physical G1.
-- The prompts and the frozen model configurations.
+- The prompts as sent to the models, and the model-client configurations used
+  with the physical Summit XL from 21 December. The prompt templates, the code
+  that fills them in, and the model configurations and relay clients of the
+  simulation tests are included.
 - A map from each count to the script that produced it, and the construction
   counts of Supplementary Table S13.
 - The G1 twin's container image, Unitree's G1 description, and the G1 stack at

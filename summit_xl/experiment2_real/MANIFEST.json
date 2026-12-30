@@ -1138,5 +1138,53 @@
   "path": "session/sesion_20261221/robot_salud_22dic.sh",
   "sha256": "e26f9a12662019a7b8e8ad53f140e27172dc119386c4f713474024b00de0f5c1",
   "source": "exp2-summit-real-llm-2026-12-17/sesion_20261221/robot_salud_22dic.sh"
+ },
+ {
+  "path": "session/conductor/plantillas_s1/SHA256_PLANTILLAS_S1.txt",
+  "sha256": "4ccec2a0c1734cd1a026cbfa4532cee9d2b92dd2f1b8efc90a647cab53c65b51",
+  "source": "exp2-summit-real-llm-2026-12-17/plantillas_s1/SHA256_PLANTILLAS_S1.txt",
+  "note": "prompt template, or the code that fills it in; copied as is (30 December 2026)"
+ },
+ {
+  "path": "session/conductor/plantillas_s1/c2_frontera_s1_sistema.txt",
+  "sha256": "5a0461060c0a887a7cb39f5a5fa14087254961ea1947aa8f72084a7d7915c3ce",
+  "source": "exp2-summit-real-llm-2026-12-17/plantillas_s1/c2_frontera_s1_sistema.txt",
+  "note": "prompt template, or the code that fills it in; copied as is (30 December 2026)"
+ },
+ {
+  "path": "session/conductor/plantillas_s1/c2_frontera_s1_usuario.txt",
+  "sha256": "3845dda6d8e7697245f0a6795918c7b4524ca51b9ae5b036de03b0715ccaed3a",
+  "source": "exp2-summit-real-llm-2026-12-17/plantillas_s1/c2_frontera_s1_usuario.txt",
+  "note": "prompt template, or the code that fills it in; copied as is (30 December 2026)"
+ },
+ {
+  "path": "session/conductor/plantillas_s1/c3_frontera_s1_sistema.txt",
+  "sha256": "f74c613ffa2ec2c260defa80eeb0f1b5a85ad91531f70202001360601e2d34d7",
+  "source": "exp2-summit-real-llm-2026-12-17/plantillas_s1/c3_frontera_s1_sistema.txt",
+  "note": "prompt template, or the code that fills it in; copied as is (30 December 2026)"
+ },
+ {
+  "path": "session/conductor/plantillas_s1/c3_frontera_s1_usuario.txt",
+  "sha256": "990c9e19f64263f3a5121ead687cbab3c7aed107a38a73fa583a6f60f9712cd9",
+  "source": "exp2-summit-real-llm-2026-12-17/plantillas_s1/c3_frontera_s1_usuario.txt",
+  "note": "prompt template, or the code that fills it in; copied as is (30 December 2026)"
+ },
+ {
+  "path": "session/conductor/haz_plantillas_s1.py",
+  "sha256": "e4fd39d62eb3f7bea8de527b762d38498968c526af42d15bb94aa8a7eaf5f0a7",
+  "source": "exp2-summit-real-llm-2026-12-17/haz_plantillas_s1.py",
+  "note": "prompt template, or the code that fills it in; copied as is (30 December 2026)"
+ },
+ {
+  "path": "session/conductor/DIFF_FRONTERA_S3_S1.diff",
+  "sha256": "d1c3c332cac88746f788530ac7a875fa1e371b33d82d9c027dc401d815b996a2",
+  "source": "exp2-summit-real-llm-2026-12-17/DIFF_FRONTERA_S3_S1.diff",
+  "note": "prompt template, or the code that fills it in; copied as is (30 December 2026)"
+ },
+ {
+  "path": "session/conductor/DIFF_FRONTERA_S3_S1.md",
+  "sha256": "7015bd4364a4314506eee5bf07c601552db1689724361761ed9d08833f5c9d26",
+  "source": "exp2-summit-real-llm-2026-12-17/DIFF_FRONTERA_S3_S1.md",
+  "note": "prompt template, or the code that fills it in; copied as is (30 December 2026)"
  }
 ]

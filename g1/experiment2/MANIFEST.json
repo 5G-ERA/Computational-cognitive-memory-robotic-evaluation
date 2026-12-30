@@ -4429,6 +4429,594 @@
    "sha256": "592b62b74f4d1f10834ed35b9ca469196274f1721cf0c48bdb50ac2fafd03f31",
    "origin": "working folder: exp2-g1-ronda3-2026-12-03/eventos/eventos_TB_v2.jsonl (copied 30 December 2026)",
    "note": "the TurtleBot's events that the gate reads; hashed in entradas.py; copied unopened"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/eventos/eventos_S1.jsonl",
+   "sha256": "fd5bdfd336b3cd8ae1fafe2a5f6a61bfc60f4871889eaff39e1a98b6c8b0305b",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/eventos/eventos_S1.jsonl (copied 30 December 2026)",
+   "note": "labelled events of the releases, or a file they were built from; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/eventos/eventos_S3.jsonl",
+   "sha256": "42788c6d12a22c7fbde9bb15c66a2ee760a1c1e7171197ec95572ed56a8650e7",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/eventos/eventos_S3.jsonl (copied 30 December 2026)",
+   "note": "labelled events of the releases, or a file they were built from; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/eventos/LEEME_EVENTOS.md",
+   "sha256": "18770ca10038819f0b08fabec508095ea353c4ff6703cadfbfaec6f75c0ab2a9",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/eventos/LEEME_EVENTOS.md (copied 30 December 2026)",
+   "note": "labelled events of the releases, or a file they were built from; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/eventos/MANIFIESTO_EVENTOS.txt",
+   "sha256": "aa366dae3b1967a3cd8f44d36d6b6f3763a2d5b2431390b53607a4fa038b3e30",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/eventos/MANIFIESTO_EVENTOS.txt (copied 30 December 2026)",
+   "note": "labelled events of the releases, or a file they were built from; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/eventos/PRUEBAS_EVENTOS.txt",
+   "sha256": "041695b652d1815f7422ffa4d057dcbd6d30cf2ed955c1722ab9904a700221cf",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/eventos/PRUEBAS_EVENTOS.txt (copied 30 December 2026)",
+   "note": "labelled events of the releases, or a file they were built from; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-fase11-calibracion-2026-12-01/fuentes/registros_D2-A.rc.jsonl",
+   "sha256": "3929d1405d58be3a3186f3a9a59dba7451ee63f807d80ba315874cb8c00ed0d8",
+   "origin": "working folder: exp2-g1-fase11-calibracion-2026-12-01/fuentes/registros_D2-A.rc.jsonl (copied 30 December 2026)",
+   "note": "labelled events of the releases, or a file they were built from; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-gemelo-lazo-2026-11-30/humo_run2/dist_marco.py",
+   "sha256": "9338eb3f0fdfa1ed0fc5efc9dcccc71d074e8e3899d965f332a0aefd4beb1862",
+   "origin": "working folder: exp2-g1-gemelo-lazo-2026-11-30/humo_run2/dist_marco.py (copied 30 December 2026)",
+   "note": "labelled events of the releases, or a file they were built from; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-gemelo-lazo-2026-11-30/fuentes_gpuedge/PROCEDENCIA.txt",
+   "sha256": "e9180d93285ac13071af07cfb5eff686d47fb358aba3fe7859cc89a94248e57b",
+   "origin": "working folder: exp2-g1-gemelo-lazo-2026-11-30/fuentes_gpuedge/PROCEDENCIA.txt (copied 30 December 2026)",
+   "note": "labelled events of the releases, or a file they were built from; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1sim-prueba30-2026-12-15/resultados_p30_20261215/analisis/EVALUACION_p30.json",
+   "sha256": "f80f9f739b8d50676b49493700be8dd5e5bcb7667471664e1ea54d41111044ad",
+   "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/resultados_p30_20261215/analisis/EVALUACION_p30.json (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/d3_brazos/d3_kimi.json",
+   "sha256": "776108413f9f164151f250c62c6d83ac31e2747e39dc5d4779b523776fe7b435",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/real_replay_2026-12-15/d3_brazos/d3_kimi.json (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/d3_brazos/d3_kimi-p30.json",
+   "sha256": "5dd3d3320372a72900ea66db33804687829bd61f20c49290d61ffd89158c7ff9",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/real_replay_2026-12-15/d3_brazos/d3_kimi-p30.json (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/d3_brazos/d3_claude-opus-cc.json",
+   "sha256": "2758ed64d0b86420f63d12aff11cb2332a9edfff819eb2ae6f75bd9e34df719d",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/real_replay_2026-12-15/d3_brazos/d3_claude-opus-cc.json (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/d3_brazos/d3_gpt-luna-codex.json",
+   "sha256": "49dc0571e833601574e68c7f628d800ffbe90d36a826699b4bca5e83fba989e1",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/real_replay_2026-12-15/d3_brazos/d3_gpt-luna-codex.json (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/d3_brazos/segundo/kimi/d3_resultado.json",
+   "sha256": "3921d1d32c4dc7705c32f22124d09f01d32ecc41ddf62a5c5115baeef591d59a",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/real_replay_2026-12-15/d3_brazos/segundo/kimi/d3_resultado.json (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/d3_brazos/segundo/kimi-p30/d3_resultado.json",
+   "sha256": "615d54dc300ff6c7d46f1d59d04762c908de5b064b0e5ed1e9f119ab78d0baca",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/real_replay_2026-12-15/d3_brazos/segundo/kimi-p30/d3_resultado.json (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/d3_brazos/segundo/claude-opus-cc/d3_resultado.json",
+   "sha256": "4dd21fb54edfa925c80a94fde816d6136e2a296f2f1278690116911134ca5e7a",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/real_replay_2026-12-15/d3_brazos/segundo/claude-opus-cc/d3_resultado.json (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/d3_brazos/segundo/gpt-luna-codex/d3_resultado.json",
+   "sha256": "f01dca26d2e592893169238b429bc4d19e6da0fbeec720e5116d5342e411d58b",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/real_replay_2026-12-15/d3_brazos/segundo/gpt-luna-codex/d3_resultado.json (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/resultados_prueba_S3_20261208/analisis/3_repite.txt",
+   "sha256": "4a7f0471b44ffabe119751ad41a3ac3058b02e5533e5779d7feaa92809afa0ed",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/resultados_prueba_S3_20261208/analisis/3_repite.txt (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1sim-prueba30-2026-12-15/resultados_p30_20261215/analisis/3_repite.txt",
+   "sha256": "14e526fe5efcaa38a924c7f47208fd1a65cda77304bf8db97a6e8201c3047880",
+   "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/resultados_p30_20261215/analisis/3_repite.txt (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/resultados_prueba_20261214/analisis/3_repite.txt",
+   "sha256": "c8cb9607f03fd320bd9f78273b3ab54fb9667ef64a9fa4e67dde9bc54b23d610",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/resultados_prueba_20261214/analisis/3_repite.txt (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/resultados_prueba_20261214/analisis/3_repite.txt",
+   "sha256": "28f256fa64877c6200a8d8cae0d8351b3aa2f38339049fa3df49ed5227a4e38a",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/resultados_prueba_20261214/analisis/3_repite.txt (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/para_renxi/resultados_2026-12-15/recalculo_v7/salida_recalculo_v7.txt",
+   "sha256": "8d9ddafd20f2532915f6b479e909fbcf8fffce53178f9a220d5d8799abde4de5",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/para_renxi/resultados_2026-12-15/recalculo_v7/salida_recalculo_v7.txt (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/para_renxi/resultados_2026-12-15/significacion_v7/significacion.json",
+   "sha256": "eec758f3f6f02f459d429616961e7021cb9efdb921008ff5a24ed6618c8bdcd4",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/para_renxi/resultados_2026-12-15/significacion_v7/significacion.json (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-real-transfer-2026-12-12/analisis/salida_etapa12_G1_fisico.json",
+   "sha256": "2575761149cf505eaadc6598c6ce3acc886437d99ffa6fd66be6ff4239f75a36",
+   "origin": "working folder: exp2-real-transfer-2026-12-12/analisis/salida_etapa12_G1_fisico.json (copied 30 December 2026)",
+   "note": "second count of the physical G1 events (Supplementary Note 4.9); copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/RESULTADO_A3_A5.json",
+   "sha256": "1dea76337d1129c11df908b51ed9e113803076d36fcb9198e3ad42a65f498293",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/RESULTADO_A3_A5.json (copied 30 December 2026)",
+   "note": "second count of the physical G1 events (Supplementary Note 4.9); copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/TOKENS.md",
+   "sha256": "2082bc03309d989167b762d951307b0d3ee63ae785bdf5b2a23f4d1108e93913",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/TOKENS.md (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/_acciones.txt",
+   "sha256": "73fb072a7aa47ade3511c90ef71eb6da353c0c4c95fa4e64b914291e2d7ee35b",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/_acciones.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/_c3_marco.txt",
+   "sha256": "64deda5ea00becd727ea5386296f702e1da87796b069a08a26bfa9530a8c502f",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/_c3_marco.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/_gramaticas.txt",
+   "sha256": "e3efed075358e71f2ef01e29edf1ba659832f2fccb2b3628ef33621bca2c244d",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/_gramaticas.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/_guardas.txt",
+   "sha256": "3cf6d93add7ae8e4ccb7870f77103c1fec4924876bbbda0c8711ecab4e90dc1b",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/_guardas.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/_herramienta_s1c.txt",
+   "sha256": "3d4be04ff3d7abddb9cd77f8034c82dad7918a55f27291a6199933e400983f8e",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/_herramienta_s1c.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/_navegacion.txt",
+   "sha256": "0ebcdce9396eb297de8dd629a53190983e5a54bb4353ebb796e38aaabd7256f6",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/_navegacion.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/c2_frontera_sistema.txt",
+   "sha256": "9a077eb0cf364f8229f2a4b87a25933bec6871ff92f433ff88831139aae37676",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/c2_frontera_sistema.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/c2_frontera_usuario.txt",
+   "sha256": "90626fb00ca81be81e18900f2796ff62772a3f352f7b32b827834185a8a892bd",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/c2_frontera_usuario.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/c3_frontera_sistema.txt",
+   "sha256": "01db807cd1c26a7194835880a7fb0d8deeca64813660e9b25d022235da51535e",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/c3_frontera_sistema.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/c3_frontera_usuario.txt",
+   "sha256": "bf4538a103c17fad8087d8799951723a9c7ee3ed351907c3a5700ca2ad2a3f9c",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/c3_frontera_usuario.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/c3_s1_sistema.txt",
+   "sha256": "0080f7bafe0447a9e16dddb7b88f01dc8c2e2d842e46b24c755bce1d277e0eef",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/c3_s1_sistema.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/c3_s1_usuario.txt",
+   "sha256": "67fc2c1cfa6b9d9cf65fc2e958a4bcdaa30f1d56c13c28e1dd6b31866f2c3986",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/c3_s1_usuario.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/c3_s3_sistema.txt",
+   "sha256": "db8fae8e48bf49338f40586bfd4199c324b77761a5091e0227d30df9e8184f30",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/c3_s3_sistema.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/c3_s3_usuario.txt",
+   "sha256": "1232ee3f7a4567b51e97c34858762858bbfc2e3f8875ec6f72cd63432579d4f9",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/c3_s3_usuario.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/comprueba_mensajes.py",
+   "sha256": "6d023ebd0de5239e351bb3ad680f67594843e36b7cc21d823ab0878dfc637c21",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/comprueba_mensajes.py (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/construye.py",
+   "sha256": "cfca360c2a4804960c76b73e64de4e91d00e7fb5a1d80d2e7e71c1a1e80c8121",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/plantillas/construye.py (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/TOKENS.md",
+   "sha256": "2082bc03309d989167b762d951307b0d3ee63ae785bdf5b2a23f4d1108e93913",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/TOKENS.md (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/_acciones.txt",
+   "sha256": "73fb072a7aa47ade3511c90ef71eb6da353c0c4c95fa4e64b914291e2d7ee35b",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/_acciones.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/_c3_marco.txt",
+   "sha256": "64deda5ea00becd727ea5386296f702e1da87796b069a08a26bfa9530a8c502f",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/_c3_marco.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/_gramaticas.txt",
+   "sha256": "e3efed075358e71f2ef01e29edf1ba659832f2fccb2b3628ef33621bca2c244d",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/_gramaticas.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/_guardas.txt",
+   "sha256": "3cf6d93add7ae8e4ccb7870f77103c1fec4924876bbbda0c8711ecab4e90dc1b",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/_guardas.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/_herramienta_s1c.txt",
+   "sha256": "3d4be04ff3d7abddb9cd77f8034c82dad7918a55f27291a6199933e400983f8e",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/_herramienta_s1c.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/_navegacion.txt",
+   "sha256": "0ebcdce9396eb297de8dd629a53190983e5a54bb4353ebb796e38aaabd7256f6",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/_navegacion.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/c2_frontera_sistema.txt",
+   "sha256": "9a077eb0cf364f8229f2a4b87a25933bec6871ff92f433ff88831139aae37676",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/c2_frontera_sistema.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/c2_frontera_usuario.txt",
+   "sha256": "90626fb00ca81be81e18900f2796ff62772a3f352f7b32b827834185a8a892bd",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/c2_frontera_usuario.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/c3_frontera_sistema.txt",
+   "sha256": "01db807cd1c26a7194835880a7fb0d8deeca64813660e9b25d022235da51535e",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/c3_frontera_sistema.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/c3_frontera_usuario.txt",
+   "sha256": "bf4538a103c17fad8087d8799951723a9c7ee3ed351907c3a5700ca2ad2a3f9c",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/c3_frontera_usuario.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/c3_s1_sistema.txt",
+   "sha256": "0080f7bafe0447a9e16dddb7b88f01dc8c2e2d842e46b24c755bce1d277e0eef",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/c3_s1_sistema.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/c3_s1_usuario.txt",
+   "sha256": "67fc2c1cfa6b9d9cf65fc2e958a4bcdaa30f1d56c13c28e1dd6b31866f2c3986",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/c3_s1_usuario.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/c3_s3_sistema.txt",
+   "sha256": "db8fae8e48bf49338f40586bfd4199c324b77761a5091e0227d30df9e8184f30",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/c3_s3_sistema.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/c3_s3_usuario.txt",
+   "sha256": "1232ee3f7a4567b51e97c34858762858bbfc2e3f8875ec6f72cd63432579d4f9",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/c3_s3_usuario.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/comprueba_mensajes.py",
+   "sha256": "6d023ebd0de5239e351bb3ad680f67594843e36b7cc21d823ab0878dfc637c21",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/comprueba_mensajes.py (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/construye.py",
+   "sha256": "7c4436d017efd1e15bee2b76c08e1eec8692106a1cb6858e806d1cabebe1bade",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/plantillas/construye.py (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/TOKENS.md",
+   "sha256": "2082bc03309d989167b762d951307b0d3ee63ae785bdf5b2a23f4d1108e93913",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/TOKENS.md (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/_acciones.txt",
+   "sha256": "73fb072a7aa47ade3511c90ef71eb6da353c0c4c95fa4e64b914291e2d7ee35b",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/_acciones.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/_c3_marco.txt",
+   "sha256": "64deda5ea00becd727ea5386296f702e1da87796b069a08a26bfa9530a8c502f",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/_c3_marco.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/_gramaticas.txt",
+   "sha256": "e3efed075358e71f2ef01e29edf1ba659832f2fccb2b3628ef33621bca2c244d",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/_gramaticas.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/_guardas.txt",
+   "sha256": "3cf6d93add7ae8e4ccb7870f77103c1fec4924876bbbda0c8711ecab4e90dc1b",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/_guardas.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/_herramienta_s1c.txt",
+   "sha256": "3d4be04ff3d7abddb9cd77f8034c82dad7918a55f27291a6199933e400983f8e",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/_herramienta_s1c.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/_navegacion.txt",
+   "sha256": "0ebcdce9396eb297de8dd629a53190983e5a54bb4353ebb796e38aaabd7256f6",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/_navegacion.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/c2_frontera_sistema.txt",
+   "sha256": "9a077eb0cf364f8229f2a4b87a25933bec6871ff92f433ff88831139aae37676",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/c2_frontera_sistema.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/c2_frontera_usuario.txt",
+   "sha256": "90626fb00ca81be81e18900f2796ff62772a3f352f7b32b827834185a8a892bd",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/c2_frontera_usuario.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/c3_frontera_sistema.txt",
+   "sha256": "01db807cd1c26a7194835880a7fb0d8deeca64813660e9b25d022235da51535e",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/c3_frontera_sistema.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/c3_frontera_usuario.txt",
+   "sha256": "bf4538a103c17fad8087d8799951723a9c7ee3ed351907c3a5700ca2ad2a3f9c",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/c3_frontera_usuario.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/c3_s1_sistema.txt",
+   "sha256": "0080f7bafe0447a9e16dddb7b88f01dc8c2e2d842e46b24c755bce1d277e0eef",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/c3_s1_sistema.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/c3_s1_usuario.txt",
+   "sha256": "67fc2c1cfa6b9d9cf65fc2e958a4bcdaa30f1d56c13c28e1dd6b31866f2c3986",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/c3_s1_usuario.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/c3_s3_sistema.txt",
+   "sha256": "db8fae8e48bf49338f40586bfd4199c324b77761a5091e0227d30df9e8184f30",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/c3_s3_sistema.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/c3_s3_usuario.txt",
+   "sha256": "1232ee3f7a4567b51e97c34858762858bbfc2e3f8875ec6f72cd63432579d4f9",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/c3_s3_usuario.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/comprueba_mensajes.py",
+   "sha256": "6d023ebd0de5239e351bb3ad680f67594843e36b7cc21d823ab0878dfc637c21",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/comprueba_mensajes.py (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/construye.py",
+   "sha256": "7c4436d017efd1e15bee2b76c08e1eec8692106a1cb6858e806d1cabebe1bade",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/plantillas/construye.py (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-real-llm-2026-12-18/mensaje/plantillas_g1real/c2_frontera_g1real_sistema.txt",
+   "sha256": "d8241428b38893a684a82420c947cb6b4519ee3773cc5435d011b533357f997f",
+   "origin": "working folder: exp2-g1-real-llm-2026-12-18/mensaje/plantillas_g1real/c2_frontera_g1real_sistema.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-real-llm-2026-12-18/mensaje/plantillas_g1real/c3_frontera_g1real_sistema.txt",
+   "sha256": "d93d98b87d6a2929b68adabeb413b5725290fed30e68309496147d72102a8887",
+   "origin": "working folder: exp2-g1-real-llm-2026-12-18/mensaje/plantillas_g1real/c3_frontera_g1real_sistema.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-real-llm-2026-12-18/mensaje/DIFF_FRONTERA_GEMELO_REAL.diff",
+   "sha256": "5a84f033e505cbe0091c3d0fc4a17b75ff26ce651c1bece6d5b30856ae5f10fe",
+   "origin": "working folder: exp2-g1-real-llm-2026-12-18/mensaje/DIFF_FRONTERA_GEMELO_REAL.diff (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-real-llm-2026-12-18/mensaje/haz_plantillas_g1real.py",
+   "sha256": "1d3836ba62a77ece6e6ab2f3fb462f967f1dad9a691fc3c9f92550ba86a66e63",
+   "origin": "working folder: exp2-g1-real-llm-2026-12-18/mensaje/haz_plantillas_g1real.py (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-real-llm-2026-12-18/mensaje/montaje_real.py",
+   "sha256": "7be3f168a737b9da66787694d40fd7a5ab6e2e331729d313318ef065f80f3735",
+   "origin": "working folder: exp2-g1-real-llm-2026-12-18/mensaje/montaje_real.py (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-real-llm-2026-12-18/mensaje/SHA256_PLANTILLAS_G1REAL.txt",
+   "sha256": "22fa93b07602a350c017155270a3480bb35e43387518d703931aa857b30a7300",
+   "origin": "working folder: exp2-g1-real-llm-2026-12-18/mensaje/SHA256_PLANTILLAS_G1REAL.txt (copied 30 December 2026)",
+   "note": "prompt template, or the code that fills it in; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/relevo/config/config_mantle_kimi-k2.5.techo16384.json",
+   "sha256": "e76bdd67040f110378994a4d288930073ec07896baeeb858f670cde51f9c82dc",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/relevo/config/config_mantle_kimi-k2.5.techo16384.json (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/relevo/cli/config_cli_claude-opus-cc.json",
+   "sha256": "1bf326dac35261805af705762399da17700c6ec7d2e7f83e61816df4ab57947c",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/relevo/cli/config_cli_claude-opus-cc.json (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/relevo/cli_r3.py",
+   "sha256": "e88b7194c3bc3bbb3eb679c29c2a84bc20ac678cedb9e2e876b102bff4e68ef7",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/relevo/cli_r3.py (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/relevo/cli/config_cli_gpt-luna-codex.json",
+   "sha256": "47c7a2fd2c395e14678ece4a5640785b070dece79b49b7c49fd9eb846d75c9ce",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/relevo/cli/config_cli_gpt-luna-codex.json (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/relevo/cli/codex_encierro.sb",
+   "sha256": "39d2346ad7650b7c914a2f53614c848e7194be3511b01a968020e157eb1736d0",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/relevo/cli/codex_encierro.sb (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/relevo/cli/cebo_encierro.txt",
+   "sha256": "2541f5d22c69aec65d89371fed94acd5d8ec8f21cd09f97ba5e13e0c69a9e3c2",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/relevo/cli/cebo_encierro.txt (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/relevo/cli_r3.py",
+   "sha256": "418bb78c925c12601ad3f2eed452e1988727a70104c757a76c998bcea97a8eac",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/relevo/cli_r3.py (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/control_kimi.json",
+   "sha256": "106b684da63a2657106e31e5eb299bc7013e67405734398bd0b0315951dc6200",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/real_replay_2026-12-15/control_kimi.json (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/control_claude-opus-cc.json",
+   "sha256": "b12bc18a8fa596aa155a63582c5c47c1cbd0deea75401adb292555563ef93422",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/real_replay_2026-12-15/control_claude-opus-cc.json (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/control_gpt-luna-codex.json",
+   "sha256": "7125f68b765c6e4a7fad7322166918d32ce9e70b5aa04a0ebc632ef654e12883",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/real_replay_2026-12-15/control_gpt-luna-codex.json (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/salida_kimi.json",
+   "sha256": "db70c66fb6466171dd7537763cd47d9a0d07c63ca8d29d380b44646288e8e5f5",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/real_replay_2026-12-15/salida_kimi.json (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/salida_claude-opus-cc.json",
+   "sha256": "cd800aa30bbb4caaaf83ff4603a622031b05f37cd56ed134da428a11eefdc634",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/real_replay_2026-12-15/salida_claude-opus-cc.json (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/salida_gpt-luna-codex.json",
+   "sha256": "ae56fa2a398a37b0cb110d9fb3c81d2f4b74b0a8c2f301ea42e36013ec5f8ac6",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/real_replay_2026-12-15/salida_gpt-luna-codex.json (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/salida_g1_kimi.json",
+   "sha256": "836396e1663d2c02f94ee27036cb7498db1d90cf16429d246a1d1811db50565e",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/real_replay_2026-12-15/salida_g1_kimi.json (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/salida_g1_claude-opus-cc.json",
+   "sha256": "ca406d84c242fc9778010c4f7f1c1228bcf45d6221e5cbf3bd617db087c03863",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/real_replay_2026-12-15/salida_g1_claude-opus-cc.json (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/salida_g1_gpt-luna-codex.json",
+   "sha256": "9f48b3600547a4f8bea43c542ef527e6f5116597df0b4f72afd91389262dec7e",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/real_replay_2026-12-15/salida_g1_gpt-luna-codex.json (copied 30 December 2026)",
+   "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
   }
  ]
 }

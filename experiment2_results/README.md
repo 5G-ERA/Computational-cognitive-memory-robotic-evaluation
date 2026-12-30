@@ -46,7 +46,9 @@ of it (Supplementary Note 4.5; see the root README,
 [The CCM of this experiment](../README.md#the-ccm-of-this-experiment)). People
 declared all three. The declarations they explored with results in view differed
 in the threshold and the twin gap, among other rules; the recorded outcomes were
-not changed, and no model was told the threshold or could change any of them. The
+not changed, and no model could change any of them. The prompts with which the
+models built their roles and calibrations stated θ = 0.85, the archived gate's
+value; no model was told 0.80. The
 bounds depend on neither the threshold nor the gap. They are constants at the top
 of the script. No dated declaration in this repository fixes that complete set
 of reported values. The simulation-test declarations published here fix θ = 0.85;

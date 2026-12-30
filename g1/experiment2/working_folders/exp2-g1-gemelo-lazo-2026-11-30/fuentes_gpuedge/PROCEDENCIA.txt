@@ -1,0 +1,15 @@
+d880bab0e8d7d0bf6d0535e7748ceb010c5b6024
+ccm/pila-comun-parada
+ M goto.log
+?? calib_luz/2026-11-18/
+?? dataset
+?? logs_parada/
+?? tools/bateria_luz_gemelo.sh
+--- sha256 en gpuedge
+cf0e3051ce28cad6fb226743118cfd1d9e8399af6143eb2d6807e7dbd198389e  src/g1_goto.py
+ffd93dc35cb33c0a507889b06711adab747a535b310234391797620a42d0ae0e  src/g1_sim_adapter.py
+f0a234317e71f8ebb8e3d5b0186ae7a8bc0109ecf30b9c56191f2a97ba1a404f  config/pila_comun_g1.env
+008376a5dd4009e588f07a043573389827ea8a1a4d9226456b6b83f4332ce5d0  summit/ref_map_g1.json
+842cc78c5d64e4a6cd2b4ca7cd5ced136b45e554913755b2fc601923e5ca3d38  /home/ros/g1_sim_docker/g1_ws/src/g1_sim/wor
+--- ¿g1_goto.py es el del commit?
+(vacío = igual que el commit)

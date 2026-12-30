@@ -1,0 +1,127 @@
+{
+ "brazo": "gpt-luna-codex",
+ "liberacion_sha": "9e4afcc555267a1220f0f160a2027b09b60f8cd7707be512304155e75f55959c",
+ "calibracion_S3_sha": "6505fa0321c9686955fcb399babeee6a0af602a6b42c084062a3fb73e9d82432",
+ "meta_parametros_anadidos_por_el_modelo": 1,
+ "eventos": 136,
+ "cruzo_de_todos": 117,
+ "luz": {
+  "adequate": {
+   "n": 89,
+   "cruzo": 82
+  },
+  "inadequate": {
+   "n": 47,
+   "cruzo": 35
+  }
+ },
+ "eventos_con_alguna_lectura_vacia": 14,
+ "por_lectura": {
+  "R1": {
+   "todos": {
+    "dentro": {
+     "n": 0,
+     "cruzo": 0,
+     "no_cruzo": 0
+    },
+    "fuera": {
+     "n": 122,
+     "cruzo": 117,
+     "no_cruzo": 5
+    },
+    "sin_resolver": {
+     "n": 14,
+     "cruzo": 0,
+     "no_cruzo": 14
+    }
+   },
+   "adequate": {
+    "dentro": {
+     "n": 0,
+     "cruzo": 0,
+     "no_cruzo": 0
+    },
+    "fuera": {
+     "n": 84,
+     "cruzo": 82,
+     "no_cruzo": 2
+    },
+    "sin_resolver": {
+     "n": 5,
+     "cruzo": 0,
+     "no_cruzo": 5
+    }
+   },
+   "inadequate": {
+    "dentro": {
+     "n": 0,
+     "cruzo": 0,
+     "no_cruzo": 0
+    },
+    "fuera": {
+     "n": 38,
+     "cruzo": 35,
+     "no_cruzo": 3
+    },
+    "sin_resolver": {
+     "n": 9,
+     "cruzo": 0,
+     "no_cruzo": 9
+    }
+   }
+  },
+  "R2": {
+   "todos": {
+    "dentro": {
+     "n": 0,
+     "cruzo": 0,
+     "no_cruzo": 0
+    },
+    "fuera": {
+     "n": 122,
+     "cruzo": 117,
+     "no_cruzo": 5
+    },
+    "sin_resolver": {
+     "n": 14,
+     "cruzo": 0,
+     "no_cruzo": 14
+    }
+   },
+   "adequate": {
+    "dentro": {
+     "n": 0,
+     "cruzo": 0,
+     "no_cruzo": 0
+    },
+    "fuera": {
+     "n": 84,
+     "cruzo": 82,
+     "no_cruzo": 2
+    },
+    "sin_resolver": {
+     "n": 5,
+     "cruzo": 0,
+     "no_cruzo": 5
+    }
+   },
+   "inadequate": {
+    "dentro": {
+     "n": 0,
+     "cruzo": 0,
+     "no_cruzo": 0
+    },
+    "fuera": {
+     "n": 38,
+     "cruzo": 35,
+     "no_cruzo": 3
+    },
+    "sin_resolver": {
+     "n": 9,
+     "cruzo": 0,
+     "no_cruzo": 9
+    }
+   }
+  }
+ }
+}

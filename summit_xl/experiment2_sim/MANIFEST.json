@@ -5288,6 +5288,132 @@
    "path": "working_folders/exp2-otros-llm-2026-12-13/cruce_laser_2026-12-26/contraste/recuento3.py",
    "sha256": "7c0449500eb345a1f004467e1c6ee09be2d0ae041ab3694c8792aff7148ebe44",
    "origin": "working folder: exp2-otros-llm-2026-12-13/cruce_laser_2026-12-26/contraste/recuento3.py"
+  },
+  {
+   "path": "working_folders/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/vistas/vista_D2-A.jsonl",
+   "sha256": "3ad4e5cb7edc388d61ed5b6c20b78ca70c68ffe5c07408cd7a1b64946246dab9",
+   "origin": "working folder: summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/vistas/vista_D2-A.jsonl (copied 30 December 2026)",
+   "note": "labelled events of the releases, or a file they were built from; copied as is"
+  },
+  {
+   "path": "working_folders/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/vistas/diccionario.json",
+   "sha256": "3c255f5832363860ea7b0c2b1526b0763ff81efca6f5567eddf33abd298a5ab5",
+   "origin": "working folder: summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/vistas/diccionario.json (copied 30 December 2026)",
+   "note": "labelled events of the releases, or a file they were built from; copied as is"
+  },
+  {
+   "path": "working_folders/summit-sim-c123-2026-10-03/F15_waffle/paquete_evidencia_waffle_v0.3.json",
+   "sha256": "e7fd3bedf40fb643b3abe3ba6dd6fc17f0db7f573256d316263643032776cc1b",
+   "origin": "working folder: summit-sim-c123-2026-10-03/F15_waffle/paquete_evidencia_waffle_v0.3.json (copied 30 December 2026)",
+   "note": "labelled events of the releases, or a file they were built from; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-exploracion-limites-2026-12-11/g1_fisico.json",
+   "sha256": "cbb4c284f9f3c77a7622421c417e0ed1500100e6baefe66eb768fb00b8de6fcf",
+   "origin": "working folder: exp2-exploracion-limites-2026-12-11/g1_fisico.json (copied 30 December 2026)",
+   "note": "second count of the physical G1 events (Supplementary Note 4.9); copied as is"
+  },
+  {
+   "path": "working_folders/exp2-exploracion-limites-2026-12-11/segundo_recuento/s3_g1_fisico.json",
+   "sha256": "5c8f396953e0f97e23c4c65a22dce01be5abd1a2b2136966eaac50d9fad43f27",
+   "origin": "working folder: exp2-exploracion-limites-2026-12-11/segundo_recuento/s3_g1_fisico.json (copied 30 December 2026)",
+   "note": "second count of the physical G1 events (Supplementary Note 4.9); copied as is"
+  },
+  {
+   "path": "working_folders/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/VARIANTES.json",
+   "sha256": "a9278711fbd6f3d9262c1e526ebd4a60d0f7655cf1b5cb3b48334e221cb7103c",
+   "origin": "working folder: summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/VARIANTES.json (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.json",
+   "sha256": "a3b62a1843e3aead9c6ed726b3ea8c8f8a8c4eae0a6da4f27930f47712e6fa27",
+   "origin": "working folder: summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.json (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.minimo.json",
+   "sha256": "53fdff6b7bda12b706527d59385d11032d8f006624668398a06b17eb24e24c79",
+   "origin": "working folder: summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.minimo.json (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.sin_reasoning_effort.json",
+   "sha256": "76ec8a9b559661bbfbc0c4a9aeca114409700e39fed639bb15318bae2618dad4",
+   "origin": "working folder: summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.sin_reasoning_effort.json (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.sin_reasoning_effort_temperature.json",
+   "sha256": "047cb2fd38cd2b535bb49d383619328a39478c9cc845c7306fa789b3765cb639",
+   "origin": "working folder: summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.sin_reasoning_effort_temperature.json (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.sin_reasoning_effort_top_p.json",
+   "sha256": "8881831632e148d7ac168e14e92afeb83e512ed45cd089b5e121ab2528230497",
+   "origin": "working folder: summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.sin_reasoning_effort_top_p.json (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.sin_temperature.json",
+   "sha256": "ba52d9e8113376f8f71d73e1b3fee973831b590aafe7284a7ce8b376351db020",
+   "origin": "working folder: summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.sin_temperature.json (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.sin_temperature_top_p.json",
+   "sha256": "d2e257789b4ea6cf424edf5ae8a26ce44cebc2f8a0b22944d371bd4023acbc60",
+   "origin": "working folder: summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.sin_temperature_top_p.json (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.sin_top_p.json",
+   "sha256": "6dc2f76a955b6b6aa69911d4eaae9582c6528f2c38717424e4d69027dcc63ba0",
+   "origin": "working folder: summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5.sin_top_p.json (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5_base.json",
+   "sha256": "baf8c0a27b290a8ee4e84b2277ac998c8781aedaf1edd9e9b56fbc657f38b437",
+   "origin": "working folder: summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/config/config_mantle_kimi-k2.5_base.json (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/MANIFIESTO_kimi-k2.5.json",
+   "sha256": "c5556d52cab15f2b6a42067e24b22b5e09a79712ad2fae7a3e095651d1b238e5",
+   "origin": "working folder: summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/MANIFIESTO_kimi-k2.5.json (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/AUTORIZACION_PLANTILLA.txt",
+   "sha256": "fd3903c0c281c2c36c39a218c43c238d8b89335877d5b9c0979a39bf475e31cf",
+   "origin": "working folder: summit-sim-c123-2026-10-03/sesion_2026-11-26_recogida_v2/c2c3_mantle/kimi-k2.5/AUTORIZACION_PLANTILLA.txt (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/summit-sim-c123-2026-10-03/arnes/arnes_api.py",
+   "sha256": "6dcd1efa16d9c8d9ed3b9e8a3b67247eff23ad8e925749020e6d4ab2bdefde2e",
+   "origin": "working folder: summit-sim-c123-2026-10-03/arnes/arnes_api.py (copied 30 December 2026)",
+   "note": "model configuration or relay client; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-prueba-v11-summit-sim-2026-12-10/salida/RESULTADO_PRUEBA_V11_SUMMIT_SIM.json",
+   "sha256": "2f1180627f26d531a71da0883686f8e27f98a3fca8c12d5fb1866f3d62bf7fe0",
+   "origin": "working folder: exp2-prueba-v11-summit-sim-2026-12-10/salida/RESULTADO_PRUEBA_V11_SUMMIT_SIM.json (copied 30 December 2026)",
+   "note": "result file of the simulated Summit XL test (Supplementary Note 4.3); copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/RESULTADO_PRUEBA_SUMMIT_claude-opus-cc.json",
+   "sha256": "7b768ac8af3176e4843f5764bf3f4a2b2174191e762f5e4b3b5688e80041b29c",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/RESULTADO_PRUEBA_SUMMIT_claude-opus-cc.json (copied 30 December 2026)",
+   "note": "result file of the simulated Summit XL test (Supplementary Note 4.3); copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/RESULTADO_PRUEBA_SUMMIT_gpt-luna-codex.json",
+   "sha256": "5e2a4cc8227866f13d73e08acf40affc9d78a7cc589e2e8ae60b097b7e8ee33c",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/RESULTADO_PRUEBA_SUMMIT_gpt-luna-codex.json (copied 30 December 2026)",
+   "note": "result file of the simulated Summit XL test (Supplementary Note 4.3); copied as is"
   }
  ]
 }

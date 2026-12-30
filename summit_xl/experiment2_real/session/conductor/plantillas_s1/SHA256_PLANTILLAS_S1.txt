@@ -1,0 +1,4 @@
+f74c613ffa2ec2c260defa80eeb0f1b5a85ad91531f70202001360601e2d34d7  c3_frontera_s1_sistema.txt   (de c3_frontera_sistema.txt 01db807cd1c26a71, 2 cambios)
+990c9e19f64263f3a5121ead687cbab3c7aed107a38a73fa583a6f60f9712cd9  c3_frontera_s1_usuario.txt   (de c3_frontera_usuario.txt bf4538a103c17fad, 2 cambios)
+5a0461060c0a887a7cb39f5a5fa14087254961ea1947aa8f72084a7d7915c3ce  c2_frontera_s1_sistema.txt   (de c2_frontera_sistema.txt 9a077eb0cf364f82, 2 cambios)
+3845dda6d8e7697245f0a6795918c7b4524ca51b9ae5b036de03b0715ccaed3a  c2_frontera_s1_usuario.txt   (de c2_frontera_usuario.txt 90626fb00ca81be8, 2 cambios)
