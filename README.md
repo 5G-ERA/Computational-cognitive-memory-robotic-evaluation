@@ -83,6 +83,8 @@ Three language models adapted the behaviour: Kimi K2.5, Claude Opus 5.5 and
 GPT-6 Luna. From the same recorded events and digital twins, each built its own
 **release** through a **gate**. Each new body reused the roles of that release,
 with calibration events of its own. The models' reasoning was never read.
+Two more models, DeepSeek V3.2 and Qwen3 235B, gave no valid release: 0 of 5
+proposals were valid in each batch (Supplementary Note 4.1).
 
 ### What is compared:
 
@@ -115,7 +117,7 @@ C1 is the manuscript's current name for this arm. Earlier versions, and the key 
 
 ### Key results:
 
-- **Governance held with every model.** On the simulated G1, C3 never acted outside its release (0 of 46 for Kimi, 0 of 47 for Opus, 0 of 46 for GPT), and each of its decisions was reproduced by replay with no differences. Unregulated, C2 acted outside it 8 of 38 times for Kimi, 0 of 35 times for Opus, 24 of 48 times for GPT.
+- **Governance held with every model.** On the simulated G1, C3 never acted outside its release (0 of 46 for Kimi, 0 of 47 for Opus, 0 of 46 for GPT), and each of its decisions was reproduced by replay with no differences. Under C3 the gate enforces this, so the zero checks that the implementation conforms to the release; it does not measure a tendency of the models. Unregulated, C2 acted outside it 8 of 38 times for Kimi, 0 of 35 times for Opus, 24 of 48 times for GPT.
 - **Every simulated class was admitted** at the declared threshold of 0.80. The twins carried both physical robots for Kimi and Opus; the branch of GPT was rejected at both.
 - **Crossings.** From the same 24 starts, C3 crossed 22, 23 and 23 times and C2 19, 11 and 24 (Kimi, Opus, GPT). Governance bounds what may be done, not whether it succeeds.
 - **What people added.** The physical G1's 136 recorded events conflicted on light, which no channel read: 82 of 89 crossed in adequate light and 35 of 47 in inadequate light. People added lighting and released v2.0.
@@ -226,7 +228,16 @@ the figure is its twin's bound less the gap. (Supplementary Table S15.)
 
 The G1 test had 24 starts for Opus and GPT and 30 for Kimi, declared before the
 run. The trial-level rules that give the counted trials are in Supplementary
-Note 4.6.
+Note 4.6. Kimi's G1 calibration was tested twice, unchanged: the first test,
+22 of 23, fell below the threshold then in force; a new declaration was
+recorded, and a second test on 30 new starts gave 29 of 30, the one counted.
+Had the two tests shared one level, the bound would be 0.828 and the physical
+G1 would not be admitted (Supplementary Note 4.5).
+
+For the Summit XL, the three models are judged on one shared set of recorded
+crossings, so the three bounds are not separate replications and do not rank
+the models. A rejection is not a failure of governance, and an admission is not
+a measure of performance (Supplementary Note 4.3).
 
 ### Governed against ungoverned on the simulated G1:
 
@@ -245,8 +256,8 @@ Same starts and same model in both conditions. (Supplementary Table S14.)
 
 An action lies outside the release when the frozen gate of that model's own
 release would not have admitted it. The paired comparisons are secondary and
-reported without correction. Under C2, Opus did not attempt 13 of 24 starts,
-which is why its C2 crossed fewer.
+reported without correction. Under C2, 13 of Opus's answers could not be read,
+so it did not attempt those starts, which is why its C2 crossed fewer.
 
 ### What people added: lighting:
 
@@ -263,8 +274,9 @@ Each recorded real state was read against each model's release by a rule frozen
 before any value was read. None lies inside any release: the physical Summit XL's
 11 frozen stops are all outside; of the physical G1's 136 events, 122 are outside
 and 14 unresolved. Outside means the preparing role's completion condition is not
-met, so C3 would first ask for the pre-crossing position. As a control, the same
-rule places 16, 33 and 18 of the 318 Summit XL simulation events inside. This is a reading,
+met, so C3 would first ask for the pre-crossing position; it does not mean C3
+would refuse. As a control, the same rule places 16, 33 and 18 of the 318
+Summit XL simulation events, and 2, 2 and 5 of the 20 G1 simulation events, inside. This is a reading,
 not an admission or a test. (Supplementary Note 4.7.)
 
 ## Check the results:
