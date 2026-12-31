@@ -6058,6 +6058,171 @@
    "edited": true,
    "note": "line 1, the agent's question and Adrián's literal yes, replaced by a neutral line; the other lines unchanged",
    "origin": "working folder: exp2-otros-llm-2026-12-13/qwen3-235b/maquinaria/tandas/real/S1h/AUTORIZACION_E0.txt (copied 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/src/g1_goto.py",
+   "sha256": "cf0e3051ce28cad6fb226743118cfd1d9e8399af6143eb2d6807e7dbd198389e",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, src/g1_goto.py (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/src/g1_sim_adapter.py",
+   "sha256": "ffd93dc35cb33c0a507889b06711adab747a535b310234391797620a42d0ae0e",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, src/g1_sim_adapter.py (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/src/g1_nav_v2.py",
+   "sha256": "5df83f16083dadd944377b212f9979e845d60f932ce91efe8c6ecdefcaa3317d",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, src/g1_nav_v2.py (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/src/g1_metrics.py",
+   "sha256": "feef96323f70b0a7554a45614020719094565d68d285bdbc5693b62d7e62e69f",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, src/g1_metrics.py (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/src/g1_perception.py",
+   "sha256": "7b38e3f856f2e127e51b16ae7eb23d58d3f62d96af3deddd39790aeb29864527",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, src/g1_perception.py (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/src/g1_meta2_bridge.py",
+   "sha256": "1b9bf452bee3f5226387d71dae6c1fa409ce854add064d6e957571bf15ea172f",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, src/g1_meta2_bridge.py (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/src/g1_floorcolor.py",
+   "sha256": "db5327ad67240cf1bbe68c7b6e360b887829f612c17addd1fe505be67f81f692",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, src/g1_floorcolor.py (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/src/g1_particle_filter.py",
+   "sha256": "3af6d3672407da037650014842f0c88a2541735fdf87bb60fe9ba063b77dcfe9",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, src/g1_particle_filter.py (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/src/g1_spill_model.py",
+   "sha256": "a004056b5f103ef93dd74d53552dd819d0ca5de6a1027333d884866e9a8870f8",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, src/g1_spill_model.py (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/src/dcc_roles.py",
+   "sha256": "bbe5b38993bbb259685e556d217a7afb27343410aab73d27e7ff31a7257ee8d4",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, src/dcc_roles.py (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/src/vox_rayos.py",
+   "sha256": "d35ae17ca41a2908892a84f9f089d1debd245e0dd1cb3eba90d61effa0c2eaa6",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, src/vox_rayos.py (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/src/perception_server.py",
+   "sha256": "f74a9a952eb2d426337d5ebc462fbbea18422c55472a7f60d773eb18f833ddce",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, src/perception_server.py (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/meta-reasoner-2.0/meta_reasoner_2_0.py",
+   "sha256": "5152eddf54c9a29390799699f0536044ec414354db7ab499b2d29afd845c8aa3",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, meta-reasoner-2.0/meta_reasoner_2_0.py (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/sim/emulador_deteccion.py",
+   "sha256": "234bb284aeba5bb8fcfc595844eb5e7cc72a123d1a7b69735e46b7a618d5ea3a",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, sim/emulador_deteccion.py (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/sim/nav_map_lab.json",
+   "sha256": "3b3f77a776cb09c5dffee6ad6d03136d22916f448af75b06d45838314cf4e47c",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, sim/nav_map_lab.json (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/sim/ref_map_room.json",
+   "sha256": "dfff346f21ad012a77ad8d39f4ca39b1201561397090af8cf246db5da9b2de2a",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, sim/ref_map_room.json (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/sim/waypoints_sim.json",
+   "sha256": "2748a19fecab0a28c1c9624b918773ca7b2871f66f8ac05b3543b9ad3beb85d9",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, sim/waypoints_sim.json (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/tools/detecta_carril.py",
+   "sha256": "767313d786cdd08ebf5d420d8026ffe504208d04c37d1ee9b0bbde521ceb638a",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, tools/detecta_carril.py (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/tools/semaforo_robot.py",
+   "sha256": "64b1360e5bddd1e5945da66f40219f47b69f24bb5db1bc4ef46688c102a73c5d",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, tools/semaforo_robot.py (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/tools/pila_comun.sh",
+   "sha256": "e53b4a736e2cf3cb6ea0cb74bd7884a94cd82a65e90abf12494caf224d1b7764",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, tools/pila_comun.sh (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/tools/pila_parada.sh",
+   "sha256": "de983732faf77f83ec5f6386addf21d8333e78a10d47a9b0b9d6fa110d7e2d25",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, tools/pila_parada.sh (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/config/pila_comun_g1.env",
+   "sha256": "f0a234317e71f8ebb8e3d5b0186ae7a8bc0109ecf30b9c56191f2a97ba1a404f",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, config/pila_comun_g1.env (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/config/canal_suelo_CANDIDATA.json",
+   "sha256": "d2f2952d407f7c24afac4c674621438a5a8411cf5041a374fd243f5de4b5b606",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, config/canal_suelo_CANDIDATA.json (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/config/config_meta2_g1door.json",
+   "sha256": "f50c2fc29dc61652bdca74e35f81b8449e72139a88fc053df133053a8be8aaa1",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, config/config_meta2_g1door.json (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/config/emulador_atlas_CANDIDATA.json",
+   "sha256": "4ba89e4fd59463876fca2bc620a99720995111387292bdaa0914fc47d0cdf753",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, config/emulador_atlas_CANDIDATA.json (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/data/floorcolor_calib.json",
+   "sha256": "fd07d26ce13360291e98d3ca3f100ce1ef39c7e9afa830f709fc3e37676081c0",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, data/floorcolor_calib.json (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/data/nav_map.json",
+   "sha256": "7534b0c6f2a3eb168912d8cd2ad36556df1d484f08bfa81ac6329ae04c611df1",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, data/nav_map.json (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/data/reloc_cloud.json",
+   "sha256": "8e26279ee924e1ff0188ebde45e90b84a636507d4ca8b3b832190a63c9a5bdac",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, data/reloc_cloud.json (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/data/waypoints.json",
+   "sha256": "a9c75858235c2da856fa7c8eafbcb5d770f4a81e515d2fd01b7b1d77824c493c",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, data/waypoints.json (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/summit/ref_map_g1.json",
+   "sha256": "008376a5dd4009e588f07a043573389827ea8a1a4d9226456b6b83f4332ce5d0",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, summit/ref_map_g1.json (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/requirements.txt",
+   "sha256": "742e2fffc623de5206cd5e277721b2c8132cc49bb6a2c935f5ffc2c964b5f7bb",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, requirements.txt (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/requirements-perception.txt",
+   "sha256": "b84f185f97864254c8bf132b7ed9ed478110c863e6bd4dd6783981ce37df1921",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, requirements-perception.txt (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/dataset/objetos_vistos.json",
+   "sha256": "4a9871616681e21f5b48cf0bec412cd96bc7bd98e85bb51ec0164ea8901bf3e4",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, dataset/objetos_vistos.json (git archive, 31 December 2026)"
   }
  ]
 }

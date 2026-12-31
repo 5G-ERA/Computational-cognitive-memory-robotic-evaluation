@@ -7,8 +7,8 @@ physical G1. Comments are mostly in Spanish.
 
 Files are copied **byte for byte** from the working folders where they ran and
 from the GPU workstation that hosts the twin. [`MANIFEST.json`](MANIFEST.json)
-gives the SHA-256 and the origin of each of the 1,149 files. Many are the same
-file in several folders (590 distinct files): each round and each model arm
+gives the SHA-256 and the origin of each of the 1,182 files. Many are the same
+file in several folders (618 distinct files): each round and each model arm
 carried its own copy of the machinery. Twenty-one files are edited copies, each
 marked `edited` in the manifest with the hash of the original and a note of what
 changed: the seventeen authorisation records of the construction batches (the
@@ -27,17 +27,38 @@ words.
 | [`arranca_gemelo.sh`](gpuedge/arranca_gemelo.sh) | Starts the twin: loads the image if missing, starts the container, launches the lab world headless, and installs rosbridge |
 | [`g1_ws/src/g1_sim/`](gpuedge/g1_ws/src/g1_sim/) | The twin package: launch files, the lab and room worlds, the base URDF |
 | [`g1_ws/src/setup_g1.sh`](gpuedge/g1_ws/src/setup_g1.sh), [`regen_g1_nav.sh`](gpuedge/g1_ws/src/regen_g1_nav.sh) | Workspace setup and regeneration of the navigation URDF |
+| [`g1_ws/src/g1_description_files.txt`](gpuedge/g1_ws/src/g1_description_files.txt) | The files of Unitree's G1 description in the twin's workspace, each with its git blob id and source, to check a rebuilt copy |
 
 Not copied:
 
 - `g1_description`, Unitree's description of the G1 (URDF and MJCF) with its
   meshes: 112 MB, BSD-3-Clause.
+  - **Where it comes from.** Its 209 files from Unitree are identical to
+    `robots/g1_description` of [unitree_ros](https://github.com/unitreerobotics/unitree_ros)
+    at commit `d6f13aad60320ce1d60a07b82a76b5a553f2a0a9` (18 June 2026). This
+    was checked file by file, by git blob id. The folder stays the same until
+    the next change to it, on 20 July 2026.
+  - **What the setup adds.** `setup_g1.sh` writes `package.xml` and
+    `CMakeLists.txt`. The navigation URDF is equal to
+    [`first_design/sim/g1_nav.urdf`](../../first_design/sim/g1_nav.urdf).
+  - **To rebuild it.** Clone unitree_ros into `g1_ws/src`, check out that
+    commit, run `setup_g1.sh` there, and compare the result with
+    `g1_description_files.txt`. These steps were not tried.
 - The twin's container image (`g1sim:humble`), which is the original image from
   June 2026. It is never rebuilt, because a rebuilt image behaves differently: see
   [`first_design/sim/REPRODUCIBILITY.md`](../../first_design/sim/REPRODUCIBILITY.md).
   It is published unchanged in GitHub's container registry (see
   [The twin's container image](#the-twins-container-image)).
 - The workspace's `build/`, `install/` and `log/`.
+
+### [`g1_stack_d880bab/`](g1_stack_d880bab/README.md): the G1 stack
+
+The files of the G1 navigation stack that the runs import and open, at commit
+`d880bab`, the commit the runtime checks. There are 33 files, laid out as in the
+stack's repository and exported from the GPU workstation; the commit is not on
+GitHub. The folder's README says how the files were chosen and what was left
+out. A run from this copy records another commit, so it fails the runtime's
+integrity check.
 
 ### [`working_folders/`](working_folders/): the rounds, by folder and date
 
@@ -147,12 +168,15 @@ which the twin configuration cites, is here too.
 - Credentials. A pattern scan finds no keys, tokens or account identifiers in
   these files; the simulation relays read their keys from the environment.
 
-To launch the G1 runs you need more than this code: the twin image (published,
-see below) and the robot description listed above, and access to the models. Also missing: the G1 stack at
-commit d880bab, which the runtime checks (only `g1_goto.py` is copied, in
-`working_folders/exp2-g1-real-llm-2026-12-18/pila/d880bab/`), with its
-configuration; the prompts and the frozen model configurations; and the events
-and trial records. Many scripts hold absolute paths of the machines where they
+To launch the G1 runs you need more than this code:
+
+- the twin image, which is published (see below);
+- Unitree's G1 description, from the source and commit given above;
+- access to the models.
+
+The G1 stack at commit `d880bab` is in [`g1_stack_d880bab/`](g1_stack_d880bab/README.md).
+Also missing: the prompts and the frozen model configurations, and the trial
+records of the tests. Many scripts hold absolute paths of the machines where they
 ran.
 
 ## The twin's container image
