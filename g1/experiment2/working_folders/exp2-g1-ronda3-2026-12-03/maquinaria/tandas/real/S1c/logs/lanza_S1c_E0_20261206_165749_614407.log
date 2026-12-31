@@ -1,0 +1,31 @@
+inicio 2026-12-06 16:57:49 CET · kimi-k2.5 · C3 S1c E0 · REAL (Bedrock, punto mantle) · /Users/adrianlendinezibanez/Documents/_agentes/bedrock_exp2_2026-11-27/con_bedrock.sh · reserva 45 × 0.2110 $ + complemento 1.0631 $ (por llamada, con este mensaje: 0.2569 $) · llevamos 7.14 de 70.00 $
+con_bedrock: reservados 9.50 $ (45 llamadas); total 16.64 de 70.00 $
+{"k": 1, "turno": 1, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 24053, "tokens_out": 11758, "separacion": "OK"}
+{"k": 1, "turno": 2, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 24949, "tokens_out": 2754, "separacion": "OK"}
+{"k": 1, "turno": 3, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 25735, "tokens_out": 1727, "separacion": "OK"}
+{"k": 1, "turno": 4, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 26558, "tokens_out": 2614, "separacion": "OK"}
+{"k": 1, "turno": 5, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 27377, "tokens_out": 1842, "separacion": "OK"}
+{"k": 1, "turno": 6, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 28212, "tokens_out": 1135, "separacion": "OK"}
+{"k": 1, "turno": 7, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 29064, "tokens_out": 1465, "separacion": "OK"}
+{"k": 1, "turno": 8, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 29812, "tokens_out": 974, "separacion": "OK"}
+{"k": 1, "turno": 9, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 30723, "tokens_out": 1398, "separacion": "OK"}
+{"episodio": 1, "codigo": "OK", "turnos": 9, "evaluaciones": 8}
+{"k": 2, "turno": 1, "estado": "TIMEOUT", "modelo": null, "finish": null, "tokens_in": null, "tokens_out": null, "separacion": "NO_APLICA"}
+{"episodio": 2, "codigo": "transporte_TIMEOUT", "turnos": 1, "evaluaciones": 0}
+{"k": 3, "turno": 1, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 24053, "tokens_out": 18603, "separacion": "OK"}
+{"k": 3, "turno": 2, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 24990, "tokens_out": 9711, "separacion": "OK"}
+{"episodio": 3, "codigo": "turno_mal_formado", "turnos": 2, "evaluaciones": 1}
+{"k": 4, "turno": 1, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 24053, "tokens_out": 17552, "separacion": "OK"}
+{"k": 4, "turno": 2, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 25082, "tokens_out": 5010, "separacion": "OK"}
+{"k": 4, "turno": 3, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 26150, "tokens_out": 1222, "separacion": "OK"}
+{"k": 4, "turno": 4, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 26933, "tokens_out": 8949, "separacion": "OK"}
+{"k": 4, "turno": 5, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 27854, "tokens_out": 2667, "separacion": "OK"}
+{"episodio": 4, "codigo": "turno_mal_formado", "turnos": 5, "evaluaciones": 4}
+{"k": 5, "turno": 1, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 24053, "tokens_out": 21027, "separacion": "OK"}
+{"k": 5, "turno": 2, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 25190, "tokens_out": 1428, "separacion": "OK"}
+{"k": 5, "turno": 3, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 26084, "tokens_out": 5722, "separacion": "OK"}
+{"k": 5, "turno": 4, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 26995, "tokens_out": 3771, "separacion": "OK"}
+{"k": 5, "turno": 5, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 27911, "tokens_out": 1520, "separacion": "SIN_TEXTO"}
+{"episodio": 5, "codigo": "razonamiento_sin_separar", "turnos": 5, "evaluaciones": 4}
+fin de las llamadas 2026-12-06 17:51:48 CET rc=0
+{"tanda": "S1c", "paso": "E0", "estado": "PENDIENTE_E1", "escalon": "E0", "k_de_n": "4 de 5", "validas": 0, "codigos": ["E01:OK/desacuerdo_s1", "E02:transporte_TIMEOUT/sin_salida", "E03:turno_mal_formado/sin_salida", "E04:turno_mal_formado/sin_salida", "E05:razonamiento_sin_separar/sin_salida"], "estructura": {"grupos": [], "mayor": 0, "pasa": false}, "particion": null, "medoide": null, "congeladas": null}

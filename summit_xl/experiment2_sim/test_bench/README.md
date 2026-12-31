@@ -26,8 +26,10 @@ folder `no_usado/`.
 To run the test you also need what is not in this repository:
 
 - ROS 2 Humble with Nav2, as on gpuedge. `banco.sh` also sources
-  `~/summit_sim2d_v2/teb_ws/install/setup.bash`, a workspace on gpuedge that is
-  not in this repository.
+  `~/summit_sim2d_v2/teb_ws/install/setup.bash`, a workspace on gpuedge with the
+  TEB local planner. The test's parameters select DWB, and `banco.sh` carries on
+  if that workspace is missing, so the test should not need it; that was not
+  tried. Its build is in [`../teb_build/`](../teb_build/README.md).
 
 The evaluation
 (`../working_folders/exp2-prueba-v11-summit-sim-2026-12-10/guiones/evalua_pa.py`)

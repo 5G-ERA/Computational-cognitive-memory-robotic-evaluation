@@ -1,0 +1,8 @@
+inicio 2026-12-14 20:29:03 CET · gpt-luna-codex · C3 S3 E0 · REAL · BRAZO CLI EXPLORATORIO (I297): /opt/homebrew/bin/codex, modelo pedido gpt-6-luna, ancla de la sonda (la CLI no lo dice) · sin Bedrock ni reserva · como mucho 5 llamadas
+{"k": 1, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 8857, "tokens_out": 16402, "separacion": "OK"}
+{"k": 2, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 8857, "tokens_out": 8412, "separacion": "OK"}
+{"k": 3, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 8857, "tokens_out": 8346, "separacion": "OK"}
+{"k": 4, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 8857, "tokens_out": 14755, "separacion": "OK"}
+{"k": 5, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 8857, "tokens_out": 10505, "separacion": "OK"}
+fin de las llamadas 2026-12-14 20:46:56 CET rc=0
+{"tanda": "S3", "paso": "E0", "estado": "CONGELADA", "escalon": "E0", "k_de_n": "5 de 5", "validas": 5, "codigos": ["E01:OK/OK", "E02:OK/OK", "E03:OK/OK", "E04:OK/OK", "E05:OK/OK"], "estructura": null, "particion": null, "usada": 0, "congeladas": {"calibracion_S3.json": "6505fa0321c9686955fcb399babeee6a0af602a6b42c084062a3fb73e9d82432", "CONGELADA_S3.json": "94a58a53b4921f42e76e270a4c1371bc0859eae78aecf79067f2eaffc71372d5"}}

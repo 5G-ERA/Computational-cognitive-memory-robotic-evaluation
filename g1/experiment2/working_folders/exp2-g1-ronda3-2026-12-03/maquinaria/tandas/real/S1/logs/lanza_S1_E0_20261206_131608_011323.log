@@ -1,0 +1,9 @@
+inicio 2026-12-06 13:16:08 CET · kimi-k2.5 · C3 S1 E0 · REAL (Bedrock, punto mantle) · /Users/adrianlendinezibanez/Documents/_agentes/bedrock_exp2_2026-11-27/con_bedrock.sh · reserva 5 × 0.2110 $ + complemento 0.0055 $ (por llamada, con este mensaje: 0.2121 $) · llevamos 5.02 de 70.00 $
+con_bedrock: reservados 1.06 $ (5 llamadas); total 6.08 de 70.00 $
+{"k": 1, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 23502, "tokens_out": 17343, "separacion": "OK"}
+{"k": 2, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 23502, "tokens_out": 13097, "separacion": "OK"}
+{"k": 3, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 23502, "tokens_out": 15810, "separacion": "OK"}
+{"k": 4, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 23502, "tokens_out": 13846, "separacion": "OK"}
+{"k": 5, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 23502, "tokens_out": 14554, "separacion": "OK"}
+fin de las llamadas 2026-12-06 13:26:02 CET rc=0
+{"tanda": "S1", "paso": "E0", "estado": "PENDIENTE_E1", "escalon": "E0", "k_de_n": "4 de 5", "validas": 0, "codigos": ["E01:OK/desacuerdo_s1", "E02:OK/desacuerdo_s1", "E03:OK/desacuerdo_s1", "E04:OK/desacuerdo_s1", "E05:OK/desacuerdo_s1"], "estructura": {"grupos": [], "mayor": 0, "pasa": false}, "particion": null, "medoide": null, "congeladas": null}

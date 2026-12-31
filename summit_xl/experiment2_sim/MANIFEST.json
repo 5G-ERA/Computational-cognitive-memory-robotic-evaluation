@@ -5666,6 +5666,16 @@
    "sha256": "4fd595bbaee3564238efcf05f4b0784e72c6cc2c97b7b49da12b489960c745b2",
    "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b21.json (copied 31 December 2026)",
    "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "teb_build/compila_teb_usuario.sh",
+   "sha256": "f055884b4e7fbbea68100edb3ef66e82b5d8e97c3191b2e74704be2ca57f2408",
+   "origin": "gpuedge: ~/summit_sim2d_v2/compila_teb_usuario.sh (copied 31 December 2026)"
+  },
+  {
+   "path": "teb_build/versiones.txt",
+   "sha256": "b76d24c807b0ad478e12184dcc18c31b6c9c43c27407752326ed8060ce626331",
+   "origin": "gpuedge: ~/summit_sim2d_v2/teb_ws/versiones.txt (copied 31 December 2026)"
   }
  ]
 }

@@ -1,0 +1,24 @@
+inicio 2026-12-14 19:22:55 CET · gpt-luna-codex · C3 S1h E0 · REAL · BRAZO CLI EXPLORATORIO (I297): /opt/homebrew/bin/codex, modelo pedido gpt-6-luna, ancla de la sonda (la CLI no lo dice) · sin Bedrock ni reserva · como mucho 45 llamadas
+{"k": 1, "turno": 1, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 90529, "tokens_out": 12643, "separacion": "OK"}
+{"episodio": 1, "codigo": "turno_mal_formado", "turnos": 1, "evaluaciones": 0}
+{"k": 2, "turno": 1, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 58888, "tokens_out": 7975, "separacion": "OK"}
+{"k": 2, "turno": 2, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 95955, "tokens_out": 11729, "separacion": "OK"}
+{"episodio": 2, "codigo": "OK", "turnos": 2, "evaluaciones": 1}
+{"k": 3, "turno": 1, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 61578, "tokens_out": 9458, "separacion": "OK"}
+{"k": 3, "turno": 2, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 100128, "tokens_out": 10245, "separacion": "OK"}
+{"episodio": 3, "codigo": "OK", "turnos": 2, "evaluaciones": 1}
+{"k": 4, "turno": 1, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 57979, "tokens_out": 4991, "separacion": "OK"}
+{"k": 4, "turno": 2, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 91988, "tokens_out": 9981, "separacion": "OK"}
+{"k": 4, "turno": 3, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 131022, "tokens_out": 14810, "separacion": "OK"}
+{"k": 4, "turno": 4, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 222896, "tokens_out": 19861, "separacion": "OK"}
+{"k": 4, "turno": 5, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 271948, "tokens_out": 21621, "separacion": "OK"}
+{"k": 4, "turno": 6, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 376135, "tokens_out": 24725, "separacion": "OK"}
+{"k": 4, "turno": 7, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 430189, "tokens_out": 27866, "separacion": "OK"}
+{"k": 4, "turno": 8, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 487419, "tokens_out": 32091, "separacion": "OK"}
+{"k": 4, "turno": 9, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 548936, "tokens_out": 39291, "separacion": "OK"}
+{"episodio": 4, "codigo": "OK", "turnos": 9, "evaluaciones": 8}
+{"k": 5, "turno": 1, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 61801, "tokens_out": 9174, "separacion": "OK"}
+{"k": 5, "turno": 2, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 100067, "tokens_out": 10111, "separacion": "OK"}
+{"episodio": 5, "codigo": "OK", "turnos": 2, "evaluaciones": 1}
+fin de las llamadas 2026-12-14 19:49:18 CET rc=0
+{"tanda": "S1h", "paso": "E0", "estado": "CONGELADA", "escalon": "E0", "k_de_n": "3 de 5", "validas": 3, "codigos": ["E01:turno_mal_formado/sin_salida", "E02:OK/OK", "E03:OK/OK", "E04:OK/hecho_fuera_de_familia", "E05:OK/OK"], "estructura": {"grupos": [1, 2], "nota": "sólo descripción: no decide nada (A10)"}, "particion": null, "usada": 1, "congeladas": {"liberacion_v2.json": "9e4afcc555267a1220f0f160a2027b09b60f8cd7707be512304155e75f55959c", "calibracion_S1.json": "ebf2c9d7e1ef93b1692ca387a8fd96613b276fde22a6c79c67a80b5a0567969a", "salida_S1.json": "c987af77e10d892481003c79e74e857b28f1e8271a13663a488da8d03a5d04de", "CONGELADA_S1.json": "f08dd9a97825d8635fe44c3856a656148d1f351608b03217d28d432d6ad6f319"}}

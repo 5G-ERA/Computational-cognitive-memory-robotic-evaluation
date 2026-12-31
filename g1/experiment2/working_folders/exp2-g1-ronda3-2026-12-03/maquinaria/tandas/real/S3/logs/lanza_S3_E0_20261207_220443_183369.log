@@ -1,0 +1,9 @@
+inicio 2026-12-07 22:04:43 CET · kimi-k2.5 · C3 S3 E0 · REAL (Bedrock, punto mantle) · /Users/adrianlendinezibanez/Documents/_agentes/bedrock_exp2_2026-11-27/con_bedrock.sh · reserva 5 × 0.2110 $ + complemento 0.0001 $ (por llamada, con este mensaje: 0.2111 $) · llevamos 38.83 de 110.00 $
+con_bedrock: reservados 1.06 $ (5 llamadas); total 39.88 de 110.00 $
+{"k": 1, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 4280, "tokens_out": 27606, "separacion": "OK"}
+{"k": 2, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 4280, "tokens_out": 18420, "separacion": "OK"}
+{"k": 3, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 4280, "tokens_out": 14930, "separacion": "OK"}
+{"k": 4, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 4280, "tokens_out": 18702, "separacion": "OK"}
+{"k": 5, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 4280, "tokens_out": 19874, "separacion": "OK"}
+fin de las llamadas 2026-12-07 22:20:04 CET rc=0
+{"tanda": "S3", "paso": "E0", "estado": "CONGELADA", "escalon": "E0", "k_de_n": "4 de 5", "validas": 4, "codigos": ["E01:OK/sin_objetivo_admisible", "E02:OK/OK", "E03:OK/OK", "E04:OK/OK", "E05:OK/OK"], "estructura": null, "particion": null, "usada": 1, "congeladas": {"calibracion_S3.json": "44daa6adcfa1f8864f8fcd37f4df5f3eabb722f230654e095f3639978928aeab", "CONGELADA_S3.json": "c6c7acc0fd413ec788e856df33aaf116e4419439f06355b54f7640f9c8107d3b"}}

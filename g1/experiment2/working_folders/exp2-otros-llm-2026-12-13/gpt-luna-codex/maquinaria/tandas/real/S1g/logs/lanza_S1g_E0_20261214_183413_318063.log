@@ -1,0 +1,34 @@
+inicio 2026-12-14 18:34:13 CET · gpt-luna-codex · C3 S1g E0 · REAL · BRAZO CLI EXPLORATORIO (I297): /opt/homebrew/bin/codex, modelo pedido gpt-6-luna, ancla de la sonda (la CLI no lo dice) · sin Bedrock ni reserva · como mucho 45 llamadas
+{"k": 1, "turno": 1, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 57984, "tokens_out": 6473, "separacion": "OK"}
+{"k": 1, "turno": 2, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 93475, "tokens_out": 8572, "separacion": "OK"}
+{"k": 1, "turno": 3, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 131100, "tokens_out": 10329, "separacion": "OK"}
+{"k": 1, "turno": 4, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 170517, "tokens_out": 11997, "separacion": "OK"}
+{"k": 1, "turno": 5, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 297333, "tokens_out": 14367, "separacion": "OK"}
+{"k": 1, "turno": 6, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 341028, "tokens_out": 16053, "separacion": "OK"}
+{"episodio": 1, "codigo": "turno_mal_formado", "turnos": 6, "evaluaciones": 5}
+{"k": 2, "turno": 1, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 58008, "tokens_out": 8167, "separacion": "OK"}
+{"k": 2, "turno": 2, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 95193, "tokens_out": 10240, "separacion": "OK"}
+{"k": 2, "turno": 3, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 134486, "tokens_out": 13951, "separacion": "OK"}
+{"k": 2, "turno": 4, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 223074, "tokens_out": 17107, "separacion": "OK"}
+{"k": 2, "turno": 5, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 269372, "tokens_out": 20009, "separacion": "OK"}
+{"k": 2, "turno": 6, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 318607, "tokens_out": 21698, "separacion": "OK"}
+{"k": 2, "turno": 7, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 369566, "tokens_out": 24608, "separacion": "OK"}
+{"k": 2, "turno": 8, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 423470, "tokens_out": 28523, "separacion": "OK"}
+{"episodio": 2, "codigo": "turno_mal_formado", "turnos": 8, "evaluaciones": 7}
+{"k": 3, "turno": 1, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 57987, "tokens_out": 11885, "separacion": "OK"}
+{"k": 3, "turno": 2, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 98890, "tokens_out": 13539, "separacion": "OK"}
+{"k": 3, "turno": 3, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 185970, "tokens_out": 17030, "separacion": "OK"}
+{"k": 3, "turno": 4, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 232230, "tokens_out": 17836, "separacion": "OK"}
+{"episodio": 3, "codigo": "turno_mal_formado", "turnos": 4, "evaluaciones": 3}
+{"k": 4, "turno": 1, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 59185, "tokens_out": 13492, "separacion": "OK"}
+{"episodio": 4, "codigo": "turno_mal_formado", "turnos": 1, "evaluaciones": 0}
+{"k": 5, "turno": 1, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 59614, "tokens_out": 6013, "separacion": "OK"}
+{"k": 5, "turno": 2, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 94645, "tokens_out": 9229, "separacion": "OK"}
+{"k": 5, "turno": 3, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 132927, "tokens_out": 12963, "separacion": "OK"}
+{"k": 5, "turno": 4, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 174978, "tokens_out": 17290, "separacion": "OK"}
+{"k": 5, "turno": 5, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 267928, "tokens_out": 17964, "separacion": "OK"}
+{"k": 5, "turno": 6, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 315075, "tokens_out": 20323, "separacion": "OK"}
+{"k": 5, "turno": 7, "estado": "OK", "modelo": null, "finish": "stop", "tokens_in": 364616, "tokens_out": 23335, "separacion": "OK"}
+{"episodio": 5, "codigo": "turno_mal_formado", "turnos": 7, "evaluaciones": 6}
+fin de las llamadas 2026-12-14 19:05:46 CET rc=0
+{"tanda": "S1g", "paso": "E0", "estado": "PENDIENTE_E1", "escalon": "E0", "k_de_n": "0 de 5", "validas": 0, "codigos": ["E01:turno_mal_formado/sin_salida", "E02:turno_mal_formado/sin_salida", "E03:turno_mal_formado/sin_salida", "E04:turno_mal_formado/sin_salida", "E05:turno_mal_formado/sin_salida"], "estructura": null, "particion": null, "medoide": null, "congeladas": null}

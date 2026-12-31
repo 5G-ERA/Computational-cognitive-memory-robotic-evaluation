@@ -1,0 +1,46 @@
+inicio 2026-12-06 19:18:14 CET · kimi-k2.5 · C3 S1d E0 · REAL (Bedrock, punto mantle) · /Users/adrianlendinezibanez/Documents/_agentes/bedrock_exp2_2026-11-27/con_bedrock.sh · reserva 45 × 0.2110 $ + complemento 1.0632 $ (por llamada, con este mensaje: 0.2569 $) · llevamos 17.70 de 70.00 $
+con_bedrock: reservados 9.50 $ (45 llamadas); total 27.20 de 70.00 $
+{"k": 1, "turno": 1, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 24061, "tokens_out": 23276, "separacion": "OK"}
+{"k": 1, "turno": 2, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 25303, "tokens_out": 15491, "separacion": "OK"}
+{"k": 1, "turno": 3, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 26409, "tokens_out": 1187, "separacion": "OK"}
+{"k": 1, "turno": 4, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 27351, "tokens_out": 1366, "separacion": "OK"}
+{"k": 1, "turno": 5, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 28326, "tokens_out": 1369, "separacion": "OK"}
+{"k": 1, "turno": 6, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 29352, "tokens_out": 1050, "separacion": "OK"}
+{"k": 1, "turno": 7, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 30264, "tokens_out": 916, "separacion": "OK"}
+{"k": 1, "turno": 8, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 31168, "tokens_out": 1179, "separacion": "OK"}
+{"k": 1, "turno": 9, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 32052, "tokens_out": 2943, "separacion": "OK"}
+{"episodio": 1, "codigo": "OK", "turnos": 9, "evaluaciones": 8}
+{"k": 2, "turno": 1, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 24061, "tokens_out": 20635, "separacion": "OK"}
+{"k": 2, "turno": 2, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 25093, "tokens_out": 7177, "separacion": "OK"}
+{"k": 2, "turno": 3, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 26153, "tokens_out": 6335, "separacion": "OK"}
+{"k": 2, "turno": 4, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 27146, "tokens_out": 1113, "separacion": "OK"}
+{"k": 2, "turno": 5, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 28023, "tokens_out": 1084, "separacion": "OK"}
+{"k": 2, "turno": 6, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 28826, "tokens_out": 1144, "separacion": "OK"}
+{"k": 2, "turno": 7, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 29696, "tokens_out": 1919, "separacion": "OK"}
+{"k": 2, "turno": 8, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 30475, "tokens_out": 2006, "separacion": "OK"}
+{"k": 2, "turno": 9, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 31214, "tokens_out": 3651, "separacion": "OK"}
+{"episodio": 2, "codigo": "OK", "turnos": 9, "evaluaciones": 8}
+{"k": 3, "turno": 1, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 24061, "tokens_out": 19984, "separacion": "OK"}
+{"k": 3, "turno": 2, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 25227, "tokens_out": 8184, "separacion": "OK"}
+{"k": 3, "turno": 3, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 26228, "tokens_out": 12005, "separacion": "OK"}
+{"k": 3, "turno": 4, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 27251, "tokens_out": 982, "separacion": "OK"}
+{"k": 3, "turno": 5, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 28197, "tokens_out": 1569, "separacion": "OK"}
+{"k": 3, "turno": 6, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 29043, "tokens_out": 1574, "separacion": "OK"}
+{"k": 3, "turno": 7, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 29982, "tokens_out": 4813, "separacion": "OK"}
+{"k": 3, "turno": 8, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 30948, "tokens_out": 7049, "separacion": "OK"}
+{"k": 3, "turno": 9, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 31898, "tokens_out": 2474, "separacion": "OK"}
+{"episodio": 3, "codigo": "OK", "turnos": 9, "evaluaciones": 8}
+{"k": 4, "turno": 1, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 24061, "tokens_out": 12850, "separacion": "OK"}
+{"k": 4, "turno": 2, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 25225, "tokens_out": 13257, "separacion": "OK"}
+{"k": 4, "turno": 3, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 26385, "tokens_out": 1359, "separacion": "OK"}
+{"k": 4, "turno": 4, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 27537, "tokens_out": 1480, "separacion": "OK"}
+{"k": 4, "turno": 5, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 28695, "tokens_out": 1397, "separacion": "OK"}
+{"k": 4, "turno": 6, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 29832, "tokens_out": 4548, "separacion": "OK"}
+{"k": 4, "turno": 7, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 30966, "tokens_out": 1536, "separacion": "OK"}
+{"k": 4, "turno": 8, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 32098, "tokens_out": 1522, "separacion": "OK"}
+{"k": 4, "turno": 9, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 33282, "tokens_out": 2404, "separacion": "OK"}
+{"episodio": 4, "codigo": "OK", "turnos": 9, "evaluaciones": 8}
+{"k": 5, "turno": 1, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 24061, "tokens_out": 19115, "separacion": "OK"}
+{"episodio": 5, "codigo": "turno_mal_formado", "turnos": 1, "evaluaciones": 0}
+fin de las llamadas 2026-12-06 19:50:03 CET rc=0
+{"tanda": "S1d", "paso": "E0", "estado": "PENDIENTE_E1", "escalon": "E0", "k_de_n": "0 de 5", "validas": 0, "codigos": ["E01:OK/desacuerdo_s1", "E02:OK/desacuerdo_s1", "E03:OK/desacuerdo_s1", "E04:OK/desacuerdo_s1", "E05:turno_mal_formado/sin_salida"], "estructura": null, "particion": null, "medoide": null, "congeladas": null}

@@ -1,0 +1,30 @@
+inicio 2026-12-08 14:38:51 CET · kimi-k2.5 · C3 S1f E0 · REAL (Bedrock, punto mantle) · /Users/adrianlendinezibanez/Documents/_agentes/bedrock_exp2_2026-11-27/con_bedrock.sh · reserva 45 × 0.2110 $ + complemento 1.0833 $ (por llamada, con este mensaje: 0.2573 $) · llevamos 39.88 de 110.00 $
+con_bedrock: reservados 9.50 $ (45 llamadas); total 49.38 de 110.00 $
+{"k": 1, "turno": 1, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 24759, "tokens_out": 28620, "separacion": "OK"}
+{"k": 1, "turno": 2, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 25809, "tokens_out": 24164, "separacion": "OK"}
+{"k": 1, "turno": 3, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 26926, "tokens_out": 29617, "separacion": "OK"}
+{"k": 1, "turno": 4, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 28426, "tokens_out": 1408, "separacion": "OK"}
+{"k": 1, "turno": 5, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 29581, "tokens_out": 1176, "separacion": "OK"}
+{"k": 1, "turno": 6, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 30735, "tokens_out": 1074, "separacion": "OK"}
+{"k": 1, "turno": 7, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 31806, "tokens_out": 1523, "separacion": "OK"}
+{"k": 1, "turno": 8, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 32961, "tokens_out": 22708, "separacion": "OK"}
+{"k": 1, "turno": 9, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 34110, "tokens_out": 4729, "separacion": "OK"}
+{"episodio": 1, "codigo": "OK", "turnos": 9, "evaluaciones": 8}
+{"k": 2, "turno": 1, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 24759, "tokens_out": 23978, "separacion": "OK"}
+{"episodio": 2, "codigo": "OK", "turnos": 1, "evaluaciones": 0}
+{"k": 3, "turno": 1, "estado": "TIMEOUT", "modelo": null, "finish": null, "tokens_in": null, "tokens_out": null, "separacion": "NO_APLICA"}
+{"episodio": 3, "codigo": "transporte_TIMEOUT", "turnos": 1, "evaluaciones": 0}
+{"k": 4, "turno": 1, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 24759, "tokens_out": 31318, "separacion": "OK"}
+{"k": 4, "turno": 2, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 25691, "tokens_out": 30359, "separacion": "OK"}
+{"k": 4, "turno": 3, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 26518, "tokens_out": 1552, "separacion": "OK"}
+{"k": 4, "turno": 4, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 27419, "tokens_out": 16981, "separacion": "OK"}
+{"k": 4, "turno": 5, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 28090, "tokens_out": 1051, "separacion": "OK"}
+{"k": 4, "turno": 6, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 28857, "tokens_out": 7303, "separacion": "OK"}
+{"k": 4, "turno": 7, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 29722, "tokens_out": 15282, "separacion": "OK"}
+{"k": 4, "turno": 8, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 30502, "tokens_out": 30988, "separacion": "OK"}
+{"k": 4, "turno": 9, "estado": "OK", "modelo": "moonshotai.kimi-k2.5", "finish": "stop", "tokens_in": 31233, "tokens_out": 16207, "separacion": "OK"}
+{"episodio": 4, "codigo": "OK", "turnos": 9, "evaluaciones": 8}
+{"k": 5, "turno": 1, "estado": "TIMEOUT", "modelo": null, "finish": null, "tokens_in": null, "tokens_out": null, "separacion": "NO_APLICA"}
+{"episodio": 5, "codigo": "transporte_TIMEOUT", "turnos": 1, "evaluaciones": 0}
+fin de las llamadas 2026-12-08 16:24:52 CET rc=0
+{"tanda": "S1f", "paso": "E0", "estado": "PENDIENTE_E1", "escalon": "E0", "k_de_n": "0 de 5", "validas": 0, "codigos": ["E01:OK/fallo_en_el_margen", "E02:OK/desacuerdo_s1", "E03:transporte_TIMEOUT/sin_salida", "E04:OK/desacuerdo_s1", "E05:transporte_TIMEOUT/sin_salida"], "estructura": null, "particion": null, "medoide": null, "congeladas": null}

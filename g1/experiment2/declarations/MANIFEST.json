@@ -1,5 +1,5 @@
 {
- "note": "Declarations written and frozen before the runs. Where edited is true, quotes of private messages were replaced by what they asked, in plain words, and original_sha256 is the hash of the frozen file; otherwise the copy is byte for byte.",
+ "note": "Declarations written and frozen before the runs, and the records of the deviations from them. Where edited is true, quotes of private messages were replaced by what they asked or said, in plain words, and original_sha256 is the hash of the file in the working folder; otherwise the copy is byte for byte.",
  "files": [
   {
    "path": "declarations/DECLARATION_G1SIM_FRESH_TEST_30_2026-12-15.md",
@@ -9,9 +9,17 @@
    "edited": true
   },
   {
-   "path": "DEVIATION_1_G1SIM_FRESH_TEST_30_2026-12-15.md",
+   "path": "declarations/DEVIATION_1_G1SIM_FRESH_TEST_30_2026-12-15.md",
    "sha256": "eb27ff3ec5f6d4c7391f188a5f36574c2e061a4ceedbd80103fef65678975783",
    "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/DEVIATION_1_first_start_wrong_relay_folder.md (copied 31 December 2026)"
+  },
+  {
+   "path": "declarations/DEVIATIONS_G2.md",
+   "sha256": "08794ae4e736de5404dc651209e23a71fd7dbfdadfd91725f2606d28118d4454",
+   "original_sha256": "ebdfaa4da9b56c9fcc8fe2b51e956f23d1cd566017499801888ce45d232e94d6",
+   "edited": true,
+   "note": "quotes of private messages replaced by what they said, in plain words",
+   "origin": "working folder: exp2-entregables-renxi-2026-12-10/para_renxi/Experiment2_tester_report_2026-12-11/04_notes/DEVIATIONS_G2.md (copied 31 December 2026)"
   }
  ]
 }

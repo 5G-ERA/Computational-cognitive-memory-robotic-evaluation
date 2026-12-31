@@ -1,0 +1,7 @@
+Sí de Adrián: [literal words withheld: the agent's question and Adrián's yes, given in the chat at the time below]
+Hora: 2026-12-07 22:04:22 CET
+Clave: mantle·kimi-k2.5·C3S3·E0
+Paso: E0 de C3 S3: calibración de S3 (G1 simulado) sobre la v2 congelada (enmienda A16: la primera que pasa, con la zona del meta-parámetro añadido sin fallos y con un éxito seguro), RONDA 3 (5 llamadas, mensaje_sha 6a84beec828bdd0330d2c7ac277189acc6313c0fb50ee4bb0882114773170160)
+Modelo: Kimi K2.5 (Moonshot AI) en Amazon Bedrock por el punto bedrock-mantle (moonshotai.kimi-k2.5, us-east-1; variante «pleno»: 65536 de salida, razonamiento high, temperatura 1, top_p 1, sin semilla) · config sha256 a3b62a1843e3aead9c6ed726b3ea8c8f8a8c4eae0a6da4f27930f47712e6fa27
+Reserva: 0.2111 $ por llamada (24000 × 0.6 + 65536 × 3 $/M) (precios pesimistas de tope.json): con_bedrock.sh reserva 5 × 0.2110 $ y la orden interna, un complemento de 0.0001 $
+Tope: 110 $ (bedrock_exp2_2026-11-27/tope.json); esta orden reserva 5 llamada(s) en el peor caso (más un complemento de 0.0001 $ por la entrada)

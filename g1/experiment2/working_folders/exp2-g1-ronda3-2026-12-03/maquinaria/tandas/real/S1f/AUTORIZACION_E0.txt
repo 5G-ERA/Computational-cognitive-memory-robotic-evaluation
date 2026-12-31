@@ -1,0 +1,7 @@
+Sí de Adrián: [literal words withheld: the agent's question and Adrián's yes, given in the chat at the time below]
+Hora: 2026-12-08 14:38:41 CET
+Clave: mantle·kimi-k2.5·C3S1f·E0
+Paso: E0 de C3 S1f: SEXTO intento de S1 (enmienda A21): la estabilidad del rol con el margen de 2 errores de localización medidos y la zona de al menos 12, con la herramienta de evaluación, RONDA 3 (45 llamadas como mucho: 5 episodios × 9 turnos, con la herramienta de evaluación, mensaje_sha 7fd0778d73ea6f14ec9aeb5e6e1d2cc1e254b8b7ae59f32d5d2ed63bc4273755)
+Modelo: Kimi K2.5 (Moonshot AI) en Amazon Bedrock por el punto bedrock-mantle (moonshotai.kimi-k2.5, us-east-1; variante «pleno»: 65536 de salida, razonamiento high, temperatura 1, top_p 1, sin semilla) · config sha256 a3b62a1843e3aead9c6ed726b3ea8c8f8a8c4eae0a6da4f27930f47712e6fa27
+Reserva: el peor caso de la tanda: 5 episodios × 9 turnos = 45 llamadas; la entrada crece de 27163 a 101083 tokens por turno (el mensaje y, por turno, hasta 8000 de vuelta del modelo y 400 del resultado), con la salida completa (65536): 2.1157 $ por episodio, 10.5787 $ la tanda (precios pesimistas de tope.json): con_bedrock.sh reserva 45 × 0.2110 $ y la orden interna, un complemento de 1.0833 $
+Tope: 110 $ (bedrock_exp2_2026-11-27/tope.json); esta orden reserva 45 llamada(s) en el peor caso (más un complemento de 1.0833 $ por la entrada)

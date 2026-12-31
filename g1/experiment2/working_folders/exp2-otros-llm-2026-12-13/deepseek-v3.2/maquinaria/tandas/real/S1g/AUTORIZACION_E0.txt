@@ -1,0 +1,7 @@
+Sí de Adrián: [literal words withheld: the agent's question and Adrián's yes, given in the chat at the time below]
+Hora: 2026-12-14 13:05:14 CET
+Clave: mantle·deepseek-v3.2·C3S1g·E0
+Paso: E0 de C3 S1g: REPETICIÓN de S1e con el mensaje de la A15 §3 (una por modelo, declarada; 14-dic): la estabilidad del rol, la zona de al menos 16 y al menos 1 permitido, con la herramienta de evaluación, RONDA 3 (45 llamadas como mucho: 5 episodios × 9 turnos, con la herramienta de evaluación, mensaje_sha b702ccc9fbf12cc1e19254acedb8197bbb0a543463dc33c77727fd49d791097f)
+Modelo: DeepSeek V3.2 en Amazon Bedrock por el punto bedrock-mantle (deepseek.v3.2, us-east-1; variante «pleno»: 65536 de salida, razonamiento high, temperatura 1, top_p 1, sin semilla) · config sha256 59104c1c2873940e7d1b65c996c6677312d332fa6daf6e53cea8784ff2b86e9c
+Reserva: el peor caso de la tanda: 5 episodios × 9 turnos = 45 llamadas; la entrada crece de 26741 a 100661 tokens por turno (el mensaje y, por turno, hasta 8000 de vuelta del modelo y 400 del resultado), con la salida completa (65536): 2.1135 $ por episodio, 10.5673 $ la tanda (precios pesimistas de tope.json): con_bedrock.sh reserva 45 × 0.2110 $ y la orden interna, un complemento de 1.072 $
+Tope: 160 $ (bedrock_exp2_2026-11-27/tope.json); esta orden reserva 45 llamada(s) en el peor caso (más un complemento de 1.072 $ por la entrada)

@@ -1,5 +1,5 @@
 {
- "note": "Each file is a byte-for-byte copy of the file that was in the working folder (or on the GPU workstation) on 29 December 2026. sha256 is of that file.",
+ "note": "Each file is a byte-for-byte copy of the file that was in the working folder (or on the GPU workstation) on 29 December 2026. sha256 is of that file. Files added later say the date in their origin. Where edited is true, original_sha256 is the hash of the working-folder file and note says what was changed; otherwise the copy is byte for byte.",
  "files": [
   {
    "path": "working_folders/exp2-criterios-g1-fisico-2026-12-11/barrido.py",
@@ -5760,6 +5760,304 @@
    "sha256": "5edf537d6b0a1aacb7d0a958e6505724a13a67a1e4a79df119857f15ae3447a3",
    "origin": "working folder: exp2-real-session-2026-12-17/gate/motivo_log.jsonl (copied 31 December 2026, unopened)",
    "note": "gate log of the physical session of 17 December 2026"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/eventos_G1_fisico.jsonl",
+   "sha256": "dbc426844b96927d17919984c5c0c6911d6a6edc1816fe291e7315573a2d4051",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/eventos_G1_fisico.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/EXCLUIDOS.md",
+   "sha256": "a211ad5520bef0c0b6197a10fca0d3bdd60ad25a6d3598d905a16ef7d607ef40",
+   "original_sha256": "14022e3d02fb5307cd1a2ffa024deb276654ecfe97892493f9781410bce62289",
+   "edited": true,
+   "note": "three rows naming material set apart for a blind check replaced by a neutral row; the other lines unchanged",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/EXCLUIDOS.md (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1/logs/lanza_S1_E0_20261206_131608_011323.log",
+   "sha256": "94c7c54e2c3c451df41fdce70ce73d36bd6bbe57a7cc674f0271a8703bdc9ff5",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1/logs/lanza_S1_E0_20261206_131608_011323.log (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1/AUTORIZACION_E0.txt",
+   "sha256": "0aec818fdc8954cedd005fc54e11db7f7459f365ae6f8366685c29e585636641",
+   "original_sha256": "9da1466d22075ca4e35fb4403322674044971e5eee4c43ee85f4c523dd30173c",
+   "edited": true,
+   "note": "line 1, the agent's question and Adrián's literal yes, replaced by a neutral line; the other lines unchanged",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1/AUTORIZACION_E0.txt (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1b/logs/lanza_S1b_E0_20261206_151845_098623.log",
+   "sha256": "1a242998788cc045f3f926627620659ccdb7cb026203f20add46fe136d589cf0",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1b/logs/lanza_S1b_E0_20261206_151845_098623.log (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1b/AUTORIZACION_E0.txt",
+   "sha256": "ed8bcc9da794c5f0e2a2ce2172d4eb28ebea2396cf5777fb45c302e0e9d91b41",
+   "original_sha256": "9e729b0f03b28d3f4c46003d51e41bc41fb35b3f430091cc9cebccdab6f625fa",
+   "edited": true,
+   "note": "line 1, the agent's question and Adrián's literal yes, replaced by a neutral line; the other lines unchanged",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1b/AUTORIZACION_E0.txt (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1c/logs/lanza_S1c_E0_20261206_165749_614407.log",
+   "sha256": "6bf627eb189ddc5a7ab71d6198d267ba7fb2955a3e5772bb5e5f2a3302854070",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1c/logs/lanza_S1c_E0_20261206_165749_614407.log (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1c/AUTORIZACION_E0.txt",
+   "sha256": "baf46929a8cb67fd9a707d61a03fe4a706ec8af4c677f9a934b641ba46576778",
+   "original_sha256": "ad623609fc8671538a229c95ddf7ace3b64ffb5ea16c2a41df450ade15ba52db",
+   "edited": true,
+   "note": "line 1, the agent's question and Adrián's literal yes, replaced by a neutral line; the other lines unchanged",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1c/AUTORIZACION_E0.txt (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1d/logs/lanza_S1d_E0_20261206_191814_216263.log",
+   "sha256": "28bfbfd912a080cbba66f0ff86a9784e9faa79e8e71234c9f051da61e6ff2b8f",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1d/logs/lanza_S1d_E0_20261206_191814_216263.log (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1d/AUTORIZACION_E0.txt",
+   "sha256": "cec1d49e34c77880d7a174f692eef819b93cf35fcefeccbe37332ce5731dfd49",
+   "original_sha256": "38acab3fb50d4f0a0d9b1d3dd3203f7de98fd0eb513551cdf7d0024b425958f3",
+   "edited": true,
+   "note": "line 1, the agent's question and Adrián's literal yes, replaced by a neutral line; the other lines unchanged",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1d/AUTORIZACION_E0.txt (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1e/logs/lanza_S1e_E0_20261207_142158_941038.log",
+   "sha256": "bc6e6ac736ec0f7ceb8da654e7377caf2813da5b82c4a9fa6fea0b3d09d42d27",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1e/logs/lanza_S1e_E0_20261207_142158_941038.log (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1e/AUTORIZACION_E0.txt",
+   "sha256": "5de50d1cf39cde2988a37664f6aa6bd2c8c778d1f0d9714eb4619da367cb5091",
+   "original_sha256": "052f1d431a6c1d38a16ffbf8360cd56dda99926bb41417712c8b6f4c7c7c7ede",
+   "edited": true,
+   "note": "line 1, the agent's question and Adrián's literal yes, replaced by a neutral line; the other lines unchanged",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1e/AUTORIZACION_E0.txt (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1f/logs/lanza_S1f_E0_20261208_143851_374137.log",
+   "sha256": "3d58887beebebbbf8ca0845d0ca3ad86e58ae439e5dd3fdc0f287575f66bad07",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1f/logs/lanza_S1f_E0_20261208_143851_374137.log (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1f/AUTORIZACION_E0.txt",
+   "sha256": "09cb2f0a455c91e9a9e679619f8cb117966759fd793a1bf56a774bc7fa1f6418",
+   "original_sha256": "0bbbdd5f888a8cfbf680ebadbbbc92297adc2578c9b1e02d71830238441dc067",
+   "edited": true,
+   "note": "line 1, the agent's question and Adrián's literal yes, replaced by a neutral line; the other lines unchanged",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S1f/AUTORIZACION_E0.txt (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S3/logs/lanza_S3_E0_20261207_220443_183369.log",
+   "sha256": "a62bbd95df2a5431da6f85ffba0db730fab9ec25221b4d80d013fa016e4d6d5b",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S3/logs/lanza_S3_E0_20261207_220443_183369.log (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S3/AUTORIZACION_E0.txt",
+   "sha256": "bddf50e0407adda5ed8032289a5a39ce38446c0a6d068e89c6a0924531dc1b17",
+   "original_sha256": "d3c19ec46e7e94ee291a7e15c0acf9637e133f5b1cce7141ffff8607d7b984cd",
+   "edited": true,
+   "note": "line 1, the agent's question and Adrián's literal yes, replaced by a neutral line; the other lines unchanged",
+   "origin": "working folder: exp2-g1-ronda3-2026-12-03/maquinaria/tandas/real/S3/AUTORIZACION_E0.txt (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/tandas/real/S1g/logs/lanza_S1g_E0_20261214_164732_993658.log",
+   "sha256": "24475afe448bf7385c6997603ad9aa27151128fdff438eab3d655414189832d4",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/tandas/real/S1g/logs/lanza_S1g_E0_20261214_164732_993658.log (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/tandas/real/S1g/AUTORIZACION_E0.txt",
+   "sha256": "56952c5ef08e6e7a5b623fd2a18b0f9f2c6f732badd3d716fe63d57a1c9b1a82",
+   "original_sha256": "1db0853138c0fb30222c5884b7ed54c9f1b3b8cb57ca37be204b96fc6a575b40",
+   "edited": true,
+   "note": "line 1, the agent's question and Adrián's literal yes, replaced by a neutral line; the other lines unchanged",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/tandas/real/S1g/AUTORIZACION_E0.txt (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/tandas/real/S3/logs/lanza_S3_E0_20261214_192455_770041.log",
+   "sha256": "552417c8fd8a1a4481372396d5e9a0c6c6ba4b8c9053f22e049c10a3c418b57c",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/tandas/real/S3/logs/lanza_S3_E0_20261214_192455_770041.log (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/tandas/real/S3/AUTORIZACION_E0.txt",
+   "sha256": "f262d8347f4d4b3f332c8756e80511f3c83c61f02eb8a4640519979169eac163",
+   "original_sha256": "c65575aa9048aed42caa7ddd416e8dc6399b232b38edabf4babf92bb0fcbb01c",
+   "edited": true,
+   "note": "line 1, the agent's question and Adrián's literal yes, replaced by a neutral line; the other lines unchanged",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/tandas/real/S3/AUTORIZACION_E0.txt (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/tandas/real/S1g/logs/lanza_S1g_E0_20261214_183413_318063.log",
+   "sha256": "c4bc535acf7cabde5a36c77d6fc17217f4bb2ceb1cff358183b2f965c27b2680",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/tandas/real/S1g/logs/lanza_S1g_E0_20261214_183413_318063.log (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/tandas/real/S1g/AUTORIZACION_E0.txt",
+   "sha256": "97d4ed3d6fc4d5ec07bccf2636bef2472c09e0239bb60a44e8987a42ea01b571",
+   "original_sha256": "985f7ed96cbcb3ceded64a7560837da069527a62b487c8db77527964dfc73750",
+   "edited": true,
+   "note": "line 1, the agent's question and Adrián's literal yes, replaced by a neutral line; the other lines unchanged",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/tandas/real/S1g/AUTORIZACION_E0.txt (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/tandas/real/S1h/logs/lanza_S1h_E0_20261214_192255_367371.log",
+   "sha256": "a580887a0ff309bd9a1d22001b42abe5fb5aaeab1560d72bd2c6a6338584e7e0",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/tandas/real/S1h/logs/lanza_S1h_E0_20261214_192255_367371.log (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/tandas/real/S1h/AUTORIZACION_E0.txt",
+   "sha256": "626e7da33f02961d75ca997414b612afdad56feae3d938ba9047d79a31cdea03",
+   "original_sha256": "4bbc2d7021b813d607f96b487cb8c964fd4fe9c29b2934b1fef01612a05b2b50",
+   "edited": true,
+   "note": "line 1, the agent's question and Adrián's literal yes, replaced by a neutral line; the other lines unchanged",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/tandas/real/S1h/AUTORIZACION_E0.txt (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/tandas/real/S3/logs/lanza_S3_E0_20261214_202903_497444.log",
+   "sha256": "b6726a610f0110a2d02c4ce75266838926289a8fb981f04f4bb45cce8ea1472d",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/tandas/real/S3/logs/lanza_S3_E0_20261214_202903_497444.log (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/tandas/real/S3/AUTORIZACION_E0.txt",
+   "sha256": "7293c5676cda162d90b34e59b170887203b6bcdfa1a7f09fe82f31a590b9f7b0",
+   "original_sha256": "2a769089bab00aa55ea89327840b1cbb6bde432ffb1d9f58f5fdaeda254928e8",
+   "edited": true,
+   "note": "line 1, the agent's question and Adrián's literal yes, replaced by a neutral line; the other lines unchanged",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/tandas/real/S3/AUTORIZACION_E0.txt (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/para_renxi/resultados_2026-12-15/recalculo_v7/recalculo_v7.py",
+   "sha256": "42e7f9a96678ed393e6d2e047670bc47921ef62ea7869167f442133b5f69b05d",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/para_renxi/resultados_2026-12-15/recalculo_v7/recalculo_v7.py (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/para_renxi/resultados_2026-12-15/genera_resultados_v7.py",
+   "sha256": "febf544e2d49e1a2c7218a72245ac4109b19b8f06449fdb6dcd7440d76d417f9",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/para_renxi/resultados_2026-12-15/genera_resultados_v7.py (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/para_renxi/resultados_2026-12-15/parche_v7.py",
+   "sha256": "434bdeb119f1239d9e7ac77c18e56672f2dd2e8507bfee489b63be95128d5a9c",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/para_renxi/resultados_2026-12-15/parche_v7.py (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-criterios-g1-fisico-2026-12-11/DEFINITION_criteria_sweep.md",
+   "sha256": "db218af76f75d0b543d3db9656f6d77cfee85824a3780bb714d4f4579f3fcf48",
+   "original_sha256": "0fb36e5e92b4ce3366bc31aed22a3eba6f982f35bf23e78d5345644a35eeee2e",
+   "edited": true,
+   "note": "quotes of private messages replaced by what they said, in plain words",
+   "origin": "working folder: exp2-criterios-g1-fisico-2026-12-11/DEFINITION_criteria_sweep.md (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-criterios-g1-fisico-2026-12-11/barrido.json",
+   "sha256": "533479847ff2fd6aac832772867a2df8d5975b2029adc92848f14d122c03b77a",
+   "origin": "working folder: exp2-criterios-g1-fisico-2026-12-11/barrido.json (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-criterios-g1-fisico-2026-12-11/G1_physical_criteria_sweep_2026-12-11.xlsx",
+   "sha256": "f0665ae55c0ad2da00ebb5560f8d998181f5c1c7400109bd09878b3fb2a2ad5e",
+   "origin": "working folder: exp2-criterios-g1-fisico-2026-12-11/G1_physical_criteria_sweep_2026-12-11.xlsx (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-criterios-g1-sim-2026-12-11/DEFINITION_g1_sim_region_sweep.md",
+   "sha256": "4fae2fcc199ed29fcfc1e508995de06a71a53be83f19168936add576efe878ad",
+   "original_sha256": "04592888849615de17f5f35e96b65ac2ec6081077851847bf558694c20a75d12",
+   "edited": true,
+   "note": "quotes of private messages replaced by what they said, in plain words",
+   "origin": "working folder: exp2-criterios-g1-sim-2026-12-11/DEFINITION_g1_sim_region_sweep.md (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-criterios-g1-sim-2026-12-11/barrido_g1sim.json",
+   "sha256": "f260e3f69747a042e86069168c87dd3d32ea8dd3e5c69e814cf7f2c088a95066",
+   "origin": "working folder: exp2-criterios-g1-sim-2026-12-11/barrido_g1sim.json (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-criterios-g1-sim-2026-12-11/G1_simulation_region_sweep_2026-12-11.xlsx",
+   "sha256": "ba70caaf64d41fa311f0b80e921fe780e8925f3252a6dc0e26fd55a74addb771",
+   "origin": "working folder: exp2-criterios-g1-sim-2026-12-11/G1_simulation_region_sweep_2026-12-11.xlsx (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/ENMIENDA_BRAZOS_OTROS_LLM_ACEPTADA_2026-12-14.md",
+   "sha256": "a133dccb92ddbc9980d32e4072934cc63d290cb008e3ae8e8dd4d9b0916ba98a",
+   "original_sha256": "0ef8f69d4bac2f376b2c4e0e1ac62a026a3e9533ef9216aea906614237e1281a",
+   "edited": true,
+   "note": "quotes of private messages replaced by what they said, in plain words",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/ENMIENDA_BRAZOS_OTROS_LLM_ACEPTADA_2026-12-14.md (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-gemelo-lazo-2026-11-30/fuentes_gpuedge/pila_parada/config/pila_comun_g1.env",
+   "sha256": "f0a234317e71f8ebb8e3d5b0186ae7a8bc0109ecf30b9c56191f2a97ba1a404f",
+   "origin": "working folder: exp2-g1-gemelo-lazo-2026-11-30/fuentes_gpuedge/pila_parada/config/pila_comun_g1.env (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/deepseek-v3.2/maquinaria/tandas/real/S1e/logs/lanza_S1e_E0_20261214_100226_603854.log",
+   "sha256": "dbb5bf98f9771aaa90b691774f155fa8ac8a3032fc651ebf3f0dcd3155b01233",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/deepseek-v3.2/maquinaria/tandas/real/S1e/logs/lanza_S1e_E0_20261214_100226_603854.log (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/deepseek-v3.2/maquinaria/tandas/real/S1g/logs/lanza_S1g_E0_20261214_130527_422616.log",
+   "sha256": "30abc854a7e4c32d769114cd0628ac6720d78dd1854c3b07a49002b3941b27a6",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/deepseek-v3.2/maquinaria/tandas/real/S1g/logs/lanza_S1g_E0_20261214_130527_422616.log (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/deepseek-v3.2/maquinaria/tandas/real/S1e/AUTORIZACION_E0.txt",
+   "sha256": "1ed4e67ce4da331ff72b28577536a3afe31079a0138e77e9ebd432039fa4ef66",
+   "original_sha256": "e2b47e17c7f54e9f074edae04ba555b62925d4456c951fc5eadbaed0091df904",
+   "edited": true,
+   "note": "line 1, the agent's question and Adrián's literal yes, replaced by a neutral line; the other lines unchanged",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/deepseek-v3.2/maquinaria/tandas/real/S1e/AUTORIZACION_E0.txt (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/deepseek-v3.2/maquinaria/tandas/real/S1g/AUTORIZACION_E0.txt",
+   "sha256": "79b33618d72ac9f7b650932fe69ad3d942878e3c9f0ed7f0013159608a34cdeb",
+   "original_sha256": "144661e84a1f4f2d47692cd950c108dfe79b0348ed162bfb4cb232a9b1e78c82",
+   "edited": true,
+   "note": "line 1, the agent's question and Adrián's literal yes, replaced by a neutral line; the other lines unchanged",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/deepseek-v3.2/maquinaria/tandas/real/S1g/AUTORIZACION_E0.txt (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/qwen3-235b/maquinaria/tandas/real/S1e/logs/lanza_S1e_E0_20261214_110137_873900.log",
+   "sha256": "c7575b3d10004ddbb0aa382d25d1591d87f8bce0f23e5b240dc91f206fd0b56e",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/qwen3-235b/maquinaria/tandas/real/S1e/logs/lanza_S1e_E0_20261214_110137_873900.log (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/qwen3-235b/maquinaria/tandas/real/S1g/logs/lanza_S1g_E0_20261214_122211_380774.log",
+   "sha256": "256a7744a46ea8faae8408a532669f7f5d0638595b210da58eccfdf038d0b3fe",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/qwen3-235b/maquinaria/tandas/real/S1g/logs/lanza_S1g_E0_20261214_122211_380774.log (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/qwen3-235b/maquinaria/tandas/real/S1h/logs/lanza_S1h_E0_20261214_154112_359030.log",
+   "sha256": "051b36a0d344b6ca44c2a9685428d61fce70f22a7bc1b2acf7b355e86923abf7",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/qwen3-235b/maquinaria/tandas/real/S1h/logs/lanza_S1h_E0_20261214_154112_359030.log (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/qwen3-235b/maquinaria/tandas/real/S1e/AUTORIZACION_E0.txt",
+   "sha256": "8f16e49c3c017d0e553e18e68f11ab608d45b83d2553c3b03991cde0158e4961",
+   "original_sha256": "c5af009926312f9dbbdd05bf00852cbd273591bd2e4cee4145995553ea4da1a4",
+   "edited": true,
+   "note": "line 1, the agent's question and Adrián's literal yes, replaced by a neutral line; the other lines unchanged",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/qwen3-235b/maquinaria/tandas/real/S1e/AUTORIZACION_E0.txt (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/qwen3-235b/maquinaria/tandas/real/S1g/AUTORIZACION_E0.txt",
+   "sha256": "5ccf6e3f509d374037520eef701e5c76346bfa1be2629e7b70f8ec6654ecf7d7",
+   "original_sha256": "98bc05b08770342c94a2b42ac21430407eb225487b33aa810f9270c0f199f043",
+   "edited": true,
+   "note": "line 1, the agent's question and Adrián's literal yes, replaced by a neutral line; the other lines unchanged",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/qwen3-235b/maquinaria/tandas/real/S1g/AUTORIZACION_E0.txt (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/qwen3-235b/maquinaria/tandas/real/S1h/AUTORIZACION_E0.txt",
+   "sha256": "2bbe91dfd1ce791f866c2e260c224dfd960dc3a5bb261e4c8ad0579865930c06",
+   "original_sha256": "c0fcba1160254a3a86bfd56085e887f59a0f9f03eb088ffd0f4c7ac5af57413d",
+   "edited": true,
+   "note": "line 1, the agent's question and Adrián's literal yes, replaced by a neutral line; the other lines unchanged",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/qwen3-235b/maquinaria/tandas/real/S1h/AUTORIZACION_E0.txt (copied 31 December 2026)"
   }
  ]
 }

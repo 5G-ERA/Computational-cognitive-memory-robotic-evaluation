@@ -1,0 +1,27 @@
+inicio 2026-12-14 13:05:27 CET · deepseek-v3.2 · C3 S1g E0 · REAL (Bedrock, punto mantle) · /Users/adrianlendinezibanez/Documents/_agentes/bedrock_exp2_2026-11-27/con_bedrock.sh · reserva 45 × 0.2110 $ + complemento 1.072 $ (por llamada, con este mensaje: 0.2571 $) · llevamos 107.09 de 160.00 $
+con_bedrock: reservados 9.50 $ (45 llamadas); total 116.58 de 160.00 $
+{"k": 1, "turno": 1, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 24819, "tokens_out": 8280, "separacion": "OK"}
+{"episodio": 1, "codigo": "turno_mal_formado", "turnos": 1, "evaluaciones": 0}
+{"k": 2, "turno": 1, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 24819, "tokens_out": 21546, "separacion": "OK"}
+{"k": 2, "turno": 2, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 25911, "tokens_out": 15028, "separacion": "OK"}
+{"k": 2, "turno": 3, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 27089, "tokens_out": 2989, "separacion": "OK"}
+{"k": 2, "turno": 4, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 28181, "tokens_out": 3286, "separacion": "OK"}
+{"k": 2, "turno": 5, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 29245, "tokens_out": 24188, "separacion": "OK"}
+{"k": 2, "turno": 6, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 30373, "tokens_out": 11933, "separacion": "OK"}
+{"k": 2, "turno": 7, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 31496, "tokens_out": 14819, "separacion": "OK"}
+{"k": 2, "turno": 8, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 32614, "tokens_out": 7228, "separacion": "OK"}
+{"k": 2, "turno": 9, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 33708, "tokens_out": 36180, "separacion": "OK"}
+{"episodio": 2, "codigo": "OK", "turnos": 9, "evaluaciones": 8}
+{"k": 3, "turno": 1, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 24819, "tokens_out": 19845, "separacion": "OK"}
+{"episodio": 3, "codigo": "turno_mal_formado", "turnos": 1, "evaluaciones": 0}
+{"k": 4, "turno": 1, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 24819, "tokens_out": 9417, "separacion": "OK"}
+{"k": 4, "turno": 2, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 25852, "tokens_out": 2359, "separacion": "OK"}
+{"k": 4, "turno": 3, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 26928, "tokens_out": 6809, "separacion": "OK"}
+{"k": 4, "turno": 4, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 28108, "tokens_out": 25059, "separacion": "OK"}
+{"k": 4, "turno": 5, "estado": "TIMEOUT", "modelo": null, "finish": null, "tokens_in": null, "tokens_out": null, "separacion": "NO_APLICA"}
+{"episodio": 4, "codigo": "transporte_TIMEOUT", "turnos": 5, "evaluaciones": 4}
+{"k": 5, "turno": 1, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 24819, "tokens_out": 32480, "separacion": "OK"}
+{"k": 5, "turno": 2, "estado": "TIMEOUT", "modelo": null, "finish": null, "tokens_in": null, "tokens_out": null, "separacion": "NO_APLICA"}
+{"episodio": 5, "codigo": "transporte_TIMEOUT", "turnos": 2, "evaluaciones": 1}
+fin de las llamadas 2026-12-14 14:51:52 CET rc=0
+{"tanda": "S1g", "paso": "E0", "estado": "PENDIENTE_E1", "escalon": "E0", "k_de_n": "0 de 5", "validas": 0, "codigos": ["E01:turno_mal_formado/sin_salida", "E02:OK/desacuerdo_s1", "E03:turno_mal_formado/sin_salida", "E04:transporte_TIMEOUT/sin_salida", "E05:transporte_TIMEOUT/sin_salida"], "estructura": null, "particion": null, "medoide": null, "congeladas": null}

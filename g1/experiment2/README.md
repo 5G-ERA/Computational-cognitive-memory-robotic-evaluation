@@ -7,9 +7,14 @@ physical G1. Comments are mostly in Spanish.
 
 Files are copied **byte for byte** from the working folders where they ran and
 from the GPU workstation that hosts the twin. [`MANIFEST.json`](MANIFEST.json)
-gives the SHA-256 and the origin of each of the 1,102 files. Many are the same
-file in several folders (543 distinct files): each round and each model arm
-carried its own copy of the machinery.
+gives the SHA-256 and the origin of each of the 1,149 files. Many are the same
+file in several folders (590 distinct files): each round and each model arm
+carried its own copy of the machinery. Twenty-one files are edited copies, each
+marked `edited` in the manifest with the hash of the original and a note of what
+changed: the seventeen authorisation records of the construction batches (the
+agent's question and the literal yes withheld), `EXCLUIDOS.md` (three rows
+withheld), and three documents whose quotes of private messages are in plain
+words.
 
 **This copy has not been run from the repository.**
 
@@ -59,15 +64,18 @@ This README does not map each figure of the paper to the run that produced it.
 ## Declarations
 
 [`declarations/`](declarations/) holds the declaration of the test on 30 new
-starts (15 December), frozen before the first trial. Quotes of private messages
-are replaced by what they asked, in plain words; its
-[`MANIFEST.json`](declarations/MANIFEST.json) keeps the hash of the frozen
-original.
+starts (15 December), frozen before the first trial, its Deviation 1, and
+`DEVIATIONS_G2.md`, the list of how the third round departed from its
+preregistration, written on 11 December. Quotes of private messages are replaced
+by what they asked or said, in plain words; its
+[`MANIFEST.json`](declarations/MANIFEST.json) keeps the hash of each original.
+The amendment that added the other model arms (14 December) is in
+`working_folders/exp2-otros-llm-2026-12-13/`.
 
 Not here yet:
 
 - The 25 amendments of the third round's preregistration. They are not needed to
-  run the code.
+  run the code; `DEVIATIONS_G2.md` lists what they changed.
 - The declarations of the physical-G1 sessions with the models, which stayed
   drafts: their date and approver are still "TBD".
 
@@ -110,8 +118,8 @@ which the twin configuration cites, is here too.
 - Six scripts that build or inherit release v2.0
   (`exp2-real-transfer-2026-12-12/parte0/construye_v2_0*.py` and
   `hereda_v2_0*.py`). They are held back until people decide.
-- The trial records, the run logs and the physical G1's 136 labelled events.
-  Included and copied as is: the 318 Summit XL and 20 G1 simulation events the
+- The trial records, and the run logs other than those named here. Included and
+  copied as is: the 318 Summit XL and 20 G1 simulation events the
   releases were built and calibrated on (`working_folders/exp2-g1-ronda3-2026-12-03/eventos/`)
   and the files they were built from; the 24 files whose hashes
   `experiment2_results/counts.json` records; the second count of the physical G1
@@ -127,8 +135,11 @@ which the twin configuration cites, is here too.
   (`despliegue_r3/ACTA_R3.json`). For the physical G1's 136 events, the rules
   fixed for them, the two amendments to those rules, the extraction and
   classification files and the 101 runs of September 2026 from the GPU
-  workstation (the classification file names 47 of them) are in `working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/`;
-  the labelled events are not. The five physical G1 runs of 17 December, with no
+  workstation (the classification file names 47 of them) are in `working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/`,
+  and the 136 labelled events (`eventos_G1_fisico.jsonl`) in the folder above it.
+  The logs and authorisation records of the construction batches are in each
+  arm's `maquinaria/tandas/real/`, with the literal yes withheld from the
+  authorisation records. The five physical G1 runs of 17 December, with no
   model, and the gate's two logs of that session (copied unopened) are in
   `working_folders/exp2-real-session-2026-12-17/`. Deviation 1 of
   the test on 30 new starts is in [`declarations/`](declarations/).

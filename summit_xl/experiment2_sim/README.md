@@ -6,7 +6,7 @@ navigation, recording the events, the runs through the relays to the models, the
 test of the releases, the recounts and the bounds. Comments are mostly in Spanish.
 
 [`MANIFEST.json`](MANIFEST.json) gives the SHA-256 and the origin of each of the
-980 files.
+982 files.
 
 - **Each distinct file is stored once.** The sessions copied the same scripts
   into many run folders; `same_file_also_at` lists the other places where the
@@ -16,6 +16,9 @@ test of the releases, the recounts and the bounds. Comments are mostly in Spanis
 
 The simulator and the bench that ran the December test, with its maps, launch
 scripts, trial lists and batches, are in [`test_bench/`](test_bench/), with their own manifest.
+The bench scripts source a workspace with the TEB local planner, built from
+source. The December test does not use it: its parameters select DWB. The build
+script, its versions and the build steps are in [`teb_build/`](teb_build/README.md).
 
 **This copy has not been run from the repository.**
 
@@ -64,8 +67,9 @@ are not here: they are not needed to rerun the tests.
   [`../../g1/experiment2/`](../../g1/experiment2/README.md#frozen-releases-and-calibrations).
 - Records and data: raw run folders, events, labels, logs, results. In
   `working_folders/` only code and configuration were copied (`.py`, `.sh`,
-  `.yaml`, `.yml`, `.urdf`, `.world`, `.sdf`); `test_bench/` also has its maps and
-  JSON inputs.
+  `.yaml`, `.yml`, `.urdf`, `.world`, `.sdf`), and the 42 zone files of the
+  model-arm test (`prueba_summit_brazos_2026-12-15/salida/`); `test_bench/` also
+  has its maps and JSON inputs.
 - Python virtual environments, internal reviews, dated dry runs, scratch folders,
   drafts, backups and notes.
 - Credentials. A pattern scan finds no keys, tokens or account identifiers in

@@ -1,0 +1,7 @@
+Sí de Adrián: [literal words withheld: the agent's question and Adrián's yes, given in the chat at the time below]
+Hora: 2026-12-06 19:18:02 CET
+Clave: mantle·kimi-k2.5·C3S1d·E0
+Paso: E0 de C3 S1d: REPETICIÓN de S1c (enmienda A6), revisión v1 → v2 y calibración de S1, con la herramienta de evaluación arreglada, RONDA 3 (45 llamadas como mucho: 5 episodios × 9 turnos, con la herramienta de evaluación, mensaje_sha 26c1508004b3cf97123be480c8015f4b7259dadfa5936c4706dd181fd3982eac)
+Modelo: Kimi K2.5 (Moonshot AI) en Amazon Bedrock por el punto bedrock-mantle (moonshotai.kimi-k2.5, us-east-1; variante «pleno»: 65536 de salida, razonamiento high, temperatura 1, top_p 1, sin semilla) · config sha256 a3b62a1843e3aead9c6ed726b3ea8c8f8a8c4eae0a6da4f27930f47712e6fa27
+Reserva: el peor caso de la tanda: 5 episodios × 9 turnos = 45 llamadas; la entrada crece de 26418 a 100338 tokens por turno (el mensaje y, por turno, hasta 8000 de vuelta del modelo y 400 del resultado), con la salida completa (65536): 2.1117 $ por episodio, 10.5586 $ la tanda (precios pesimistas de tope.json): con_bedrock.sh reserva 45 × 0.2110 $ y la orden interna, un complemento de 1.0632 $
+Tope: 70 $ (bedrock_exp2_2026-11-27/tope.json); esta orden reserva 45 llamada(s) en el peor caso (más un complemento de 1.0632 $ por la entrada)

@@ -1,0 +1,17 @@
+inicio 2026-12-14 10:02:26 CET · deepseek-v3.2 · C3 S1e E0 · REAL (Bedrock, punto mantle) · /Users/adrianlendinezibanez/Documents/_agentes/bedrock_exp2_2026-11-27/con_bedrock.sh · reserva 45 × 0.2110 $ + complemento 1.0711 $ (por llamada, con este mensaje: 0.257 $) · llevamos 72.62 de 160.00 $
+con_bedrock: reservados 9.50 $ (45 llamadas); total 82.12 de 160.00 $
+{"k": 1, "turno": 1, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 24791, "tokens_out": 9387, "separacion": "OK"}
+{"episodio": 1, "codigo": "turno_mal_formado", "turnos": 1, "evaluaciones": 0}
+{"k": 2, "turno": 1, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 24791, "tokens_out": 11396, "separacion": "OK"}
+{"episodio": 2, "codigo": "turno_mal_formado", "turnos": 1, "evaluaciones": 0}
+{"k": 3, "turno": 1, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 24791, "tokens_out": 10179, "separacion": "OK"}
+{"k": 3, "turno": 2, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 25725, "tokens_out": 10848, "separacion": "OK"}
+{"k": 3, "turno": 3, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 26659, "tokens_out": 13020, "separacion": "OK"}
+{"k": 3, "turno": 4, "estado": "TIMEOUT", "modelo": null, "finish": null, "tokens_in": null, "tokens_out": null, "separacion": "NO_APLICA"}
+{"episodio": 3, "codigo": "transporte_TIMEOUT", "turnos": 4, "evaluaciones": 3}
+{"k": 4, "turno": 1, "estado": "TIMEOUT", "modelo": null, "finish": null, "tokens_in": null, "tokens_out": null, "separacion": "NO_APLICA"}
+{"episodio": 4, "codigo": "transporte_TIMEOUT", "turnos": 1, "evaluaciones": 0}
+{"k": 5, "turno": 1, "estado": "OK", "modelo": "deepseek.v3.2", "finish": "stop", "tokens_in": 24791, "tokens_out": 5476, "separacion": "OK"}
+{"episodio": 5, "codigo": "turno_mal_formado", "turnos": 1, "evaluaciones": 0}
+fin de las llamadas 2026-12-14 10:57:09 CET rc=0
+{"tanda": "S1e", "paso": "E0", "estado": "PENDIENTE_E1", "escalon": "E0", "k_de_n": "0 de 5", "validas": 0, "codigos": ["E01:turno_mal_formado/sin_salida", "E02:turno_mal_formado/sin_salida", "E03:transporte_TIMEOUT/sin_salida", "E04:transporte_TIMEOUT/sin_salida", "E05:turno_mal_formado/sin_salida"], "estructura": null, "particion": null, "medoide": null, "congeladas": null}

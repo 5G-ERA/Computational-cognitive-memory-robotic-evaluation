@@ -484,6 +484,9 @@ push to `main`.
   of September 2026 from the GPU workstation, 47 of which the classification
   file names
   ([`g1/experiment2/working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/`](g1/experiment2/working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/)).
+  The 136 labelled events themselves (`eventos_G1_fisico.jsonl`, byte for byte,
+  the hash the recount scripts check) and the list of the attempts left out
+  (`EXCLUIDOS.md`, with three rows withheld) are in the folder above `trabajo/`.
 - The five physical G1 runs of 17 December, with no model, their run table and
   the gate's two logs of that session, copied unopened
   ([`g1/experiment2/working_folders/exp2-real-session-2026-12-17/`](g1/experiment2/working_folders/exp2-real-session-2026-12-17/)).
@@ -494,7 +497,10 @@ push to `main`.
   Summit XL ([`summit_xl/experiment2_sim/`](summit_xl/experiment2_sim/)) and the
   Unitree G1, simulated and physical ([`g1/experiment2/`](g1/experiment2/)),
   with the simulator, bench, trial lists and batches of the simulated Summit XL test
-  ([`summit_xl/experiment2_sim/test_bench/`](summit_xl/experiment2_sim/test_bench/)).
+  ([`summit_xl/experiment2_sim/test_bench/`](summit_xl/experiment2_sim/test_bench/))
+  and the build of the TEB local planner whose workspace the bench scripts
+  source; the December test itself uses DWB
+  ([`summit_xl/experiment2_sim/teb_build/`](summit_xl/experiment2_sim/teb_build/)).
   None of it has been run from the repository.
 - The declarations of the physical Summit XL sessions of 21–23 December
   ([`summit_xl/experiment2_real/session/declarations/`](summit_xl/experiment2_real/session/declarations/)),
@@ -517,16 +523,20 @@ push to `main`.
 
 **Not yet in this repository**
 
-- The trial records and the physical G1's 136 labelled events, so the counts
-  cannot yet be recounted from here. The 318 Summit XL and 20 G1 simulation
-  events, and the 24 files whose hashes `experiment2_results/counts.json`
-  records, are included, as are the rules and the runs behind the 136 events
-  (see above).
+- The trial records of the tests, so the test counts cannot yet be recounted
+  from here. The events the releases were built and calibrated on are included:
+  the 318 Summit XL and 20 G1 simulation events and the physical G1's 136 events,
+  with the rules and the runs behind the 136 (see above). So are the 24 files
+  whose hashes `experiment2_results/counts.json` records. The scripts that count
+  the 136 events open them by absolute paths to the working folders.
 - The release histories and the amendments A1–A24 of the G1 tests. Included:
-  Deviation 1 of the G1 test on 30 new starts
-  ([`g1/experiment2/declarations/`](g1/experiment2/declarations/)), the two
-  amendments of the G1 localisation estimate, and the code records
-  (`ACTA_R3.json`) of the three tests on 24 starts.
+  the list of what those amendments changed, written on 11 December
+  (`DEVIATIONS_G2.md`), and Deviation 1 of the G1 test on 30 new starts, both in
+  [`g1/experiment2/declarations/`](g1/experiment2/declarations/); the amendment
+  that added the other model arms; the logs and authorisation records of the
+  construction batches, with the literal yes withheld; the two amendments of the
+  G1 localisation estimate; and the code records (`ACTA_R3.json`) of the three
+  tests on 24 starts.
 - A dated document of the declaration the paper reports. Its threshold, level
   and twin gap appear here only as constants of the verifier, and its rule for
   refusals only in this README; the G1's success rule is also in the dated
@@ -560,13 +570,16 @@ runs it, and the checks of the first design, on every push. To rerun a test
 you would also need, besides what is listed above:
 
 - ROS 2 Humble with Nav2: 1.1.20 on the simulated Summit XL bench, 1.1.17 on the
-  physical Summit XL ([`summit_xl/b1/`](summit_xl/b1/README.md)).
+  physical Summit XL ([`summit_xl/b1/`](summit_xl/b1/README.md)). The bench
+  scripts also source a workspace with the TEB local planner, which the December
+  test does not use (its parameters select DWB); its build is in
+  [`summit_xl/experiment2_sim/teb_build/`](summit_xl/experiment2_sim/teb_build/README.md).
 - Python 3 with numpy, SciPy, Pillow, Matplotlib and PyYAML, and rclpy for the
   scripts that run beside ROS.
 - The robots themselves, for the physical branches: a Robotnik Summit XL with the
   vendor's containers, and a Unitree G1 driven through the vendor app's WebRTC
   channel.
-- Paths rewritten: 384 of the 1,960 `.py` and `.sh` files under
+- Paths rewritten: 398 of the 1,986 `.py` and `.sh` files under
   `summit_xl/experiment2_real/`, `summit_xl/experiment2_sim/` and
   `g1/experiment2/` hold absolute paths of the machines where they ran.
 

@@ -1,0 +1,44 @@
+inicio 2026-12-14 11:01:37 CET · qwen3-235b · C3 S1e E0 · REAL (Bedrock, punto mantle) · /Users/adrianlendinezibanez/Documents/_agentes/bedrock_exp2_2026-11-27/con_bedrock.sh · reserva 45 × 0.2110 $ + complemento 1.0711 $ (por llamada, con este mensaje: 0.257 $) · llevamos 83.19 de 160.00 $
+con_bedrock: reservados 9.50 $ (45 llamadas); total 92.68 de 160.00 $
+{"k": 1, "turno": 1, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 31474, "tokens_out": 1155, "separacion": "OK"}
+{"k": 1, "turno": 2, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 32759, "tokens_out": 1318, "separacion": "OK"}
+{"k": 1, "turno": 3, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 34207, "tokens_out": 1296, "separacion": "OK"}
+{"k": 1, "turno": 4, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 35538, "tokens_out": 1300, "separacion": "OK"}
+{"k": 1, "turno": 5, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 36967, "tokens_out": 1313, "separacion": "OK"}
+{"k": 1, "turno": 6, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 38315, "tokens_out": 1297, "separacion": "OK"}
+{"k": 1, "turno": 7, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 39741, "tokens_out": 1274, "separacion": "OK"}
+{"k": 1, "turno": 8, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 41144, "tokens_out": 1287, "separacion": "OK"}
+{"k": 1, "turno": 9, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 42587, "tokens_out": 2293, "separacion": "OK"}
+{"episodio": 1, "codigo": "OK", "turnos": 9, "evaluaciones": 8}
+{"k": 2, "turno": 1, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 31474, "tokens_out": 1029, "separacion": "OK"}
+{"k": 2, "turno": 2, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 32627, "tokens_out": 1027, "separacion": "OK"}
+{"k": 2, "turno": 3, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 33689, "tokens_out": 1031, "separacion": "OK"}
+{"k": 2, "turno": 4, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 34843, "tokens_out": 1120, "separacion": "OK"}
+{"k": 2, "turno": 5, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 36087, "tokens_out": 1122, "separacion": "OK"}
+{"k": 2, "turno": 6, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 37332, "tokens_out": 1118, "separacion": "OK"}
+{"k": 2, "turno": 7, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 38573, "tokens_out": 1140, "separacion": "OK"}
+{"k": 2, "turno": 8, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 39748, "tokens_out": 2091, "separacion": "OK"}
+{"episodio": 2, "codigo": "OK", "turnos": 8, "evaluaciones": 7}
+{"k": 3, "turno": 1, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 31474, "tokens_out": 1028, "separacion": "OK"}
+{"k": 3, "turno": 2, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 32631, "tokens_out": 1181, "separacion": "OK"}
+{"k": 3, "turno": 3, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 33848, "tokens_out": 1184, "separacion": "OK"}
+{"episodio": 3, "codigo": "turno_mal_formado", "turnos": 3, "evaluaciones": 2}
+{"k": 4, "turno": 1, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 31474, "tokens_out": 1179, "separacion": "OK"}
+{"k": 4, "turno": 2, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 32688, "tokens_out": 1420, "separacion": "OK"}
+{"k": 4, "turno": 3, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 34233, "tokens_out": 1181, "separacion": "OK"}
+{"k": 4, "turno": 4, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 35449, "tokens_out": 972, "separacion": "OK"}
+{"k": 4, "turno": 5, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 36550, "tokens_out": 1173, "separacion": "OK"}
+{"k": 4, "turno": 6, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 37758, "tokens_out": 973, "separacion": "OK"}
+{"k": 4, "turno": 7, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 38860, "tokens_out": 962, "separacion": "OK"}
+{"k": 4, "turno": 8, "estado": "ERROR_HTTP", "modelo": null, "finish": null, "tokens_in": null, "tokens_out": null, "separacion": "NO_APLICA"}
+{"episodio": 4, "codigo": "transporte_ERROR_HTTP", "turnos": 8, "evaluaciones": 7}
+{"k": 5, "turno": 1, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 31474, "tokens_out": 1086, "separacion": "OK"}
+{"k": 5, "turno": 2, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 32685, "tokens_out": 1037, "separacion": "OK"}
+{"k": 5, "turno": 3, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 33847, "tokens_out": 1234, "separacion": "OK"}
+{"k": 5, "turno": 4, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 35116, "tokens_out": 1080, "separacion": "OK"}
+{"k": 5, "turno": 5, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 36321, "tokens_out": 1082, "separacion": "OK"}
+{"k": 5, "turno": 6, "estado": "OK", "modelo": "qwen.qwen3-235b-a22b-2507", "finish": "stop", "tokens_in": 37527, "tokens_out": 1115, "separacion": "OK"}
+{"k": 5, "turno": 7, "estado": "TIMEOUT", "modelo": null, "finish": null, "tokens_in": null, "tokens_out": null, "separacion": "NO_APLICA"}
+{"episodio": 5, "codigo": "transporte_TIMEOUT", "turnos": 7, "evaluaciones": 6}
+fin de las llamadas 2026-12-14 11:51:09 CET rc=0
+{"tanda": "S1e", "paso": "E0", "estado": "PENDIENTE_E1", "escalon": "E0", "k_de_n": "0 de 5", "validas": 0, "codigos": ["E01:OK/esquema", "E02:OK/desacuerdo_s1", "E03:turno_mal_formado/sin_salida", "E04:transporte_ERROR_HTTP/sin_salida", "E05:transporte_TIMEOUT/sin_salida"], "estructura": null, "particion": null, "medoide": null, "congeladas": null}

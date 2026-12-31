@@ -1,0 +1,8 @@
+inicio 2026-12-14 19:24:55 CET · claude-opus-cc · C3 S3 E0 · REAL · BRAZO CLI EXPLORATORIO (I297): /Users/adrianlendinezibanez/.local/bin/claude, modelo pedido opus, ancla de la sonda claude-opus-5-5 · sin Bedrock ni reserva · como mucho 5 llamadas
+{"k": 1, "estado": "OK", "modelo": "claude-opus-5-5", "finish": "stop", "tokens_in": 6445, "tokens_out": 2831, "separacion": "OK"}
+{"k": 2, "estado": "OK", "modelo": "claude-opus-5-5", "finish": "stop", "tokens_in": 6445, "tokens_out": 2583, "separacion": "OK"}
+{"k": 3, "estado": "OK", "modelo": "claude-opus-5-5", "finish": "stop", "tokens_in": 6445, "tokens_out": 2885, "separacion": "OK"}
+{"k": 4, "estado": "OK", "modelo": "claude-opus-5-5", "finish": "stop", "tokens_in": 6445, "tokens_out": 3227, "separacion": "OK"}
+{"k": 5, "estado": "OK", "modelo": "claude-opus-5-5", "finish": "stop", "tokens_in": 6445, "tokens_out": 2991, "separacion": "OK"}
+fin de las llamadas 2026-12-14 19:27:03 CET rc=0
+{"tanda": "S3", "paso": "E0", "estado": "CONGELADA", "escalon": "E0", "k_de_n": "5 de 5", "validas": 5, "codigos": ["E01:OK/OK", "E02:OK/OK", "E03:OK/OK", "E04:OK/OK", "E05:OK/OK"], "estructura": null, "particion": null, "usada": 0, "congeladas": {"calibracion_S3.json": "7a6f640b352ca5170a7cebfb507febba85a9259fb9512d18912ed3c53c665d14", "CONGELADA_S3.json": "d67ca03b558af761f5dea2f681d0bdfb207f1bce2cf07c1d13f73ceac0373361"}}
