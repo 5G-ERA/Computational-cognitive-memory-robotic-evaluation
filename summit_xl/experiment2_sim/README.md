@@ -14,8 +14,8 @@ test of the releases, the recounts and the bounds. Comments are mostly in Spanis
 - **Local-network addresses are replaced** by `<lan-ip>` in 38 files, and each of
   those keeps its `original_sha256`. Every other file is a byte-for-byte copy.
 
-The simulator and the bench that ran the December test, with its maps and launch
-scripts, are in [`test_bench/`](test_bench/), with their own manifest.
+The simulator and the bench that ran the December test, with its maps, launch
+scripts, trial lists and batches, are in [`test_bench/`](test_bench/), with their own manifest.
 
 **This copy has not been run from the repository.**
 

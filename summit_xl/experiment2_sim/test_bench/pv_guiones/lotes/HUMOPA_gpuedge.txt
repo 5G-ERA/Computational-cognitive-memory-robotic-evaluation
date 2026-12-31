@@ -1,0 +1,4 @@
+HUMOPA_00 A1 HUMOPA_00.jsonl abierto
+HUMOPA_01 A1 HUMOPA_01.jsonl abierto
+HUMOPA_02 A1 HUMOPA_02.jsonl abierto
+HUMOPA_03 A1 HUMOPA_03.jsonl abierto

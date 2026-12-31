@@ -493,7 +493,7 @@ push to `main`.
   ([`summit_xl/experiment2_real/`](summit_xl/experiment2_real/)), the simulated
   Summit XL ([`summit_xl/experiment2_sim/`](summit_xl/experiment2_sim/)) and the
   Unitree G1, simulated and physical ([`g1/experiment2/`](g1/experiment2/)),
-  with the simulator and bench of the simulated Summit XL test
+  with the simulator, bench, trial lists and batches of the simulated Summit XL test
   ([`summit_xl/experiment2_sim/test_bench/`](summit_xl/experiment2_sim/test_bench/)).
   None of it has been run from the repository.
 - The declarations of the physical Summit XL sessions of 21–23 December

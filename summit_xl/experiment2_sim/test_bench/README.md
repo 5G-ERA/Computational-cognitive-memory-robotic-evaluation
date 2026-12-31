@@ -3,7 +3,7 @@
 The simulator and bench that ran the test of release v1.1 on new simulated
 crossings, copied byte for byte from the GPU workstation (gpuedge) on 29 December
 2026. [`MANIFEST.json`](MANIFEST.json) gives the SHA-256 and the origin of each of
-the 65 files. Comments are mostly in Spanish.
+the 2,269 files. Comments are mostly in Spanish.
 
 **This copy has not been run from the repository.**
 
@@ -14,7 +14,10 @@ the 65 files. Comments are mostly in Spanish.
   network domain number. The A6000 ran the same bench under other names (`pva_…`).
 - [`pv_guiones/`](pv_guiones/): the launch scripts, the candidate parameters
   (`params/A1.yaml`, checked against `params/MANIFIESTO.json` before each trial)
-  and the trial plan `plan_PA11.json`.
+  and the trial plan `plan_PA11.json`. Added on 31 December 2026: the trial
+  lists (`listas/`, 2,045 files), the batches (`lotes/`, 83 files, one line per
+  job, read by `bucle_rc.py` and `analiza_pa.sh`) and the per-bench queues that
+  `bucle_rc.py` wrote (`colas/`, 76 files), copied with `rsync -a`.
 
 Not copied: run outputs (records, traces, logs), the per-trial files
 `params/ns_*.yaml` that `banco.sh` writes for each trial, and the bench's unused
