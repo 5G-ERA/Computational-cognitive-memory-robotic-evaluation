@@ -484,7 +484,8 @@ push to `main`.
   of September 2026 from the GPU workstation, 47 of which the classification
   file names
   ([`g1/experiment2/working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/`](g1/experiment2/working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/)).
-- The five physical G1 runs of 17 December, with no model, and their run table
+- The five physical G1 runs of 17 December, with no model, their run table and
+  the gate's two logs of that session, copied unopened
   ([`g1/experiment2/working_folders/exp2-real-session-2026-12-17/`](g1/experiment2/working_folders/exp2-real-session-2026-12-17/)).
 - The material of the two earlier designs, kept for the audit trail.
 - The code that ran Experiment 2, copied from where it ran, with manifests of

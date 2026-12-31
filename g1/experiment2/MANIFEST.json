@@ -5748,6 +5748,18 @@
    "sha256": "345fe2ddaa9b6a5b1e888fb75a3c04ea7555fd456825f4885234e39f98d70e34",
    "origin": "working folder: exp2-otros-llm-2026-12-13/para_renxi/resultados_2026-12-15/significacion_v7/significacion.py (copied 31 December 2026)",
    "note": "the script behind significacion_v7/significacion.json"
+  },
+  {
+   "path": "working_folders/exp2-real-session-2026-12-17/gate/gate_log.jsonl",
+   "sha256": "fae6501a4157982d3ed327ae80f6bfe523f56873db81b6d20204094480d5147a",
+   "origin": "working folder: exp2-real-session-2026-12-17/gate/gate_log.jsonl (copied 31 December 2026, unopened)",
+   "note": "gate log of the physical session of 17 December 2026"
+  },
+  {
+   "path": "working_folders/exp2-real-session-2026-12-17/gate/motivo_log.jsonl",
+   "sha256": "5edf537d6b0a1aacb7d0a958e6505724a13a67a1e4a79df119857f15ae3447a3",
+   "origin": "working folder: exp2-real-session-2026-12-17/gate/motivo_log.jsonl (copied 31 December 2026, unopened)",
+   "note": "gate log of the physical session of 17 December 2026"
   }
  ]
 }

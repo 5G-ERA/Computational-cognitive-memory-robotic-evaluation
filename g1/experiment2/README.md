@@ -7,8 +7,8 @@ physical G1. Comments are mostly in Spanish.
 
 Files are copied **byte for byte** from the working folders where they ran and
 from the GPU workstation that hosts the twin. [`MANIFEST.json`](MANIFEST.json)
-gives the SHA-256 and the origin of each of the 1,100 files. Many are the same
-file in several folders (541 distinct files): each round and each model arm
+gives the SHA-256 and the origin of each of the 1,102 files. Many are the same
+file in several folders (543 distinct files): each round and each model arm
 carried its own copy of the machinery.
 
 **This copy has not been run from the repository.**
@@ -129,7 +129,8 @@ which the twin configuration cites, is here too.
   classification files and the 101 runs of September 2026 from the GPU
   workstation (the classification file names 47 of them) are in `working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/`;
   the labelled events are not. The five physical G1 runs of 17 December, with no
-  model, are in `working_folders/exp2-real-session-2026-12-17/`. Deviation 1 of
+  model, and the gate's two logs of that session (copied unopened) are in
+  `working_folders/exp2-real-session-2026-12-17/`. Deviation 1 of
   the test on 30 new starts is in [`declarations/`](declarations/).
 - Internal reviews, scratch folders, drafts, backups and notes.
 - Credentials. A pattern scan finds no keys, tokens or account identifiers in
