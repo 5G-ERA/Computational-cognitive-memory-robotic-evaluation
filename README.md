@@ -550,15 +550,12 @@ push to `main`.
   `counts.json`, [`experiment2_results/build_counts.py`](experiment2_results/build_counts.py),
   records the source file and hash of each count; it reads them from the working
   folders, so it does not run from here.
-- Unitree's G1 description (112 MB, BSD-3-Clause). Its source is given instead:
+- Unitree's G1 description (115 MB, BSD-3-Clause). Its source is given instead:
   Unitree's unitree_ros at commit `d6f13aa`, with the git blob id of each file
-  ([`g1/experiment2/`](g1/experiment2/README.md#gpuedge-the-twin)). The G1
-  twin's container image is not in the repository either; it is published as
-  `ghcr.io/5g-era/g1sim:humble-2026-06-23`
+  ([`g1/experiment2/`](g1/experiment2/README.md#gpuedge-from-the-gpu-workstation)).
+  The G1 twin's container image is not in the repository either; it is
+  published as `ghcr.io/5g-era/g1sim:humble-2026-06-23`
   (see [`g1/experiment2/`](g1/experiment2/README.md#the-twins-container-image)).
-  The G1 stack at the commit the runtime checks (`d880bab`) is included, limited
-  to the files the runs import and open
-  ([`g1/experiment2/g1_stack_d880bab/`](g1/experiment2/g1_stack_d880bab/README.md)).
 - The container image of the simulated Summit XL bench
   (`summit-banco:humble-20261014`). For the physical Summit XL, the shadow
   recorder, the laser-odometry patch and the environment file of the Kalman
@@ -582,8 +579,9 @@ you would also need, besides what is listed above:
   scripts that run beside ROS.
 - The robots themselves, for the physical branches: a Robotnik Summit XL with the
   vendor's containers, and a Unitree G1 driven through the vendor app's WebRTC
-  channel.
-- Paths rewritten: 398 of the 2,004 `.py` and `.sh` files under
+  channel, with the detection and depth models of its perception server
+  ([`g1/experiment2/g1_stack_d880bab/`](g1/experiment2/g1_stack_d880bab/README.md#not-copied)).
+- Paths rewritten: 400 of the 2,008 `.py` and `.sh` files under
   `summit_xl/experiment2_real/`, `summit_xl/experiment2_sim/` and
   `g1/experiment2/` hold absolute paths of the machines where they ran.
 
@@ -600,7 +598,7 @@ its scripts and in the folder READMEs.
 | [`summit_xl/experiment2_real/`](summit_xl/experiment2_real/) | Code that ran the physical Summit XL episodes of Experiment 2: kit with both crossing algorithms, Kalman filter with laser odometry, session conductor, declarations |
 | [`summit_xl/experiment2_sim/`](summit_xl/experiment2_sim/) | Code that ran the simulated Summit XL branch of Experiment 2: baseline navigation, event recording, runs through the relays, test of the releases, recounts, bounds |
 | [`turtlebot3/`](turtlebot3/) | The TurtleBot3 Waffle, where the behaviour starts: the robot's software kit and the lab map, with the door the other robots cross |
-| [`g1/experiment2/`](g1/experiment2/) | Code that ran the Unitree G1 branch of Experiment 2, simulated and physical: twin start-up and package, runtime, relays, batches and tests, recounts, physical-G1 sessions |
+| [`g1/experiment2/`](g1/experiment2/) | Code that ran the Unitree G1 branch of Experiment 2, simulated and physical: twin start-up and package, the G1 stack at the commit the runtime checks ([`g1_stack_d880bab/`](g1/experiment2/g1_stack_d880bab/README.md)), runtime, relays, batches and tests, recounts, physical-G1 sessions |
 | [`docs/`](docs/) | Historical protocols and platform notes; see its index for their scope and the current Experiment 2 entry points |
 | [`first_design/`](first_design/) | The design of August–September 2026, kept as written: the G1 stack and evaluation runtime, scorers, dataset, reproducibility package and campaign records ([below](#earlier-design-augustseptember-2026-c1c4-on-the-g1-and-its-twin)) |
 

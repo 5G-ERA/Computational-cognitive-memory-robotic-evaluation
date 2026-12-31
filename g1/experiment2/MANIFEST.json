@@ -4142,6 +4142,11 @@
    "origin": "gpuedge:/home/ros/g1_sim_docker/g1_ws/src/g1_sim/worlds/room.world"
   },
   {
+   "path": "gpuedge/exp2_g1_enganche/engancha_canal.py",
+   "sha256": "4b82c0f9da4eb4fdfd3b4b4b16fa9f379a6004e39eca59e23cee19d277bdde52",
+   "origin": "gpuedge:~/exp2_g1_enganche/engancha_canal.py (last changed 10 November 2026; copied 31 December 2026)"
+  },
+  {
    "path": "working_folders/exp2-g1sim-prueba30-2026-12-15/despliegue_p30/ACTA_R3.json",
    "sha256": "0284e21717a67eab183914332fdcbd3db80646618bce87b5c14fb3c423976ba7",
    "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/despliegue_p30/ACTA_R3.json"
@@ -6223,6 +6228,26 @@
    "path": "g1_stack_d880bab/dataset/objetos_vistos.json",
    "sha256": "4a9871616681e21f5b48cf0bec412cd96bc7bd98e85bb51ec0164ea8901bf3e4",
    "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, dataset/objetos_vistos.json (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/tools/arranca_percepcion.sh",
+   "sha256": "c34a3d2c0c08a369c84a4f7a7f6ac542688757bec54f7f04c28db259a7bfc925",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, tools/arranca_percepcion.sh (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/tools/listo.py",
+   "sha256": "3cc244f3fa270182f97da3c05d0fffda6d7ae39579881e9e6b59a3cfd896ebe6",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, tools/listo.py (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/tools/captura_gemelo.py",
+   "sha256": "e643b2726bafcaa8e41d0dcdc0692e153a93800b27d2c44ac1d80d127a6cf514",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, tools/captura_gemelo.py (git archive, 31 December 2026)"
+  },
+  {
+   "path": "g1_stack_d880bab/reproducibility/requirements-frozen.txt",
+   "sha256": "7e3387e4d9697920b7ce6e71bb699bec82e56bd1a58d97084d08b016ca5e435d",
+   "origin": "gpuedge: G1 stack repository, branch ccm/pila-comun-parada, commit d880bab, reproducibility/requirements-frozen.txt (git archive, 31 December 2026)"
   }
  ]
 }

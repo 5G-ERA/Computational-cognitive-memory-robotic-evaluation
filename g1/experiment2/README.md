@@ -7,8 +7,8 @@ physical G1. Comments are mostly in Spanish.
 
 Files are copied **byte for byte** from the working folders where they ran and
 from the GPU workstation that hosts the twin. [`MANIFEST.json`](MANIFEST.json)
-gives the SHA-256 and the origin of each of the 1,182 files. Many are the same
-file in several folders (618 distinct files): each round and each model arm
+gives the SHA-256 and the origin of each of the 1,187 files. Many are the same
+file in several folders (622 distinct files): each round and each model arm
 carried its own copy of the machinery. Twenty-one files are edited copies, each
 marked `edited` in the manifest with the hash of the original and a note of what
 changed: the seventeen authorisation records of the construction batches (the
@@ -20,7 +20,7 @@ words.
 
 ## Layout
 
-### [`gpuedge/`](gpuedge/): the twin
+### [`gpuedge/`](gpuedge/): from the GPU workstation
 
 | Path | What it is |
 |:---|:---|
@@ -28,22 +28,41 @@ words.
 | [`g1_ws/src/g1_sim/`](gpuedge/g1_ws/src/g1_sim/) | The twin package: launch files, the lab and room worlds, the base URDF |
 | [`g1_ws/src/setup_g1.sh`](gpuedge/g1_ws/src/setup_g1.sh), [`regen_g1_nav.sh`](gpuedge/g1_ws/src/regen_g1_nav.sh) | Workspace setup and regeneration of the navigation URDF |
 | [`g1_ws/src/g1_description_files.txt`](gpuedge/g1_ws/src/g1_description_files.txt) | The files of Unitree's G1 description in the twin's workspace, each with its git blob id and source, to check a rebuilt copy |
+| [`exp2_g1_enganche/engancha_canal.py`](gpuedge/exp2_g1_enganche/engancha_canal.py) | Takes the G1 app's command channel for the workstation; the sessions on the physical G1 with the models call it before each run |
 
 Not copied:
 
 - `g1_description`, Unitree's description of the G1 (URDF and MJCF) with its
-  meshes: 112 MB, BSD-3-Clause.
+  meshes: 115 MB, BSD-3-Clause (the `LICENSE` of unitree_ros, the same file at
+  the commit below).
   - **Where it comes from.** Its 209 files from Unitree are identical to
     `robots/g1_description` of [unitree_ros](https://github.com/unitreerobotics/unitree_ros)
     at commit `d6f13aad60320ce1d60a07b82a76b5a553f2a0a9` (18 June 2026). This
     was checked file by file, by git blob id. The folder stays the same until
     the next change to it, on 20 July 2026.
   - **What the setup adds.** `setup_g1.sh` writes `package.xml` and
-    `CMakeLists.txt`. The navigation URDF is equal to
-    [`first_design/sim/g1_nav.urdf`](../../first_design/sim/g1_nav.urdf).
-  - **To rebuild it.** Clone unitree_ros into `g1_ws/src`, check out that
-    commit, run `setup_g1.sh` there, and compare the result with
-    `g1_description_files.txt`. These steps were not tried.
+    `CMakeLists.txt`. The navigation URDF in the workspace is the same file as
+    [`first_design/sim/g1_nav.urdf`](../../first_design/sim/g1_nav.urdf), and
+    as `sim/g1_nav.urdf` at the stack's commit `d880bab`. It is the output of
+    `regen_g1_nav.sh` with edits dated 3 July 2026 to the twin's physics:
+    - a heavier `base_footprint` (60 kg instead of 35), with its centre of mass
+      at 0.10 m, a larger inertia and a collision box;
+    - Gazebo materials;
+    - zero friction on `base_footprint`.
+
+    The URDF that `setup_g1.sh` writes differs more.
+  - **To rebuild it.** Clone unitree_ros into `g1_ws/src` and check out that
+    commit. Run `setup_g1.sh` there, with `HOME` set to another folder if you
+    want to keep your own. Its last step moves the clone to
+    `$HOME/Downloads/unitree_ros_backup`, or deletes it if that fails; by then
+    `g1_description` has been copied out. Then copy
+    `first_design/sim/g1_nav.urdf` to `g1_description/urdf/g1_nav.urdf`, and
+    compare the result with `g1_description_files.txt`.
+  - **This was tried on 31 December 2026,** on a Mac, with a sparse clone of
+    the folder. 211 of the 212 files matched the list. The navigation URDF did
+    not, as written either by `setup_g1.sh` or by `regen_g1_nav.sh`; the copy in
+    `first_design/sim/` has the listed blob id. The rebuilt folder was not built
+    with colcon or loaded into the twin.
 - The twin's container image (`g1sim:humble`), which is the original image from
   June 2026. It is never rebuilt, because a rebuilt image behaves differently: see
   [`first_design/sim/REPRODUCIBILITY.md`](../../first_design/sim/REPRODUCIBILITY.md).
@@ -53,12 +72,15 @@ Not copied:
 
 ### [`g1_stack_d880bab/`](g1_stack_d880bab/README.md): the G1 stack
 
-The files of the G1 navigation stack that the runs import and open, at commit
-`d880bab`, the commit the runtime checks. There are 33 files, laid out as in the
-stack's repository and exported from the GPU workstation; the commit is not on
-GitHub. The folder's README says how the files were chosen and what was left
-out. A run from this copy records another commit, so it fails the runtime's
-integrity check.
+The files of the G1 navigation stack that the runs use, at commit `d880bab`,
+the commit the runtime checks: the code the runs start and what it imports, the
+launchers and chain check, and the data, configuration and package lists the
+code names. There are 37 files, laid out as in the stack's repository and
+exported from the GPU workstation; the commit is not on GitHub. The folder's
+README says how the files were chosen, which launcher started which runs, and
+what was left out. A run from this copy records another commit, so it fails the
+runtime's integrity check. The twin runs also needed the settings that
+`humo_travesia.sh` puts on top of the stack's env file.
 
 ### [`working_folders/`](working_folders/): the rounds, by folder and date
 
@@ -172,6 +194,9 @@ To launch the G1 runs you need more than this code:
 
 - the twin image, which is published (see below);
 - Unitree's G1 description, from the source and commit given above;
+- a Python environment with the stack's packages, and, on the physical G1, the
+  perception server's detection and depth models (see
+  [`g1_stack_d880bab/`](g1_stack_d880bab/README.md#to-run-from-here));
 - access to the models.
 
 The G1 stack at commit `d880bab` is in [`g1_stack_d880bab/`](g1_stack_d880bab/README.md).
