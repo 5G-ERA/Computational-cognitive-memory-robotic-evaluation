@@ -1186,5 +1186,59 @@
   "sha256": "7015bd4364a4314506eee5bf07c601552db1689724361761ed9d08833f5c9d26",
   "source": "exp2-summit-real-llm-2026-12-17/DIFF_FRONTERA_S3_S1.md",
   "note": "prompt template, or the code that fills it in; copied as is (30 December 2026)"
+ },
+ {
+  "path": "shadow_recorder/M3_lazo/lazo_sombra_ros.py",
+  "sha256": "758047cb175c474221e18bd121c12f98893984c637b0f2e64eadcf664aa87168",
+  "source": "summit-sim-c123-2026-10-03/M3_lazo/lazo_sombra_ros.py",
+  "note": "copied as is (31 December 2026)"
+ },
+ {
+  "path": "shadow_recorder/M3_lazo/corre_sombra_robot.py",
+  "sha256": "1ac0649565cb6c4b3f8d50dbd934571379892221d93ec3d27c7e25393eda9a92",
+  "source": "summit-sim-c123-2026-10-03/M3_lazo/corre_sombra_robot.py",
+  "note": "copied as is (31 December 2026)"
+ },
+ {
+  "path": "shadow_recorder/F5b_exploracion/ejecutor_exploracion.py",
+  "sha256": "ec49b138348f6bfc5822c44c2bf76c24fc424539144754fa931f96c2383f4a8d",
+  "source": "summit-sim-c123-2026-10-03/F5b_exploracion/ejecutor_exploracion.py",
+  "note": "copied as is (31 December 2026)"
+ },
+ {
+  "path": "shadow_recorder/F34_summit_real_C3/sombra_en_robot.sh",
+  "sha256": "1c0cca092a6e88de2493bca33eb8bef80dce0dcac8033eaa655d5f07e1df298d",
+  "source": "summit-sim-c123-2026-10-03/F34_summit_real_C3/sombra_en_robot.sh",
+  "note": "copied as is (31 December 2026)"
+ },
+ {
+  "path": "shadow_recorder/F34_summit_real_C3/sombra_robot.sh",
+  "sha256": "5dd5c8edf77aded6e7c2584f9e1d7aa6ac25c3daa7c92049102207513b2f3f35",
+  "source": "summit-sim-c123-2026-10-03/F34_summit_real_C3/sombra_robot.sh",
+  "note": "copied as is (31 December 2026)"
+ },
+ {
+  "path": "shadow_recorder/F34_summit_real_C3/cuenta_ordenes_sombra.py",
+  "sha256": "712a3012592eb248739f79a1789c57ae0d308fdae222f46078131c11324c4a28",
+  "source": "summit-sim-c123-2026-10-03/F34_summit_real_C3/cuenta_ordenes_sombra.py",
+  "note": "copied as is (31 December 2026)"
+ },
+ {
+  "path": "shadow_recorder/F34_summit_real_C3/sube_codigo_robot.sh",
+  "sha256": "3ae3ae417c6f3f808f8c2dbe36c25fddebea7d937b7cde8a4052581ce9bba1c1",
+  "source": "summit-sim-c123-2026-10-03/F34_summit_real_C3/sube_codigo_robot.sh",
+  "note": "copied as is (31 December 2026)"
+ },
+ {
+  "path": "ekf_laser/compose/ekf-laser.env",
+  "sha256": "0cf0df699a2359c818d0785b6f8fb9dcfe68daf3dbc1b6e2e820037d1416a136",
+  "source": "summit-ekf-laser-2026-12-22/compose/ekf-laser.env",
+  "note": "kit copy; on the robot activa.sh edits it in place; copied as is (31 December 2026)"
+ },
+ {
+  "path": "ekf_laser/rf2o_parche/rf2o_parche_sobre_b38c68e.diff",
+  "sha256": "8de537aac81f55ef1817d26f8a462354dc04cce4b21dc0d9dd6c3c7385f22276",
+  "source": "summit-ekf-laser-2026-12-22/rf2o_parche/rf2o_parche_sobre_b38c68e.diff",
+  "note": "patch over MAPIRlab/rf2o_laser_odometry at b38c68e46387b98845ecbfeb6660292f967a00d3; copied as is (31 December 2026)"
  }
 ]

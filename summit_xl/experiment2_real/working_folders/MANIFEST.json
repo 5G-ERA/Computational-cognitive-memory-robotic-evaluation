@@ -245,6 +245,18 @@
    "path": "exp2-real-cli-opus-2026-12-21/pruebas/prueba_guarda_cliente.py",
    "sha256": "bf8b062ce06c8a9ad6fc07192c96cf880b0c428b21e5541a35876da58b598006",
    "origin": "working folder: exp2-real-cli-opus-2026-12-21/pruebas/prueba_guarda_cliente.py"
+  },
+  {
+   "path": "exp2-real-cli-opus-2026-12-21/config/config_cli_claude-opus-cc.json",
+   "sha256": "291fd1a043b7b7de74ea3f050632a5c958a6d66777d0f0f18a9a806091b37475",
+   "origin": "working folder: exp2-real-cli-opus-2026-12-21/config/config_cli_claude-opus-cc.json (copied 31 December 2026)",
+   "note": "client configuration used with the physical Summit XL from 21 December"
+  },
+  {
+   "path": "exp2-real-cli-opus-2026-12-21/config_luna/config_cli_gpt-luna-codex.json",
+   "sha256": "e39013f42ea308bb08412f2357bec5466f8eb964b42b9fef56d5f184fb5d2f56",
+   "origin": "working folder: exp2-real-cli-opus-2026-12-21/config_luna/config_cli_gpt-luna-codex.json (copied 31 December 2026)",
+   "note": "client configuration used with the physical Summit XL from 21 December"
   }
  ]
 }

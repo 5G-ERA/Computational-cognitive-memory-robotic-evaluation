@@ -139,7 +139,7 @@ the detail in **Supplementary Note 4** (Supplementary Tables S13–S15). This pa
 | In the paper | Here |
 |:---|:---|
 | Fig. 4b–d; Supplementary Tables S14 and S15 | [`experiment2_results/counts.json`](experiment2_results/counts.json), re-derived by [`verify_experiment2.py`](experiment2_results/verify_experiment2.py) |
-| Supplementary Notes 4.4 and 4.7 | the same two files |
+| Supplementary Notes 4.4 and 4.7 | the same two files; for Note 4.7 also its reading rule and the eleven frozen stops it reads (see [Status](#status)) |
 | Fig. 4a and Supplementary Table S13; Notes 4.6 and 4.8 | not yet in this repository: see [Status](#status) |
 
 ## Design in brief:
@@ -470,11 +470,22 @@ push to `main`.
   bounds, tests and admission decisions of Tables S14 and S15 from them:
   [`experiment2_results/`](experiment2_results/). Of its 57 checks, 18 compute
   a value; the other 39 compare a stored count with the manuscript.
-- Physical Summit XL frozen records acquired on 10 November, with their
-  manifests:
-  [`experiment2_current/summit_xl_physical_2026-11-10/`](experiment2_current/summit_xl_physical_2026-11-10/).
-  These are three (T04, T05 and T06) of the eleven frozen stops that
-  Supplementary Note 4.7 reads.
+- The eleven physical Summit XL frozen stops that Supplementary Note 4.7
+  reads, with their manifests: T04–T06 of 10 November, T08 of 17 November and
+  T10, T12–T17 of 23 November, in
+  [`experiment2_current/`](experiment2_current/), with the chained records of
+  the four stops without a frozen cut (T02, T09, T11, T18). The reading rule,
+  written before any value was read, is in
+  [`g1/experiment2/working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/`](g1/experiment2/working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/).
+  The shadow recorder that wrote the stops is in
+  [`summit_xl/experiment2_real/shadow_recorder/`](summit_xl/experiment2_real/shadow_recorder/).
+- For the physical G1's 136 events: the rules fixed for them, the two amendments
+  to those rules, the extraction and classification files, and the 101 G1 runs
+  of September 2026 from the GPU workstation, 47 of which the classification
+  file names
+  ([`g1/experiment2/working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/`](g1/experiment2/working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/)).
+- The five physical G1 runs of 17 December, with no model, and their run table
+  ([`g1/experiment2/working_folders/exp2-real-session-2026-12-17/`](g1/experiment2/working_folders/exp2-real-session-2026-12-17/)).
 - The material of the two earlier designs, kept for the audit trail.
 - The code that ran Experiment 2, copied from where it ran, with manifests of
   hashes and origins: the physical Summit XL
@@ -508,30 +519,36 @@ push to `main`.
 - The trial records and the physical G1's 136 labelled events, so the counts
   cannot yet be recounted from here. The 318 Summit XL and 20 G1 simulation
   events, and the 24 files whose hashes `experiment2_results/counts.json`
-  records, are included.
-- The release histories and the amendments.
+  records, are included, as are the rules and the runs behind the 136 events
+  (see above).
+- The release histories and the amendments A1–A24 of the G1 tests. Included:
+  Deviation 1 of the G1 test on 30 new starts
+  ([`g1/experiment2/declarations/`](g1/experiment2/declarations/)), the two
+  amendments of the G1 localisation estimate, and the code records
+  (`ACTA_R3.json`) of the three tests on 24 starts.
 - A dated document of the declaration the paper reports. Its threshold, level
   and twin gap appear here only as constants of the verifier, and its rule for
   refusals only in this README; the G1's success rule is also in the dated
   declaration of the G1 test on 30 new starts, which fixes θ = 0.85.
-- The declaration of the physical Summit XL session of 17 December, and the other
-  eight frozen stops that Supplementary Note 4.7 reads.
+- The declaration of the physical Summit XL session of 17 December.
 - Release v2.0 of the physical G1.
-- The prompts as sent to the models, and the model-client configurations used
-  with the physical Summit XL from 21 December. The prompt templates, the code
-  that fills them in, and the model configurations and relay clients of the
-  simulation tests are included.
-- A map from each count to the script that produced it, and the construction
-  counts of Supplementary Table S13.
+- The prompts as sent to the models. The prompt templates, the code that fills
+  them in, and the model configurations and relay clients are included, with the
+  model-client configurations used with the physical Summit XL from 21 December.
+- The construction counts of Supplementary Table S13. The script that assembled
+  `counts.json`, [`experiment2_results/build_counts.py`](experiment2_results/build_counts.py),
+  records the source file and hash of each count; it reads them from the working
+  folders, so it does not run from here.
 - Unitree's G1 description, and the G1 stack at the commit the runtime checks
   (d880bab), of which only `g1_goto.py` is copied (see
   [`g1/experiment2/`](g1/experiment2/)). The G1 twin's container image is not in
   the repository but is published as `ghcr.io/5g-era/g1sim:humble-2026-06-23`
   (see [`g1/experiment2/`](g1/experiment2/README.md#the-twins-container-image)).
 - The container image of the simulated Summit XL bench
-  (`summit-banco:humble-20261014`), and, for the physical Summit XL, the shadow
+  (`summit-banco:humble-20261014`). For the physical Summit XL, the shadow
   recorder, the laser-odometry patch and the environment file of the Kalman
-  filter.
+  filter are included
+  ([`summit_xl/experiment2_real/`](summit_xl/experiment2_real/README.md#what-is-here)).
 - The record of the two breaches of blindness that the paper mentions.
 - Records of the real crossings that Supplementary Note 4.8 describes.
 

@@ -6,7 +6,7 @@ navigation, recording the events, the runs through the relays to the models, the
 test of the releases, the recounts and the bounds. Comments are mostly in Spanish.
 
 [`MANIFEST.json`](MANIFEST.json) gives the SHA-256 and the origin of each of the
-938 files.
+980 files.
 
 - **Each distinct file is stored once.** The sessions copied the same scripts
   into many run folders; `same_file_also_at` lists the other places where the

@@ -7,6 +7,7 @@ Supplementary Tables S14 and S15, Supplementary Notes 4.4 and 4.7).
 |:---|:---|
 | [`counts.json`](counts.json) | Aggregate counts of the final dataset. Counts only: no model answer, no release text, no trial row |
 | [`verify_experiment2.py`](verify_experiment2.py) | Re-derives the bounds, tests and admission decisions of Tables S14 and S15 and Note 4.4 from those counts, and compares them and the counts with the manuscript |
+| [`build_counts.py`](build_counts.py) | The script that assembled `counts.json`: it reads each count from an analysis output and records that file's hash in `sources_sha256`. It reads them from the working folders, so it does not run from here. Its hash is in [`MANIFEST.json`](MANIFEST.json) |
 
 ```bash
 python3 experiment2_results/verify_experiment2.py

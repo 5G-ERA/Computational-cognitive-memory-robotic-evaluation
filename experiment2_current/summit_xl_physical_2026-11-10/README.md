@@ -43,7 +43,9 @@ stood near the door, whether the door moved.
 
 - The shadow safety node's full log and the executor's full log for each
   traversal (about 25 MB per record). Their SHA-256 hashes are in each manifest.
-- The three attempts that produced no frozen record (`T01`–`T03`).
+- The three attempts that produced no frozen record (`T01`–`T03`), except the
+  chained record of `T02` (`T02/salidas/registro.jsonl`), which the reading rule
+  of Supplementary Note 4.7 counts and leaves out.
 - The robot's traversal logs: they hold crossing times and clearances, which are
   not the object of this experiment.
 

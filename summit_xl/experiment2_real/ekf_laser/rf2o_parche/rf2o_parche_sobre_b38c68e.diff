@@ -1,0 +1,540 @@
+diff --git a/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp b/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp
+index 8a1e170..8758b8f 100644
+--- a/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp
++++ b/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp
+@@ -1,8 +1,8 @@
+ #include "rf2o_laser_odometry/CLaserOdometry2D.hpp"
+ 
++#include <chrono>
+ #include <tf2/convert.h>
+ #include <tf2/exceptions.h>
+-#include <tf2_ros/transform_broadcaster.h>
+ #include <tf2_ros/transform_listener.h>
+ #include <tf2_ros/buffer.h>
+ #include <tf2/impl/utils.h>
+@@ -11,39 +11,32 @@
+ 
+ namespace rf2o {
+ 
++// Nodo reescrito para el Summit XL (22-dic-2026). Ver cabecera del .cpp.
+ class CLaserOdometry2DNode : public rclcpp::Node
+ {
+ public:
+   CLaserOdometry2DNode();
+-  void process();
+-  void publish();
++  void publish(double vx, double vy, double wz);
+   bool setLaserPoseFromTf();
+-  bool scan_available();
+ 
+-  // Params & vars
+   CLaserOdometry2D    rf2o_ref;
+-  bool                publish_tf, new_scan_available;
+-  double              freq;
+-  std::string         laser_scan_topic;
+-  std::string         odom_topic;
+-  std::string         base_frame_id;
+-  std::string         odom_frame_id;
+-  std::string         init_pose_from_topic;
++  std::string         laser_scan_topic, odom_topic, base_frame_id, odom_frame_id;
++  double              min_dt, max_dt, max_lin_speed, max_ang_speed;
++  double              pose_var_xy, pose_var_yaw, twist_var_vx, twist_var_vy, twist_var_wz;
++  double              stats_period;
+ 
+   sensor_msgs::msg::LaserScan                     last_scan;
+-  bool                                            GT_pose_initialized;
+   std::shared_ptr<tf2_ros::Buffer>                buffer_;
+-  std::shared_ptr<tf2_ros::TransformListener>     tf_listener_;  
+-  std::unique_ptr<tf2_ros::TransformBroadcaster>  odom_broadcaster;
+-  nav_msgs::msg::Odometry                         initial_robot_pose;
++  std::shared_ptr<tf2_ros::TransformListener>     tf_listener_;
+ 
+-  // Subscriptions & Publishers
+   rclcpp::Subscription<sensor_msgs::msg::LaserScan>::SharedPtr  laser_sub;
+-  rclcpp::Subscription<nav_msgs::msg::Odometry>::SharedPtr      initPose_sub;
+   rclcpp::Publisher<nav_msgs::msg::Odometry>::SharedPtr         odom_pub;
+ 
+-  // CallBacks
++  unsigned long n_ok_ = 0, n_rej_ = 0, n_gap_ = 0;
++  double ms_sum_ = 0.0, ms_max_ = 0.0;
++  rclcpp::Time t_stats_;
++
+   void LaserCallBack(const sensor_msgs::msg::LaserScan::SharedPtr new_scan);
+-  void initPoseCallBack(const nav_msgs::msg::Odometry::SharedPtr new_initPose);
+ };
+ 
++} /* namespace rf2o */
+diff --git a/src/CLaserOdometry2D.cpp b/src/CLaserOdometry2D.cpp
+index 210bc04..445da1f 100644
+--- a/src/CLaserOdometry2D.cpp
++++ b/src/CLaserOdometry2D.cpp
+@@ -65,7 +65,7 @@ void CLaserOdometry2D::init(const sensor_msgs::msg::LaserScan& scan,
+                             const geometry_msgs::msg::Pose& initial_robot_pose)
+ {
+   // Obtain laser parametes
+-  RCLCPP_INFO(get_logger(), "Got first Laser Scan .... Configuring node");
++  RCLCPP_DEBUG(get_logger(), "Got first Laser Scan .... Configuring node");
+   width = scan.ranges.size();         // Num of samples (size) of the scan laser
+   cols = width;						            // Max resolution. Should be similar to the width parameter
+   fovh = std::abs(scan.angle_max - scan.angle_min);  // Horizontal Laser's FOV
+@@ -273,7 +273,7 @@ bool CLaserOdometry2D::odometryCalculation(const sensor_msgs::msg::LaserScan& sc
+ 
+   // Get computation time 
+   auto m_runtime = get_clock()->now() - start;
+-  RCLCPP_INFO(get_logger(), "execution time (ms): %f",
++  RCLCPP_DEBUG(get_logger(), "execution time (ms): %f",
+                 m_runtime.seconds()*double(1000));
+ 
+   // Update poses with the new odom
+@@ -966,7 +966,7 @@ void CLaserOdometry2D::PoseUpdate()
+   kai_loc_old_(1) = -kai_abs_(0)*std::sin(phi) + kai_abs_(1)*std::cos(phi);
+   kai_loc_old_(2) =  kai_abs_(2);
+ 
+-  RCLCPP_INFO(get_logger(), "Laser odom [x,y,yaw]=[%f %f %f]",
++  RCLCPP_DEBUG(get_logger(), "Laser odom [x,y,yaw]=[%f %f %f]",
+                 laser_pose_.translation()(0),
+                 laser_pose_.translation()(1),
+                 rf2o::getYaw(laser_pose_.rotation()));
+@@ -974,7 +974,7 @@ void CLaserOdometry2D::PoseUpdate()
+   // Compose Transformations (robot odom)
+   robot_pose_ = laser_pose_ * laser_pose_on_robot_inv_;
+ 
+-  RCLCPP_INFO(get_logger(), "Robot-base odom [x,y,yaw]=[%f %f %f]",
++  RCLCPP_DEBUG(get_logger(), "Robot-base odom [x,y,yaw]=[%f %f %f]",
+                 robot_pose_.translation()(0),
+                 robot_pose_.translation()(1),
+                 rf2o::getYaw(robot_pose_.rotation()));
+diff --git a/src/CLaserOdometry2DNode.cpp b/src/CLaserOdometry2DNode.cpp
+index 2206777..40d8299 100644
+--- a/src/CLaserOdometry2DNode.cpp
++++ b/src/CLaserOdometry2DNode.cpp
+@@ -1,268 +1,231 @@
+ /** ****************************************************************************************
+-*  This node presents a fast and precise method to estimate the planar motion of a lidar
+-*  from consecutive range scans. It is very useful for the estimation of the robot odometry from
+-*  2D laser range measurements.
+-*  This module is developed for mobile robots with innacurate or inexistent built-in odometry.
+-*  It allows the estimation of a precise odometry with low computational cost.
+-*  For more information, please refer to:
++*  RF2O laser odometry (MAPIRlab/rf2o_laser_odometry, rama ros2, commit b38c68e, GPL v3).
+ *
+-*  Planar Odometry from a Radial Laser Scanner. A Range Flow-based Approach. ICRA'16.
+-*  Available at: http://mapir.uma.es/papersrepo/2016/2016_Jaimez_ICRA_RF2O.pdf
+-*
+-* Maintainer: Javier G. Monroy
+-* MAPIR group: https://mapir.isa.uma.es
+-*
+-* Modifications: Jeremie Deray & (see contributons on github)
++*  NODO REESCRITO para el Summit XL del laboratorio (22-dic-2026). El algoritmo
++*  (CLaserOdometry2D.cpp) NO se toca salvo bajar tres RCLCPP_INFO por scan a DEBUG.
++*  Cambios de este nodo respecto al original:
++*   1. NUNCA publica TF (se quita el broadcaster): en el robot ya hay dueno de cada TF.
++*   2. Procesa en el callback del scan (sin bucle de sondeo ni aviso "Waiting for laser_scans").
++*   3. Twist en el marco de la BASE (vx, vy, wz) sacado del incremento de pose de la base;
++*      el original publicaba el desplazamiento x del LASER y vy = 0.
++*   4. Covarianzas de pose y twist por parametro (el original las dejaba a cero, y
++*      robot_localization trata un cero como confianza casi absoluta).
++*   5. Rechaza el incremento (no lo integra ni lo publica) si dt <= min_dt, dt > max_dt,
++*      sale un valor no finito o una velocidad fisicamente imposible para este robot.
++*   6. Sanea el scan: lo no finito o fuera de [range_min, range_max] pasa a 0 (= sin dato).
++*   7. Si no hay TF base<-laser en el primer scan, reintenta en el siguiente en vez de
++*      seguir con la identidad.
++*   8. Publica un resumen cada stats_period s (aceptados, rechazados, ms por scan).
++*   9. Tras leer la TF base<-laser (estatica) deja de escuchar /tf.
+ ******************************************************************************************** */
+ 
+ #include "rf2o_laser_odometry/CLaserOdometry2DNode.hpp"
+ 
++#include <cmath>
++
+ using namespace rf2o;
+ 
+-CLaserOdometry2DNode::CLaserOdometry2DNode(): Node("CLaserOdometry2DNode")
++CLaserOdometry2DNode::CLaserOdometry2DNode(): Node("rf2o_laser_odometry")
+ {
+-  RCLCPP_INFO(get_logger(), "Initializing RF2O node...");
+-
+-  // Read Parameters
+-  //----------------
+-  this->declare_parameter<std::string>("laser_scan_topic", "/scan");
+-  this->get_parameter("laser_scan_topic", laser_scan_topic);
+-  this->declare_parameter<std::string>("odom_topic", "/odom_rf2o");
+-  this->get_parameter("odom_topic", odom_topic);
+-  this->declare_parameter<std::string>("base_frame_id", "base_link");
+-  this->get_parameter("base_frame_id", base_frame_id);
+-  this->declare_parameter<std::string>("odom_frame_id", "odom");
+-  this->get_parameter("odom_frame_id", odom_frame_id);
+-  this->declare_parameter<bool>("publish_tf", true);
+-  this->get_parameter("publish_tf", publish_tf);
+-  this->declare_parameter<std::string>("init_pose_from_topic", "/base_pose_ground_truth");
+-  this->get_parameter("init_pose_from_topic", init_pose_from_topic);
+-  this->declare_parameter<double>("freq", 10.0);
+-  this->get_parameter("freq", freq);
++  laser_scan_topic = this->declare_parameter<std::string>("laser_scan_topic", "/scan");
++  odom_topic       = this->declare_parameter<std::string>("odom_topic", "/odom_rf2o");
++  base_frame_id    = this->declare_parameter<std::string>("base_frame_id", "base_link");
++  odom_frame_id    = this->declare_parameter<std::string>("odom_frame_id", "odom_laser");
++
++  min_dt        = this->declare_parameter<double>("min_dt", 0.02);
++  max_dt        = this->declare_parameter<double>("max_dt", 0.8);
++  max_lin_speed = this->declare_parameter<double>("max_lin_speed", 1.5);
++  max_ang_speed = this->declare_parameter<double>("max_ang_speed", 2.0);
++
++  pose_var_xy   = this->declare_parameter<double>("pose_var_xy", 0.01);
++  pose_var_yaw  = this->declare_parameter<double>("pose_var_yaw", 0.01);
++  twist_var_vx  = this->declare_parameter<double>("twist_var_vx", 0.001);
++  twist_var_vy  = this->declare_parameter<double>("twist_var_vy", 0.001);
++  twist_var_wz  = this->declare_parameter<double>("twist_var_wz", 0.0025);
++  stats_period  = this->declare_parameter<double>("stats_period", 30.0);
+ 
+-  // Init Publishers and Subscribers
+-  //---------------------------------
+   buffer_ = std::make_shared<tf2_ros::Buffer>(this->get_clock());
+   tf_listener_ = std::make_shared<tf2_ros::TransformListener>(*buffer_);
+-  odom_broadcaster = std::make_unique<tf2_ros::TransformBroadcaster>(this);
++
+   odom_pub  = this->create_publisher<nav_msgs::msg::Odometry>(odom_topic, 5);
+-  laser_sub = this->create_subscription<sensor_msgs::msg::LaserScan>(laser_scan_topic,rclcpp::QoS(rclcpp::KeepLast(1)).best_effort().durability_volatile(),
++  laser_sub = this->create_subscription<sensor_msgs::msg::LaserScan>(
++      laser_scan_topic, rclcpp::QoS(rclcpp::KeepLast(1)).best_effort().durability_volatile(),
+       std::bind(&CLaserOdometry2DNode::LaserCallBack, this, std::placeholders::_1));
+-  
+-  // Initialize pose
+-  if (init_pose_from_topic != "")
+-  {
+-    initPose_sub = this->create_subscription<nav_msgs::msg::Odometry>(init_pose_from_topic,rclcpp::QoS(rclcpp::KeepLast(1)).best_effort().durability_volatile(),
+-        std::bind(&CLaserOdometry2DNode::initPoseCallBack, this, std::placeholders::_1));
+-    GT_pose_initialized  = false;
+-  }
+-  else
+-  {
+-    // init to 0
+-    GT_pose_initialized = true;
+-    initial_robot_pose.pose.pose.position.x = 0;
+-    initial_robot_pose.pose.pose.position.y = 0;
+-    initial_robot_pose.pose.pose.position.z = 0;
+-    initial_robot_pose.pose.pose.orientation.w = 0;
+-    initial_robot_pose.pose.pose.orientation.x = 0;
+-    initial_robot_pose.pose.pose.orientation.y = 0;
+-    initial_robot_pose.pose.pose.orientation.z = 0;
+-  }
+ 
+-  // Init variables
+   rf2o_ref.module_initialized = false;
+   rf2o_ref.first_laser_scan   = true;
+-}
+-
++  t_stats_ = this->now();
+ 
+-/**
+- * Keeps the last scan from the 2D lidar to be latter processed
+- * On the first laser scan, the node is initialized.
+-*/
+-void CLaserOdometry2DNode::LaserCallBack(const sensor_msgs::msg::LaserScan::SharedPtr new_scan)
+-{
+-  if (GT_pose_initialized)
+-  {
+-    // Keep in memory the last received laser_scan
+-    last_scan = *new_scan;
+-    rf2o_ref.current_scan_time = last_scan.header.stamp;
+-    
+-    if (rf2o_ref.first_laser_scan == false)
+-    {
+-      // copy laser range data to rf2o internal variable
+-      for (unsigned int i = 0; i < rf2o_ref.width; i++)
+-        rf2o_ref.range_wf(i) = new_scan->ranges[i];
+-      // inform of new scan available
+-      new_scan_available = true;
+-    }
+-    else
+-    {
+-      // Initialize module on first scan (from laser params)
+-      setLaserPoseFromTf();
+-      rf2o_ref.init(last_scan, initial_robot_pose.pose.pose);
+-      rf2o_ref.first_laser_scan = false;
+-    }
+-  }
++  RCLCPP_WARN(get_logger(),
++      "rf2o (parche Summit) escuchando %s -> %s  [base=%s, max_dt=%.2f s, TF: no publica]",
++      laser_scan_topic.c_str(), odom_topic.c_str(), base_frame_id.c_str(), max_dt);
+ }
+ 
+-
+-/** 
+-   * Gets the laser pose with respect the base_link (through TF)
+-   * This allow estimation of the odometry with respect to the robot base reference system.
+-   */
+ bool CLaserOdometry2DNode::setLaserPoseFromTf()
+-{  
+-  bool retrieved = false;  
++{
+   geometry_msgs::msg::TransformStamped tf_laser;
+-
+   try
+   {
+     tf_laser = buffer_->lookupTransform(base_frame_id, last_scan.header.frame_id, tf2::TimePointZero);
+-    retrieved = true;
+   }
+   catch (tf2::TransformException &ex)
+   {
+-    RCLCPP_ERROR(get_logger(), "%s",ex.what());
+-    retrieved = false;
++    RCLCPP_WARN_THROTTLE(get_logger(), *get_clock(), 5000,
++        "sin TF %s <- %s todavia (%s)", base_frame_id.c_str(),
++        last_scan.header.frame_id.c_str(), ex.what());
++    return false;
+   }
+ 
+-  // Keep this transform as Eigen Matrix3d
+   tf2::Transform transform;
+   tf2::convert(tf_laser.transform, transform);
+   const tf2::Matrix3x3 &basis = transform.getBasis();
+   Eigen::Matrix3d R;
+-
+-  for(int r = 0; r < 3; r++)
+-    for(int c = 0; c < 3; c++)
+-      R(r,c) = basis[r][c];
++  for (int r = 0; r < 3; r++)
++    for (int c = 0; c < 3; c++)
++      R(r, c) = basis[r][c];
+ 
+   Pose3d laser_tf(R);
+-
+   const tf2::Vector3 &t = transform.getOrigin();
+   laser_tf.translation()(0) = t[0];
+   laser_tf.translation()(1) = t[1];
+   laser_tf.translation()(2) = t[2];
+-
+-  // Sets this transform in rf2o 
+   rf2o_ref.setLaserPose(laser_tf);
+-
+-  return retrieved;
++  return true;
+ }
+ 
+-
+-bool CLaserOdometry2DNode::scan_available()
++void CLaserOdometry2DNode::LaserCallBack(const sensor_msgs::msg::LaserScan::SharedPtr new_scan)
+ {
+-  return new_scan_available;
+-}
++  last_scan = *new_scan;
+ 
++  // 6. saneado: 0 significa "sin dato" para rf2o
++  const float rmin = last_scan.range_min, rmax = last_scan.range_max;
++  for (auto &r : last_scan.ranges)
++    if (!std::isfinite(r) || r < rmin || (rmax > 0.f && r > rmax))
++      r = 0.f;
+ 
+-/**
+- * Process the last scans to estimate the current odometry
+-*/
+-void CLaserOdometry2DNode::process()
+-{
+-  // Do only run when a new scan is ready 
+-  if( rf2o_ref.is_initialized() && scan_available() )
++  if (rf2o_ref.first_laser_scan)
++  {
++    if (!setLaserPoseFromTf())
++      return;                               // 7. reintenta con el scan siguiente
++    // la pose del laser sobre la base es estatica: se deja de escuchar /tf (en el robot son
++    // cientos de mensajes por segundo que este nodo ya no necesita)
++    tf_listener_.reset();
++    buffer_.reset();
++    geometry_msgs::msg::Pose origin;        // identidad
++    origin.orientation.w = 1.0;
++    rf2o_ref.current_scan_time = last_scan.header.stamp;
++    rf2o_ref.init(last_scan, origin);
++    // el original deja estas poses sin inicializar
++    rf2o_ref.laser_oldpose_ = rf2o_ref.laser_pose_;
++    rf2o_ref.robot_pose_    = rf2o_ref.laser_pose_ * rf2o_ref.laser_pose_on_robot_inv_;
++    rf2o_ref.robot_oldpose_ = rf2o_ref.robot_pose_;
++    rf2o_ref.first_laser_scan = false;
++    // primer scan: solo sirve de referencia. Hay que meterlo en la piramide.
++    rf2o_ref.range_wf = Eigen::Map<const Eigen::MatrixXf>(last_scan.ranges.data(), rf2o_ref.width, 1);
++    rf2o_ref.createImagePyramid();
++    return;
++  }
++
++  if (last_scan.ranges.size() != rf2o_ref.width)
+   {
+-    // Process odometry estimation
+-    rf2o_ref.odometryCalculation(last_scan);
++    RCLCPP_WARN_THROTTLE(get_logger(), *get_clock(), 5000,
++        "scan con %zu rayos, se esperaban %u: se ignora", last_scan.ranges.size(), rf2o_ref.width);
++    return;
++  }
+ 
+-    // Publish odometry over ROS2 (tf/topic)
+-    publish();
++  const rclcpp::Time t_prev = rf2o_ref.last_odom_time;
++  const rclcpp::Time t_cur(last_scan.header.stamp, t_prev.get_clock_type());
++  rf2o_ref.current_scan_time = t_cur;
++  const double dt = (t_cur - t_prev).seconds();
+ 
+-    // Do not run on the same data!
+-    new_scan_available = false;
++  // guarda el estado para poder deshacer el incremento
++  const Pose3d s_laser = rf2o_ref.laser_pose_, s_laser_old = rf2o_ref.laser_oldpose_;
++  const Pose3d s_robot = rf2o_ref.robot_pose_, s_robot_old = rf2o_ref.robot_oldpose_;
++  const MatrixS31 s_kai = rf2o_ref.kai_loc_old_;
++
++  const auto w0 = std::chrono::steady_clock::now();
++  const bool solved = rf2o_ref.odometryCalculation(last_scan);
++  const double ms = std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - w0).count();
++  ms_sum_ += ms; if (ms > ms_max_) ms_max_ = ms;
++
++  // el scan nuevo ya es la referencia pase lo que pase: el reloj tambien
++  rf2o_ref.last_odom_time = t_cur;
++
++  double vx = 0, vy = 0, wz = 0;
++  bool ok = solved && dt > min_dt && dt <= max_dt;
++  if (ok)
++  {
++    const Pose3d inc = s_robot.inverse() * rf2o_ref.robot_pose_;   // incremento en el marco de la base
++    const double dx = inc.translation()(0), dy = inc.translation()(1);
++    const double dyaw = rf2o::getYaw(inc.rotation());
++    vx = dx / dt; vy = dy / dt; wz = dyaw / dt;
++    ok = std::isfinite(vx) && std::isfinite(vy) && std::isfinite(wz) &&
++         std::hypot(vx, vy) <= max_lin_speed && std::abs(wz) <= max_ang_speed;
++  }
++
++  if (!ok)
++  {
++    // 5. deshace el incremento: la pose no avanza y el filtro interno olvida la velocidad previa
++    rf2o_ref.laser_pose_ = s_laser;  rf2o_ref.laser_oldpose_ = s_laser_old;
++    rf2o_ref.robot_pose_ = s_robot;  rf2o_ref.robot_oldpose_ = s_robot_old;
++    rf2o_ref.kai_loc_old_ = (dt > max_dt || !solved) ? MatrixS31(MatrixS31::Zero()) : s_kai;
++    n_rej_++;
++    if (dt > max_dt) n_gap_++;
+   }
+   else
+   {
+-    // This is a warning. We depend on laser scans, so no meaning running faster than scan freq.
+-    RCLCPP_WARN(get_logger(), "Waiting for laser_scans....");
++    n_ok_++;
++    publish(vx, vy, wz);
+   }
+-}
+ 
+-
+-/**
+- * This function is used to initialize the robot pose before estimating its odometry.
+- * By default the odometry will start from pose_0, but when comparing different methods
+- * it may be necessary to start from a different pose.
+-*/
+-void CLaserOdometry2DNode::initPoseCallBack(const nav_msgs::msg::Odometry::SharedPtr new_initPose)
+-{
+-  // Initialize module on first GT pose. Else do Nothing!
+-  if (!GT_pose_initialized)
++  if (stats_period > 0.0 && (this->now() - t_stats_).seconds() >= stats_period)
+   {
+-    initial_robot_pose = *new_initPose;
+-    GT_pose_initialized = true;
++    const unsigned long n = n_ok_ + n_rej_;
++    RCLCPP_WARN(get_logger(),
++        "rf2o %.0f s: aceptados %lu, rechazados %lu (de ellos por hueco > max_dt: %lu), ms/scan media %.2f max %.2f",
++        stats_period, n_ok_, n_rej_, n_gap_, n ? ms_sum_ / n : 0.0, ms_max_);
++    n_ok_ = n_rej_ = n_gap_ = 0; ms_sum_ = 0; ms_max_ = 0; t_stats_ = this->now();
+   }
+ }
+ 
+-
+-/**
+- * Publish current odocmetry estimation over ROS
+- * According to the node parameters it will publish over tf and/or especified topic
+-*/
+-void CLaserOdometry2DNode::publish()
++void CLaserOdometry2DNode::publish(double vx, double vy, double wz)
+ {
+-  // 1. publish odom as a topic (no harm!)
+-  RCLCPP_DEBUG(get_logger(), "Publishing odom over topic:[%s]", odom_topic.c_str());
+-  tf2::Quaternion tf_quaternion;
+-  tf_quaternion.setRPY(0.0, 0.0, rf2o::getYaw(rf2o_ref.robot_pose_.rotation()));
+-  geometry_msgs::msg::Quaternion quaternion = tf2::toMsg(tf_quaternion);
+-  
+-  // compose odom msg
++  tf2::Quaternion q;
++  q.setRPY(0.0, 0.0, rf2o::getYaw(rf2o_ref.robot_pose_.rotation()));
++
+   nav_msgs::msg::Odometry odom;
+-  odom.header.stamp = rf2o_ref.last_odom_time;    // the time of the last scan used!
++  odom.header.stamp = rf2o_ref.last_odom_time;      // sello del ultimo scan usado
+   odom.header.frame_id = odom_frame_id;
+-  //set the position
++  odom.child_frame_id = base_frame_id;
+   odom.pose.pose.position.x = rf2o_ref.robot_pose_.translation()(0);
+   odom.pose.pose.position.y = rf2o_ref.robot_pose_.translation()(1);
+   odom.pose.pose.position.z = 0.0;
+-  odom.pose.pose.orientation = quaternion;
+-  //set the velocity
+-  odom.child_frame_id = base_frame_id;
+-  odom.twist.twist.linear.x = rf2o_ref.lin_speed;    //linear speed
+-  odom.twist.twist.linear.y = 0.0;
+-  odom.twist.twist.angular.z = rf2o_ref.ang_speed;   //angular speed
+-  //publish the message
+-  odom_pub->publish(odom);
++  odom.pose.pose.orientation = tf2::toMsg(q);
++  odom.twist.twist.linear.x  = vx;
++  odom.twist.twist.linear.y  = vy;
++  odom.twist.twist.angular.z = wz;
++
++  // covarianzas (diagonal; indices 0=x 7=y 14=z 21=roll 28=pitch 35=yaw)
++  odom.pose.covariance[0]  = pose_var_xy;
++  odom.pose.covariance[7]  = pose_var_xy;
++  odom.pose.covariance[14] = 1e6;
++  odom.pose.covariance[21] = 1e6;
++  odom.pose.covariance[28] = 1e6;
++  odom.pose.covariance[35] = pose_var_yaw;
++  odom.twist.covariance[0]  = twist_var_vx;
++  odom.twist.covariance[7]  = twist_var_vy;
++  odom.twist.covariance[14] = 1e6;
++  odom.twist.covariance[21] = 1e6;
++  odom.twist.covariance[28] = 1e6;
++  odom.twist.covariance[35] = twist_var_wz;
+ 
+-  // 2. publish over tf? (one one node should publish this transform!)
+-  if (publish_tf)
+-  {
+-    RCLCPP_DEBUG(get_logger(), "Publishing TF: [base_link] to [odom]");
+-    geometry_msgs::msg::TransformStamped odom_trans;
+-    odom_trans.header.stamp = rf2o_ref.last_odom_time;    // the time of the last scan used!
+-    odom_trans.header.frame_id = odom_frame_id;
+-    odom_trans.child_frame_id = base_frame_id;
+-    odom_trans.transform.translation.x = rf2o_ref.robot_pose_.translation()(0);
+-    odom_trans.transform.translation.y = rf2o_ref.robot_pose_.translation()(1);
+-    odom_trans.transform.translation.z = 0.0;
+-    odom_trans.transform.rotation = quaternion;
+-    //send the transform
+-    odom_broadcaster->sendTransform(odom_trans);
+-  }
++  odom_pub->publish(odom);
+ }
+ 
+-} /* namespace rf2o */
+-
+-
+-//-----------------------------------------------------------------------------------
+-//                                   MAIN
+-//-----------------------------------------------------------------------------------
+ int main(int argc, char** argv)
+ {
+   rclcpp::init(argc, argv);
+-  auto myLaserOdomNode = std::make_shared<rf2o::CLaserOdometry2DNode>();
+-
+-  // set desired loop rate
+-  rclcpp::Rate rate(myLaserOdomNode->freq);
+-
+-  // Loop
+-  while (rclcpp::ok()){ 
+-      rclcpp::spin_some(myLaserOdomNode);
+-      myLaserOdomNode->process();
+-      rate.sleep();
+-  }
+-
++  rclcpp::spin(std::make_shared<rf2o::CLaserOdometry2DNode>());
++  rclcpp::shutdown();
+   return 0;
+-}
+\ No newline at end of file
++}

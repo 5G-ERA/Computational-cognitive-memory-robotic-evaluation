@@ -1,0 +1,195 @@
+{
+ "inicio_pared_s": 1794932249.4263666,
+ "fin_pared_s": 1794932467.4001036,
+ "temas": {
+  "/robot/cmd_vel": {
+   "tipo": null,
+   "mensajes": 0,
+   "no_nulos": 0,
+   "primero_s": null,
+   "ultimo_s": null,
+   "publicadores": []
+  },
+  "/robot/cmd_vel_nav": {
+   "tipo": "geometry_msgs/msg/Twist",
+   "mensajes": 450,
+   "no_nulos": 449,
+   "primero_s": 148.129,
+   "ultimo_s": 170.493,
+   "publicadores": [
+    "_NODE_NAMESPACE_UNKNOWN_/_NODE_NAME_UNKNOWN_",
+    "/robot/controller_server",
+    "/robot/behavior_server"
+   ]
+  },
+  "/robot/move_base/cmd_vel": {
+   "tipo": "geometry_msgs/msg/Twist",
+   "mensajes": 481,
+   "no_nulos": 476,
+   "primero_s": 148.173,
+   "ultimo_s": 203.717,
+   "publicadores": [
+    "_NODE_NAMESPACE_UNKNOWN_/_NODE_NAME_UNKNOWN_",
+    "/robot/velocity_smoother",
+    "/_ros2cli_4016482",
+    "/_ros2cli_4019792"
+   ]
+  },
+  "/robot/robotnik_base_control/cmd_vel_limited": {
+   "tipo": "geometry_msgs/msg/TwistStamped",
+   "mensajes": 18935,
+   "no_nulos": 2413,
+   "primero_s": 0.074,
+   "ultimo_s": 217.974,
+   "publicadores": [
+    "_NODE_NAMESPACE_UNKNOWN_/_NODE_NAME_UNKNOWN_",
+    "/robot/robotnik_base_control"
+   ]
+  },
+  "/robot/speed_limit": {
+   "tipo": "nav2_msgs/msg/SpeedLimit",
+   "mensajes": 0,
+   "no_nulos": 0,
+   "primero_s": null,
+   "ultimo_s": null,
+   "publicadores": []
+  },
+  "/seguridad/salida_sombra/cmd_vel": {
+   "tipo": "geometry_msgs/msg/Twist",
+   "mensajes": 10672,
+   "no_nulos": 0,
+   "primero_s": 0.581,
+   "ultimo_s": 215.744,
+   "publicadores": [
+    "/seguridad_nodo_2d966ce1c4024ac3bb52b3df34991ab9"
+   ]
+  },
+  "/seguridad/entrada/nav2": {
+   "tipo": "geometry_msgs/msg/Twist",
+   "mensajes": 0,
+   "no_nulos": 0,
+   "primero_s": null,
+   "ultimo_s": null,
+   "publicadores": []
+  },
+  "/seguridad/entrada/habilidad": {
+   "tipo": "geometry_msgs/msg/Twist",
+   "mensajes": 0,
+   "no_nulos": 0,
+   "primero_s": null,
+   "ultimo_s": null,
+   "publicadores": []
+  }
+ },
+ "objetivos_navigate_to_pose": {
+  "6ab437c73b7d4d7daf8b710bae5f1a24": {
+   "visto_s": 0.006,
+   "estados": [
+    [
+     0.006,
+     "ABORTED"
+    ]
+   ]
+  },
+  "d931ea3afd6c40a2aff7c4ed65075ed8": {
+   "visto_s": 0.006,
+   "estados": [
+    [
+     0.006,
+     "ABORTED"
+    ]
+   ]
+  },
+  "2cc7985d0c0f4858a6f0fcfa663a447e": {
+   "visto_s": 0.006,
+   "estados": [
+    [
+     0.006,
+     "SUCCEEDED"
+    ]
+   ]
+  },
+  "4d74147458bd488287116b6559082d73": {
+   "visto_s": 0.006,
+   "estados": [
+    [
+     0.006,
+     "SUCCEEDED"
+    ]
+   ]
+  },
+  "f2b7ac7b0c314d078b3213208a090dbc": {
+   "visto_s": 148.068,
+   "estados": [
+    [
+     148.068,
+     "EXECUTING"
+    ],
+    [
+     170.525,
+     "SUCCEEDED"
+    ]
+   ]
+  }
+ },
+ "nodos_sombra": {
+  "/seguridad_nodo_2d966ce1c4024ac3bb52b3df34991ab9": {
+   "papel": "seguridad_sombra",
+   "publicadores": {
+    "/parameter_events": [
+     "rcl_interfaces/msg/ParameterEvent"
+    ],
+    "/rosout": [
+     "rcl_interfaces/msg/Log"
+    ],
+    "/seguridad/eventos": [
+     "std_msgs/msg/String"
+    ],
+    "/seguridad/salida_sombra/cmd_vel": [
+     "geometry_msgs/msg/Twist"
+    ]
+   },
+   "clientes": {}
+  },
+  "/ejecutor_f5b_exploracion": {
+   "papel": "ejecutor",
+   "publicadores": {
+    "/parameter_events": [
+     "rcl_interfaces/msg/ParameterEvent"
+    ],
+    "/rosout": [
+     "rcl_interfaces/msg/Log"
+    ],
+    "/seguridad/asigna": [
+     "std_msgs/msg/String"
+    ],
+    "/seguridad/cancela": [
+     "std_msgs/msg/String"
+    ],
+    "/seguridad/latido": [
+     "std_msgs/msg/String"
+    ],
+    "/seguridad/libera": [
+     "std_msgs/msg/String"
+    ],
+    "/seguridad/libera_retencion": [
+     "std_msgs/msg/String"
+    ],
+    "/seguridad/retiene": [
+     "std_msgs/msg/String"
+    ]
+   },
+   "clientes": {}
+  }
+ },
+ "violaciones": [],
+ "errores_sondeo": [],
+ "sombra_en_temas_prohibidos": {
+  "/robot/cmd_vel": [],
+  "/robot/cmd_vel_nav": [],
+  "/robot/move_base/cmd_vel": [],
+  "/robot/robotnik_base_control/cmd_vel_limited": [],
+  "/robot/speed_limit": []
+ },
+ "veredicto": "CERO_ORDENES_DE_LA_SOMBRA"
+}

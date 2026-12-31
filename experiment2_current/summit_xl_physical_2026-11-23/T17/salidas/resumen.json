@@ -1,0 +1,163 @@
+{
+  "atravesadas_sin_dato": [],
+  "causa_fin": "PARADA_SEGURIDAD",
+  "codigo_salida": 0,
+  "condicion": "C3",
+  "decidiendo_s": 0.106,
+  "disparo": {
+    "armada_pared_s": 1795461275.8185267,
+    "disparo": "MOVIMIENTO",
+    "disparo_pared_s": 1795461302.0368738,
+    "espera_max_s": 900,
+    "modo": "movimiento",
+    "muestras": [
+      [
+        1795461302.0040216,
+        0.053735466841883066,
+        -0.04014058730216099
+      ],
+      [
+        1795461302.020556,
+        0.06188956104624792,
+        -0.03543870185679318
+      ],
+      [
+        1795461302.035275,
+        0.061721982470374685,
+        -0.0351008418247907
+      ]
+    ]
+  },
+  "duracion_s": 56.357654923000155,
+  "episode_id": "T17",
+  "estado_sombra": "SOMBRA_NO_EJECUTADO",
+  "fases_vistas": [
+    "aproximacion"
+  ],
+  "fronteras_pendientes": 0,
+  "fronteras_sha256": "970931fc8ee9d8b3376fb1039daf36b04b742aa5faa3cec5e6eb9f1c46c259ab",
+  "inflacion": {
+    "cost_scaling_factor": 4.0,
+    "inflation_radius": 1.5
+  },
+  "intervenciones": {
+    "bloqueadas": 0,
+    "parada_protectora": 0,
+    "reintentos": 0,
+    "sin_vincular": 0
+  },
+  "modo_recogida": "lazo",
+  "n_fronteras": 1,
+  "pendientes_sin_terminal": [],
+  "registro_ultimo_hash": "80d6642705bfd1815a13dbf0849f172ab3468c642b512ce46c4bb896cd554d89",
+  "resultado_finalizacion": {
+    "estado": null,
+    "estado_sombra": "SOMBRA_NO_EJECUTADO",
+    "guarda": {
+      "denegados": [],
+      "sustituidos": [
+        {
+          "cliente": "/robot/request_nomotion_update",
+          "tipo": "std_srvs/srv/Empty"
+        }
+      ]
+    },
+    "inventario_final": {
+      "clientes": [],
+      "clientes_accion": [],
+      "grafo": {
+        "clientes": [],
+        "publicadores": [
+          [
+            "/parameter_events",
+            [
+              "rcl_interfaces/msg/ParameterEvent"
+            ]
+          ],
+          [
+            "/rosout",
+            [
+              "rcl_interfaces/msg/Log"
+            ]
+          ],
+          [
+            "/seguridad/asigna",
+            [
+              "std_msgs/msg/String"
+            ]
+          ],
+          [
+            "/seguridad/cancela",
+            [
+              "std_msgs/msg/String"
+            ]
+          ],
+          [
+            "/seguridad/latido",
+            [
+              "std_msgs/msg/String"
+            ]
+          ],
+          [
+            "/seguridad/libera",
+            [
+              "std_msgs/msg/String"
+            ]
+          ],
+          [
+            "/seguridad/libera_retencion",
+            [
+              "std_msgs/msg/String"
+            ]
+          ],
+          [
+            "/seguridad/retiene",
+            [
+              "std_msgs/msg/String"
+            ]
+          ]
+        ]
+      },
+      "prohibidos": [],
+      "publicadores": [
+        {
+          "tema": "/parameter_events",
+          "tipo": "rcl_interfaces/msg/ParameterEvent"
+        },
+        {
+          "tema": "/seguridad/asigna",
+          "tipo": "std_msgs/msg/String"
+        },
+        {
+          "tema": "/seguridad/libera",
+          "tipo": "std_msgs/msg/String"
+        },
+        {
+          "tema": "/seguridad/cancela",
+          "tipo": "std_msgs/msg/String"
+        },
+        {
+          "tema": "/seguridad/latido",
+          "tipo": "std_msgs/msg/String"
+        },
+        {
+          "tema": "/seguridad/retiene",
+          "tipo": "std_msgs/msg/String"
+        },
+        {
+          "tema": "/seguridad/libera_retencion",
+          "tipo": "std_msgs/msg/String"
+        }
+      ]
+    },
+    "limpieza_pendiente": false,
+    "motivo": "SOMBRA: sin ProtectiveStop (mandaría CancelGoal de todos los objetivos a las acciones de Nav2)",
+    "realizador": "protective_stop_final"
+  },
+  "sombra": true,
+  "tope_descuenta_decision": true,
+  "version": "ejecutor_exploracion 0.2 (8-oct-2026; primera fase sólo con Nav2 navegando)",
+  "version_lazo": "lazo M3 0.2 (11-oct-2026; plan C1–C3 sim; tras la revisión de Astra)",
+  "version_lazo_llm": "lazo_llm_ros M3 0.1 (2-nov-2026; lote en vivo)",
+  "version_sombra": "lazo_sombra_ros 0.3 (10-nov-2026; el enclavamiento propio no cierra la sombra antes del corte alineado; sombra en el Summit XL real; corte «alineado» por marca)"
+}

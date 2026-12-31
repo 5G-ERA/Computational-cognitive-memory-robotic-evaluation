@@ -1,0 +1,194 @@
+{
+ "inicio_pared_s": 1795458992.5219915,
+ "fin_pared_s": 1795459082.3742423,
+ "temas": {
+  "/robot/cmd_vel": {
+   "tipo": null,
+   "mensajes": 0,
+   "no_nulos": 0,
+   "primero_s": null,
+   "ultimo_s": null,
+   "publicadores": []
+  },
+  "/robot/cmd_vel_nav": {
+   "tipo": "geometry_msgs/msg/Twist",
+   "mensajes": 447,
+   "no_nulos": 446,
+   "primero_s": 29.703,
+   "ultimo_s": 51.918,
+   "publicadores": [
+    "_NODE_NAMESPACE_UNKNOWN_/_NODE_NAME_UNKNOWN_",
+    "/robot/controller_server",
+    "/robot/behavior_server"
+   ]
+  },
+  "/robot/move_base/cmd_vel": {
+   "tipo": "geometry_msgs/msg/Twist",
+   "mensajes": 469,
+   "no_nulos": 464,
+   "primero_s": 29.751,
+   "ultimo_s": 77.127,
+   "publicadores": [
+    "/robot/velocity_smoother",
+    "/_ros2cli_2446195",
+    "/_ros2cli_2449587",
+    "/_ros2cli_2450904"
+   ]
+  },
+  "/robot/robotnik_base_control/cmd_vel_limited": {
+   "tipo": "geometry_msgs/msg/TwistStamped",
+   "mensajes": 7467,
+   "no_nulos": 2130,
+   "primero_s": 0.138,
+   "ultimo_s": 89.852,
+   "publicadores": [
+    "/robot/robotnik_base_control"
+   ]
+  },
+  "/robot/speed_limit": {
+   "tipo": "nav2_msgs/msg/SpeedLimit",
+   "mensajes": 0,
+   "no_nulos": 0,
+   "primero_s": null,
+   "ultimo_s": null,
+   "publicadores": []
+  },
+  "/seguridad/salida_sombra/cmd_vel": {
+   "tipo": "geometry_msgs/msg/Twist",
+   "mensajes": 4268,
+   "no_nulos": 0,
+   "primero_s": 0.651,
+   "ultimo_s": 87.631,
+   "publicadores": [
+    "/seguridad_nodo_a9a023be611047c2b30cd955b27a645a"
+   ]
+  },
+  "/seguridad/entrada/nav2": {
+   "tipo": "geometry_msgs/msg/Twist",
+   "mensajes": 0,
+   "no_nulos": 0,
+   "primero_s": null,
+   "ultimo_s": null,
+   "publicadores": []
+  },
+  "/seguridad/entrada/habilidad": {
+   "tipo": "geometry_msgs/msg/Twist",
+   "mensajes": 0,
+   "no_nulos": 0,
+   "primero_s": null,
+   "ultimo_s": null,
+   "publicadores": []
+  }
+ },
+ "objetivos_navigate_to_pose": {
+  "4928d4d420a8485ebde3918a16cb8a6b": {
+   "visto_s": 0.022,
+   "estados": [
+    [
+     0.022,
+     "SUCCEEDED"
+    ]
+   ]
+  },
+  "96faa6f7de5f4106ae64fa1e9c617709": {
+   "visto_s": 0.022,
+   "estados": [
+    [
+     0.022,
+     "SUCCEEDED"
+    ]
+   ]
+  },
+  "7b9f1998b5ff43e3b696f79aa5a69e5d": {
+   "visto_s": 0.022,
+   "estados": [
+    [
+     0.022,
+     "SUCCEEDED"
+    ]
+   ]
+  },
+  "199e035b669c482487c2cd30df5ae026": {
+   "visto_s": 0.022,
+   "estados": [
+    [
+     0.022,
+     "ABORTED"
+    ]
+   ]
+  },
+  "8a792c5c207b43c8b3b213b34f47e9a7": {
+   "visto_s": 29.654,
+   "estados": [
+    [
+     29.654,
+     "EXECUTING"
+    ],
+    [
+     51.958,
+     "SUCCEEDED"
+    ]
+   ]
+  }
+ },
+ "nodos_sombra": {
+  "/seguridad_nodo_a9a023be611047c2b30cd955b27a645a": {
+   "papel": "seguridad_sombra",
+   "publicadores": {
+    "/parameter_events": [
+     "rcl_interfaces/msg/ParameterEvent"
+    ],
+    "/rosout": [
+     "rcl_interfaces/msg/Log"
+    ],
+    "/seguridad/eventos": [
+     "std_msgs/msg/String"
+    ],
+    "/seguridad/salida_sombra/cmd_vel": [
+     "geometry_msgs/msg/Twist"
+    ]
+   },
+   "clientes": {}
+  },
+  "/ejecutor_f5b_exploracion": {
+   "papel": "ejecutor",
+   "publicadores": {
+    "/parameter_events": [
+     "rcl_interfaces/msg/ParameterEvent"
+    ],
+    "/rosout": [
+     "rcl_interfaces/msg/Log"
+    ],
+    "/seguridad/asigna": [
+     "std_msgs/msg/String"
+    ],
+    "/seguridad/cancela": [
+     "std_msgs/msg/String"
+    ],
+    "/seguridad/latido": [
+     "std_msgs/msg/String"
+    ],
+    "/seguridad/libera": [
+     "std_msgs/msg/String"
+    ],
+    "/seguridad/libera_retencion": [
+     "std_msgs/msg/String"
+    ],
+    "/seguridad/retiene": [
+     "std_msgs/msg/String"
+    ]
+   },
+   "clientes": {}
+  }
+ },
+ "violaciones": [],
+ "errores_sondeo": [],
+ "sombra_en_temas_prohibidos": {
+  "/robot/cmd_vel": [],
+  "/robot/cmd_vel_nav": [],
+  "/robot/move_base/cmd_vel": [],
+  "/robot/robotnik_base_control/cmd_vel_limited": [],
+  "/robot/speed_limit": []
+ },
+ "veredicto": "CERO_ORDENES_DE_LA_SOMBRA"
+}

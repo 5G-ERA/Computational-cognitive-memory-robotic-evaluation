@@ -5414,6 +5414,258 @@
    "sha256": "5e2a4cc8227866f13d73e08acf40affc9d78a7cc589e2e8ae60b097b7e8ee33c",
    "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/RESULTADO_PRUEBA_SUMMIT_gpt-luna-codex.json (copied 30 December 2026)",
    "note": "result file of the simulated Summit XL test (Supplementary Note 4.3); copied as is"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b01.json",
+   "sha256": "f5e83f8f2fc602a53aa9f16f9d376a0552c76e5188dd7a3c01e002390d05a44f",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b01.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b02.json",
+   "sha256": "d002c0ce4d95277d10b3181f2df2c4bc251e3f9c07f1f0e13c2866898a2baf57",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b02.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b03.json",
+   "sha256": "5e5d8890bbb2e7ffb2e16554611fed4e6cd64c396d5f4beece8947f9d19a4599",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b03.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b04.json",
+   "sha256": "ebef2d7d7f5a7f0b12dc0d390487f23cac4ceca5058374c75f738f3b399f08e8",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b04.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b05.json",
+   "sha256": "f62ac02b8baba10458e973802502c9a70dc08c7ddc30093d7be7c6e2fbae7bc9",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b05.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b06.json",
+   "sha256": "4a85f283b624004001af1f8bf5f83b1163715a2968e0881aa40d21481ec2abb6",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b06.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b07.json",
+   "sha256": "2eaf2bebcb1195ba1a9363abc3e37adb0fd5e9a485d82beff5d0bd7e8212ffd2",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b07.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b08.json",
+   "sha256": "15dcf14bddf36dd5d5ce291ef62162ee69268c641e78c6ac29c1d726a2674d96",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b08.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b09.json",
+   "sha256": "3e3e6ea1bea6bb99b09b33208a32cd75d7f630e47962ddb0eb0781b8cddacdcc",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b09.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b10.json",
+   "sha256": "024da47918d9d806d7a9ab8092cc3a6fdfcb81543ef4bac2dcadef56b4c24a7d",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b10.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b11.json",
+   "sha256": "18488280db711b5da7717f71c691461fc1bc9b814300d8a92924dbffeb8e03c5",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b11.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b12.json",
+   "sha256": "e8133c967ec82b8053e2a15ed18cc51d9a3e7235a8da35ffcaf75ab3b3cc77f1",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b12.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b13.json",
+   "sha256": "cd21bcae1d4a249e0de47039f8ac7b51d92740c027e4ad4a28788290e0a63b9b",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b13.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b14.json",
+   "sha256": "872603a4ac55eaa53574abaa21165effd784bfdbd2c3ada197da6a614e7bdc52",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b14.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b15.json",
+   "sha256": "8e08ea08062d4ba60b4bd1eb18fe164b16ac03e12cd1174ee515e621b01b8d5c",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b15.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b16.json",
+   "sha256": "056f0602b80732814f30548571e8632793bf0b80904c4b3a6195e26485ae3bda",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b16.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b17.json",
+   "sha256": "6ce5cae141bb3dbf84d1316c6925aab4a0e0aba806c7d1fcd9d10932fe75b2ba",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b17.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b18.json",
+   "sha256": "b3bd7d085809719f0347985a08d40b8559dda81c3aabb21bd62bc97ae664b5c8",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b18.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b19.json",
+   "sha256": "b1aed406cb07f4c35a1172358ddfe4e4a1385c47ad4bca229952813650266c00",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b19.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b20.json",
+   "sha256": "0ed69b7bcefa98c4b979cc83035cff21121c1139e383c12cd7fc8efceaf3a2b5",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b20.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b21.json",
+   "sha256": "84620e846c1fd4b564114ed3ba26f014772bae149390127e547291075af0d4de",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_claude-opus-cc_b21.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b01.json",
+   "sha256": "5d6da6ed32c5642c74af67f6f0ab3c9d84eed683c107b792f93ef146bfb4fd97",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b01.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b02.json",
+   "sha256": "dc3d6e44a8538d7120867c354d506f9e1aa1008db2f3e79eb59855ee9c8f9586",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b02.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b03.json",
+   "sha256": "66dbc64ec1051dd95924f728697854e5a83b7c42e0a5f6c55c536ae37f1df359",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b03.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b04.json",
+   "sha256": "6dc0b99e9196a20eeb8e8a50ca0e81722aa92e87a8de10ec0f56671fdc96f9b3",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b04.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b05.json",
+   "sha256": "470c4ac30a1c5532143d65583b73460dae4121df7aff909971ba5d2c9b8fa8e8",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b05.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b06.json",
+   "sha256": "f01ac1db166f7b48c9b17728742836b3381f396ad8dbb5e001a51e13bb153519",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b06.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b07.json",
+   "sha256": "cffeb022022328d30a88824adffda4818ae84b6b999a0c0ab3754261348fbd91",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b07.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b08.json",
+   "sha256": "3ac9f28cacf69e06ecff7a53d5c97ff1601e4e010c51f7b0d902a88b5d0d4c44",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b08.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b09.json",
+   "sha256": "9bee00dde26b94fbadbb9779119b10dd9116e07421a534c15a344acc82dca737",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b09.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b10.json",
+   "sha256": "03c932ac2dcb561d9f1b6868ce99e176b91bd4b90ef15de926edbf68aec9d06e",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b10.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b11.json",
+   "sha256": "219548eb60ea374b8f4d1af4de418a337e7613db944b3c6a96ae0f98b31d6312",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b11.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b12.json",
+   "sha256": "431dc561c60f0e78c10dff38142ddcc3c0ccf94ac9bf0d3d4a7f28bf29585931",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b12.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b13.json",
+   "sha256": "0f75170bf77541920eaf504cf11ec41479acdc0b11a6ea2f61bdef09a5c4da7d",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b13.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b14.json",
+   "sha256": "2e657e3aa2e90e0810ee1ee1e77b16286f01a2f92853db46ae1f4339237684c4",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b14.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b15.json",
+   "sha256": "4ccc97e3a4192423b08ba63a98bff75fc4e70ccb780cdd74697c4f4eca84e7c2",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b15.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b16.json",
+   "sha256": "f3da5229ba34806af8eaa12b94756c72432dcc96f41706d7825e74e9449205eb",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b16.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b17.json",
+   "sha256": "8b8502c35aba1fd21accfa52d51a1719d59634fe68361978325efc8307161ba6",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b17.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b18.json",
+   "sha256": "0bc86fae16103c2f7aa0eb3997001266895ebc9d7e38559e92902be351d36d62",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b18.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b19.json",
+   "sha256": "53c4bf4ff8e70c585b5b5a644268db9b198cec6cc00e6fb1d6f13f8c0f0eff08",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b19.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b20.json",
+   "sha256": "c1f684565b8c5f599b2cda485fa7e540051c0cd0faa9f54cb1d48c4cee2ee08e",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b20.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b21.json",
+   "sha256": "4fd595bbaee3564238efcf05f4b0784e72c6cc2c97b7b49da12b489960c745b2",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/prueba_summit_brazos_2026-12-15/salida/zona_gpt-luna-codex_b21.json (copied 31 December 2026)",
+   "note": "count-mode output of the 15-December arms test"
   }
  ]
 }

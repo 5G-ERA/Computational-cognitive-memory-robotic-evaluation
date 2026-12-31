@@ -1,0 +1,9 @@
+label	start	dest	run_file	result	duration_s	battery	exit_code
+S17_r01	18:00:02	B	20261217_180003_ours_B.json	aborted	88	92	0
+S17_r01b	18:02:39	B	NO_FILE			91	0
+S17_r01b	18:05:53	B	NO_FILE			90	0
+S17_r01b	18:08:28	B	20261217_180829_ours_B.json	reached	66	88	0
+S17_r02	18:11:47	B	20261217_181148_ours_B.json	reached	69	87	0
+S17_r03	18:16:54	B	20261217_181655_ours_B.json	reached	48	84	0
+S17_r04	18:19:31	B	20261217_181931_ours_B.json	reached	61	83	0
+S17_r05	18:22:31	B	20261217_182232_ours_B.json	reached	72	82	0

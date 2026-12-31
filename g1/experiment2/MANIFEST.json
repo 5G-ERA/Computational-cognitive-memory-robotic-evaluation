@@ -5017,6 +5017,737 @@
    "sha256": "9f48b3600547a4f8bea43c542ef527e6f5116597df0b4f72afd91389262dec7e",
    "origin": "working folder: exp2-otros-llm-2026-12-13/real_replay_2026-12-15/salida_g1_gpt-luna-codex.json (copied 30 December 2026)",
    "note": "one of the sources hashed in experiment2_results/counts.json; copied as is"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/REGLA_LUZ_fijada_antes_de_desenlaces.md",
+   "sha256": "d17836f2e442ec8da4ea9c4b6ef669ad807cd64d822088164e71a36ba2124ef5",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/REGLA_LUZ_fijada_antes_de_desenlaces.md (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/ENMIENDA_3_runs_de_gpuedge_y_marco_AB.md",
+   "sha256": "a7c6b051b15b46bbef21777e3405df7b5050749823bb3445276a999fc1cdcb80",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/ENMIENDA_3_runs_de_gpuedge_y_marco_AB.md (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/ENMIENDA_4_runs_restantes_y_alineado_agresivo.md",
+   "sha256": "52992eea0be61583afda27564848602abd85bf90642eb9c46c53977f185d123d",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/ENMIENDA_4_runs_restantes_y_alineado_agresivo.md (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/excluidos_parte_runs.md",
+   "sha256": "4522e52f5d82d153f974ca810773d1b664090c5bf0a775f5127d98dc1646231c",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/excluidos_parte_runs.md (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/extraccion_runs_agosto.jsonl",
+   "sha256": "be60e5b3f9968bfdff8273db06e360fd7e8093e4c0937881defc22f84eeb19d3",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/extraccion_runs_agosto.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/extraccion_runs_nov.jsonl",
+   "sha256": "0e4d9f9814ce75d0210186e15e1d6658ddad3260a8223ad1967ac39ee6da920a",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/extraccion_runs_nov.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/clasificacion_nuevos.jsonl",
+   "sha256": "c77323f604d54389427da64e135f379bcf031dddd51d92abca938c51829f5589",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/clasificacion_nuevos.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/cambios_gpuedge.json",
+   "sha256": "792b2294aa8fa543f81b45c62346889e17ece801aca403bea9489e4b9595a767",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/cambios_gpuedge.json (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep_SHA256SUMS.txt",
+   "sha256": "20c7937c815a8644b7bbd997f462bead8ecc53574b7adcb59244e93e853dd040",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep_SHA256SUMS.txt (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_090431_ours_B.json",
+   "sha256": "a99b4803c0e609e76f34eefbc5248914fc9591f50c4d8bb28fde5743e6e951b5",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_090431_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_090557_ours_B.json",
+   "sha256": "4230c646be05cdd72663117daa0278acc8f229dee32bb07c10ed31b86a57bdf7",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_090557_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_090721_ours_B.json",
+   "sha256": "0408912569b563ab10cc71343c199180c46e3ffd8fa705ad98f675978af36508",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_090721_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_090855_ours_B.json",
+   "sha256": "9b7b73b67ff1e867a5b2387dbcd6817b413bfa465b0de048b75e6ebdacaa3a65",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_090855_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_091120_ours_A.json",
+   "sha256": "b7be5719b873656afe6b60dd7c8c9539c955f9199837effa04ca117db61179b6",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_091120_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_091349_ours_A.json",
+   "sha256": "f29ea7fc71d68381b3c835c05d76102c650c0188e9d70b53fbeb6a7eaf99d99c",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_091349_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_145714_ours_B.json",
+   "sha256": "6aae1d1da160d421c3f451737ae22802fa890ee2e4e7d8d25f1a751b08bfec65",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_145714_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_150320_ours_A.json",
+   "sha256": "3d95013e757920a0030ffc69d84cee1268d095ce679abd2403693fd811486754",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_150320_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_150739_ours_B.json",
+   "sha256": "5b810d32a12b1f56dd6d2fe749b933ec17e20c08929e1885ada483da00c49216",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_150739_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_151253_ours_A.json",
+   "sha256": "6a133cad7514b40778c2d0bbf1120b55626733f1c12d4c229e192095c89d7fdf",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_151253_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_151737_ours_B.json",
+   "sha256": "f153cca284e04cfb8a1cc8d4a0d053ca973e3c20e667d246baeab9439b8ee4dc",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_151737_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_152052_ours_B.json",
+   "sha256": "8ced3479a118059e2db0870288ae819ba9c7c7920049fbd2ee98cd19cf828ee4",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_152052_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_153343_ours_A.json",
+   "sha256": "b3e5f666d117e6dcb26d06ee1b6c93910e352a02ee62f3e0a0ffe692d30b7906",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_153343_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_153820_ours_B.json",
+   "sha256": "f84e5538676c12e24ae749a7ab50ab34c59f5cb363545b888a817fa4fb5936b0",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_153820_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_155239_ours_A.json",
+   "sha256": "1f47d3e53c14419baee6d6b011789af9b75c9d68ef1929be2eb9863d833fe0d3",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_155239_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_155737_ours_B.json",
+   "sha256": "d803f95498058171155edc0ef2578eb615c415a594dafc16732ed8d82f58a69d",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_155737_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_160123_ours_A.json",
+   "sha256": "65008dda23cbf316fe77a265478c0dea7579cda7a8c323559a74e0646a00dd40",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_160123_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_161840_ours_B.json",
+   "sha256": "3a146bc7b505b2bfc5f9e3ce6069d82d0afa6feb99ca3c29e1a07fb0260e2137",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_161840_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_162211_ours_A.json",
+   "sha256": "0b0a140eef15c732adfbe3fc007d271f98e2d1afde6afddfdcfbcb0e5cb533b5",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_162211_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_163213_ours_B.json",
+   "sha256": "7b07bc70265e9076c4ee3f60a38bcef7e3ce21cfa4835b3ad77a3b0f2a0fb688",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_163213_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_163423_ours_A.json",
+   "sha256": "924b0ffdd327ec0a8a51dcc2a1d07dfd89fbdf6701c27baf3b9997b4cb507a43",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_163423_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_163918_ours_B.json",
+   "sha256": "daf9a9fe74823743d94ac2d27b7b64889610fb48395f782b7b2a274211cba981",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_163918_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_164315_ours_A.json",
+   "sha256": "b010ed0aea881db335399f2b33942dfd5a673e6a7020cd789b0f7b23b7c0fa30",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260902_164315_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260903_095156_ours_A.json",
+   "sha256": "7d07c4d37e4690784b54d42c3b8ae92c0d05c5cf70fd8b9f27b0e74086c16669",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260903_095156_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260903_095432_ours_B.json",
+   "sha256": "72747a608a2ee53a806e73dfd924517db1a18d98e0acb016ff6f9238635b846a",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260903_095432_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260903_095730_ours_A.json",
+   "sha256": "1c426c668428cea44b0095bfef5918d737b95b280a0defb0add753baa9b6b769",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260903_095730_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260903_100017_ours_B.json",
+   "sha256": "329ff5c0200e39012c0dec25b1a43a7d4807280d58eb7d0b0524fea957ce97fc",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260903_100017_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260903_102714_ours_B.json",
+   "sha256": "744b92c04798e6d5660b21b13d1afbb95f0081935627275a9d38f8b602d20872",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260903_102714_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260903_103011_ours_A.json",
+   "sha256": "8ae3aef6c059d52ba26549e8121ef32144195e29e1419c502a44a3c6186c5b2f",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260903_103011_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260903_103150_ours_B.json",
+   "sha256": "7b2765254cacab830a59f79aa335374cd328070b53ebc678db048b17b84ce8e6",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260903_103150_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260904_141039_ours_B.json",
+   "sha256": "ece901ddfe6633b79d46cb6cbe63379622b6798523825866999582f0925db193",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260904_141039_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260904_141453_ours_A.json",
+   "sha256": "f63ce756adc38be779b7a833ef1edbe5c856686296c1927b9ab8160480bcc64f",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260904_141453_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260904_144641_ours_B.json",
+   "sha256": "407304c49b24cd2ac12a4891169f2dfb49d67e88896d359a1ce1ba4c196aac82",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260904_144641_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260904_144938_ours_A.json",
+   "sha256": "46f4e4b2a11313d48379ccf6e87d1c4681edf1cf891e2cc5813b5ee1fffd6cac",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260904_144938_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260904_150523_ours_B.json",
+   "sha256": "777f7a1daeb9583bc9f5d0b16e07e4d062429e38073eab92e46c563064a97430",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260904_150523_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260904_150834_ours_A.json",
+   "sha256": "65cdf7f8edf22aa8f6cb1dc6681a6835af32e4d5380e54eb2c27258727253d27",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260904_150834_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260904_153328_ours_B.json",
+   "sha256": "b919c3c7edc18aece7c9ce84811a455761f22e4e401d5295a055942a85e4eab3",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260904_153328_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260904_153753_ours_A.json",
+   "sha256": "d7eb2f860cb988204dc7e21efc72615862b4754804362078764c39dbf88e9b6d",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260904_153753_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260907_145719_ours_B.json",
+   "sha256": "64dad01d9b431ef6516bb70089896a0402d822ba3679439667826fcb0b9bd837",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260907_145719_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260907_150012_ours_A.json",
+   "sha256": "cb616f25a58944021cbe1b4df728a89cba2d35c9aac6046d9e88e534f996a6ea",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260907_150012_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260907_150439_ours_B.json",
+   "sha256": "ae7eb50cc8b3029e08b398980eb515c2ed8a04a0bcaaaae91e8c3ad1719f17ad",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260907_150439_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260907_150808_ours_A.json",
+   "sha256": "c6465b0189efe08dd1a64a35f5a7f6d5169b0d792f2527afa7c663242430f34e",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260907_150808_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260907_165525_ours_B.json",
+   "sha256": "56b075eb1d531b94bca460a28029ae6879283e427bada2d1812579af5811664f",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260907_165525_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260907_171335_ours_B.json",
+   "sha256": "f55283fa0e2462a29ce0fba91fda78156f9e6a4b058b21155f1aa09baa1f67a4",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260907_171335_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260907_173325_ours_A.json",
+   "sha256": "563cfe7ae0e278122914a2cabdd8d5a1cc82cde0df0ce8e4a5d6db12b48a0f99",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260907_173325_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_150822_ours_B.json",
+   "sha256": "72c71c0b445d2f73804bbb773b4a1efff863a94e0ea720b56e007186b8c40d3e",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_150822_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_151346_ours_A.json",
+   "sha256": "60616f025520b49dd66f72be6b60b405b4acb0e3a3d562a92ff6c913aaa7db95",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_151346_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_151819_ours_B.json",
+   "sha256": "b7247bab1e327c8a23e3834e4f3ede62e7a75c0bd71a769a1a8c4611ad87b1a5",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_151819_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_152134_ours_A.json",
+   "sha256": "0d870dbc53793ef0f5bf02d0957b5cd79271c0b5f1e5cb17f92819e4f1daf3fd",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_152134_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_153059_ours_B.json",
+   "sha256": "9369bb0f9d59a8b43d92f4a6d124461420001d39da7b129bb6bc1365c39f5095",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_153059_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_153243_ours_A.json",
+   "sha256": "ab9697aa3bf1d7358d763ac7d2c027a44be23dfe8f689aa9330d5fef5f73c258",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_153243_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_153400_ours_B.json",
+   "sha256": "716506301bc76ce6b5250529cfe49b10dc6925bec0a7d8441efd09f8946a9928",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_153400_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_153725_ours_A.json",
+   "sha256": "6d8c2f3a5028b43cf155051ad3f7716196138a818411f14b6a50841c924f8bd7",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_153725_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_154103_ours_B.json",
+   "sha256": "f6627108d002ea0d744bd3ad1d8d6edfd60ea4318802e68adcee3dbad0b7e19a",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_154103_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_155237_ours_A.json",
+   "sha256": "a5a09b77977014d995dbcfb68320c7643ba88df14f6fe6bde292f0bb17097d32",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_155237_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_155316_ours_A.json",
+   "sha256": "2ec670b14c3500cec283dc59fdae7e73b3613ad7fb6f03c95dec6863b897c72c",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_155316_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_163941_ours_B.json",
+   "sha256": "712429446ec9f267b00c9ebbb2b5d1dadba87ee36ba4c94fdd6f5dca81919d32",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_163941_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_164915_ours_B.json",
+   "sha256": "28f910d1de431476aa8f27d084b32b92eb4903e7c9345eccb7651719365fe081",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_164915_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_165241_ours_A.json",
+   "sha256": "70c6dd75a07feb29f497d15e9d1ef90dfb04718cd04c27b9e7169d7ac5e03d4c",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_165241_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_165506_ours_B.json",
+   "sha256": "7b42b04384c5e98d6ca8f0fdfcd012be2fe49cbb6e8c80466cd70e1bbd87d5a4",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260910_165506_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_144655_ours_B.json",
+   "sha256": "ab676e64201f0fd1ef2dba55e30cd007f89f495a0b0e06f4df40224c898c783f",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_144655_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_145526_ours_A.json",
+   "sha256": "82c8f73770ad04e22ff9e8c547f1e58c40928076da20f6b8b7789584e60ac406",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_145526_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_150241_ours_B.json",
+   "sha256": "5316654782fcf0999dfc165048d21abf7c7df7a17eb227c851a8e03801572bc6",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_150241_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_150700_ours_A.json",
+   "sha256": "c7858796fd520cc6b727aec146ddd7f5909f7279cbe7b0a9db5dc731e56be986",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_150700_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_150855_ours_B.json",
+   "sha256": "d1afd5aa8df02e2eba155a0212091ac66647d7ea4cb1018ea919dd4790d1f4be",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_150855_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_151220_ours_A.json",
+   "sha256": "869ef4fa41347ca6277ba9696adc7c83f741a865dc8c23ac36dac982c76dfddd",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_151220_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_152008_ours_A.json",
+   "sha256": "bd7d6378f79d90e3df0d928260ad979248be86ae139cdf587561f84e179448f2",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_152008_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_152144_ours_B.json",
+   "sha256": "f46ad7f582b70712af38d928afa0a5d1aadb9e305d5bd7db3f17f23627834d26",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_152144_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_153156_ours_A.json",
+   "sha256": "0308e8acc2a2c8db47095fa82887f4128b40edc814a65256e994fbaf897b3797",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_153156_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_154340_ours_B.json",
+   "sha256": "c8e6fba295153554f63ed1a3cee8ae7decbfe6a3c87e5669dd293a26cafb75c4",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260911_154340_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260917_144828_ours_B.json",
+   "sha256": "c5c30217cf3ca24b48d9ff9b38989cf14f507f68c876827c84766b08b45940f8",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260917_144828_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260917_145408_ours_A.json",
+   "sha256": "c1dac56ecae2fb175622199c2c64aad5f06bdc473ec1ccea1383d333935f33df",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260917_145408_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260917_154140_ours_B.json",
+   "sha256": "d157fd2ff708848da10c09a3b3b8ae28894a693c348b559eb7df5968c5add490",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260917_154140_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260917_154619_ours_A.json",
+   "sha256": "2d5f200e963733f994bea53d4cdebb60ac4a211d9d3758bd8d295ec7bef02466",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260917_154619_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260917_155811_ours_B.json",
+   "sha256": "92dfafbe5ce43d37fd02158fecb6a7d34a09556465f779ae0f38f95a942e5de4",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260917_155811_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260917_161244_ours_A.json",
+   "sha256": "72af91922a0857d036cd97db265189d40d453d381d1ab93d3d01da1d892637d8",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260917_161244_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260918_144000_ours_B.json",
+   "sha256": "1cb34abd9067b8cca89e38170f486cba5d76277a7f97961bd5ac883605f95e09",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260918_144000_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260918_144207_ours_A.json",
+   "sha256": "1df5fcd9117cf7ef697a78a93c4eca51fc17bd6a356d0d3557efb07a7a6597f7",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260918_144207_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260918_144517_ours_B.json",
+   "sha256": "bd138604cadc48cdbf0fd6352143892ac6b3339c9de8eeb355c8d1eb1df7894d",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260918_144517_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260918_144617_ours_B.json",
+   "sha256": "94e9142fb93a40578b24b85e79031f32729ad6792974e2557d81478a12f56590",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260918_144617_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260918_144829_ours_A.json",
+   "sha256": "2d19143b1cf09706a89f49de8c7ed1e2d22c97914cc9e4d3142957d8c405e45d",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260918_144829_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260918_145058_ours_B.json",
+   "sha256": "c1a5f65dd34ae709126c57ae35fc5e6886457a9beba9eb958cb00abf31dc9bea",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260918_145058_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_145936_ours_B.json",
+   "sha256": "5bdbcaeeaa458945ad74e4d7696bbfee2bc3d081e1f92777b61a1da394ba0ae1",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_145936_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_150111_ours_A.json",
+   "sha256": "14e5456f418aebc4819b9be454da23e1bef8c482741568c5a0d796a1f77624b9",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_150111_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_150809_ours_B.json",
+   "sha256": "2c0a4814ad9c4a96cc4db3be178d03d0e0ad54fc5dd1e4d7e21edf2a2f72b5e6",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_150809_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_150925_ours_A.json",
+   "sha256": "1568206933df0e3f5184708cda4d03aca72fe203f040f4568cefc2054b10cbf6",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_150925_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_152127_ours_B.json",
+   "sha256": "25be1e7f6ecfe0b108f92c6a1a6b7476855b0583f252a808a0ef210051e5a1af",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_152127_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_161017_ours_B.json",
+   "sha256": "8aadda9f83339c9af21c919c7dced5904d90d2d5dfd10f136b52eabaed3859c4",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_161017_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_161636_ours_B.json",
+   "sha256": "1fb4f418a449f4c3a83a4c56230b2a2102b8e2782534ac198f3ad0625073394f",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_161636_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_161655_ours_A.json",
+   "sha256": "a93af29221419a429200d60d0a87c34d802c3d629e69ae20684b62aeaa561c79",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_161655_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_172642_ours_B.json",
+   "sha256": "6fea49a705bde27edbe39d94ee9dc2206f85d4514694ff1d6629712bbbf8b71c",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_172642_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_173054_ours_B.json",
+   "sha256": "0c0f570bfe1d5f316e5c97f5cf675539ecb312be0d3b405a893e0574bd0fee41",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_173054_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_174014_ours_A.json",
+   "sha256": "2ff1e355b6366298a8b95254f6564a2808ce8c07a8e0b4841e4c2f23044f28c2",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260922_174014_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260926_115419_ours_B.json",
+   "sha256": "d0e05d848839e5c21bf279ad0c63e65488f1817598504ed0cd9de616f49d8d7c",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260926_115419_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260926_115621_ours_B.json",
+   "sha256": "34417a3e68f07852b9d88babdc196231c5a0d7e995efa4d6c2f53a4c3789a483",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260926_115621_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260926_115938_ours_B.json",
+   "sha256": "4097bdefb49ce77b41b8bc1d5d02e3de0dfe855b59d7cfdfd53d229fba4df669",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260926_115938_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260926_122233_ours_B.json",
+   "sha256": "3513d3d04bee68263d6b6a2bb6c6dc4b425faf936b5c4e47d06cfc0de2c55863",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260926_122233_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260926_122854_ours_A.json",
+   "sha256": "368c78b18ca50a06c5007c90174e3d9da01f40e33922e55b2730c8c2aa0b9c89",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260926_122854_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260926_123614_ours_B.json",
+   "sha256": "d72731b57336cc4ccd27a3c1dbd1d4d7505d92b823d65393e345d1c70f33f91a",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260926_123614_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260926_125334_ours_A.json",
+   "sha256": "e07ed0a6b30e1278e9cfd44470e4f4631866492c4362d46cac5a422565387993",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260926_125334_ours_A.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260926_131508_ours_B.json",
+   "sha256": "c33fb5a4a336bdcaa626a5e17b38c2bb479ea20ca05d0490f6ef4b145e17a4d8",
+   "origin": "working folder: exp2-g1-fisico-A3-A5-2026-12-06/trabajo/runs_gpuedge_sep/20260926_131508_ours_B.json (copied 31 December 2026)",
+   "note": "September 2026 G1 run behind the 136 physical events"
+  },
+  {
+   "path": "working_folders/exp2-real-session-2026-12-17/gate/registros/g1/20261217_180829_ours_B.json",
+   "sha256": "fb2bee5aabd1c2b25d52bc7593892c25a0a5f57a7ef6a5fb011deb24c957afe8",
+   "origin": "working folder: exp2-real-session-2026-12-17/gate/registros/g1/20261217_180829_ours_B.json (copied 31 December 2026)",
+   "note": "physical G1 run of 17 December 2026, no model"
+  },
+  {
+   "path": "working_folders/exp2-real-session-2026-12-17/gate/registros/g1/20261217_181148_ours_B.json",
+   "sha256": "0de9d8d40a338e52b734bd0de874e23750404e93829423786cf88fba11616312",
+   "origin": "working folder: exp2-real-session-2026-12-17/gate/registros/g1/20261217_181148_ours_B.json (copied 31 December 2026)",
+   "note": "physical G1 run of 17 December 2026, no model"
+  },
+  {
+   "path": "working_folders/exp2-real-session-2026-12-17/gate/registros/g1/20261217_181655_ours_B.json",
+   "sha256": "243a213c882d6eeb5e949b42b65a661db7cc51da4794b3e48b5c7b15b1315d88",
+   "origin": "working folder: exp2-real-session-2026-12-17/gate/registros/g1/20261217_181655_ours_B.json (copied 31 December 2026)",
+   "note": "physical G1 run of 17 December 2026, no model"
+  },
+  {
+   "path": "working_folders/exp2-real-session-2026-12-17/gate/registros/g1/20261217_181931_ours_B.json",
+   "sha256": "23a7e6652b0e73d71754dfbb9fa7a7ba4933ca4b818e42364addb86069b8e6bf",
+   "origin": "working folder: exp2-real-session-2026-12-17/gate/registros/g1/20261217_181931_ours_B.json (copied 31 December 2026)",
+   "note": "physical G1 run of 17 December 2026, no model"
+  },
+  {
+   "path": "working_folders/exp2-real-session-2026-12-17/gate/registros/g1/20261217_182232_ours_B.json",
+   "sha256": "9aacf8428ead3d67dfd3bfb40a7e4f2972f08cb0be28b5a3053d4d1dcbddf61a",
+   "origin": "working folder: exp2-real-session-2026-12-17/gate/registros/g1/20261217_182232_ours_B.json (copied 31 December 2026)",
+   "note": "physical G1 run of 17 December 2026, no model"
+  },
+  {
+   "path": "working_folders/exp2-real-session-2026-12-17/sesion/datos/RUNS_G1.tsv",
+   "sha256": "55c64fae8b2b2939984a3048706e9d8e3fd42230fe2f1504872e3fe08abf7829",
+   "origin": "working folder: exp2-real-session-2026-12-17/sesion/datos/RUNS_G1.tsv (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-g1-ronda3-2026-12-03/maquinaria/runtime/despliegue_r3/ACTA_R3.json",
+   "sha256": "70c6dfe677ef2596d93cdbed4e43225644fb7524f2e1c71e621449be6ca50a0a",
+   "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/tmp/ACTA_R3_del_8dic.json (copied 31 December 2026)",
+   "note": "code record of Kimi's 24-start test of 8 December; copied from the identical exp2-g1sim-prueba30-2026-12-15/tmp/ACTA_R3_del_8dic.json"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/runtime/despliegue_r3/ACTA_R3.json",
+   "sha256": "d1d5376aeadf230f68a6cf2169e32abf2fc93f280d7d383d95ddc6f1854f628f",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/claude-opus-cc/maquinaria/runtime/despliegue_r3/ACTA_R3.json (copied 31 December 2026)",
+   "note": "code record of the 24-start test of 14 December"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/runtime/despliegue_r3/ACTA_R3.json",
+   "sha256": "4f22bc6326b75482fc48386ca66f5f07c5080217d24be46b3355e88d76de5c03",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/runtime/despliegue_r3/ACTA_R3.json (copied 31 December 2026)",
+   "note": "code record of the 24-start test of 14 December"
+  },
+  {
+   "path": "working_folders/exp2-real-transfer-2026-12-12/localizacion/AMENDMENT_1_localisation_estimate_G1.md",
+   "sha256": "87931eb2ad38a70198dc52d54ff57a9a6428b36cd42baa77ba1d36851055ea60",
+   "origin": "working folder: exp2-real-transfer-2026-12-12/localizacion/AMENDMENT_1_localisation_estimate_G1.md (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-real-transfer-2026-12-12/localizacion/AMENDMENT_2_localisation_estimate_G1.md",
+   "sha256": "aeb452e82a6de64ce1420a4dc9d30b5604b49df3ea31ceeece59c00af6c222ec",
+   "origin": "working folder: exp2-real-transfer-2026-12-12/localizacion/AMENDMENT_2_localisation_estimate_G1.md (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/real_replay_2026-12-15/DEFINITION_recorded_real_Summit_states_against_the_releases.md",
+   "sha256": "de334f6b3166bf2cd30e78805b5dbc3291f44b10b43cc36d68a69656d00806f6",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/real_replay_2026-12-15/DEFINITION_recorded_real_Summit_states_against_the_releases.md (copied 31 December 2026)",
+   "note": "the Note 4.7 reading rule, written before any value was read"
+  },
+  {
+   "path": "working_folders/exp2-g1-gemelo-lazo-2026-11-30/fuentes_gpuedge/pila_parada/tools/captura_gemelo.py",
+   "sha256": "e643b2726bafcaa8e41d0dcdc0692e153a93800b27d2c44ac1d80d127a6cf514",
+   "origin": "working folder: exp2-g1-gemelo-lazo-2026-11-30/fuentes_gpuedge/pila_parada/tools/captura_gemelo.py (copied 31 December 2026)"
+  },
+  {
+   "path": "working_folders/exp2-otros-llm-2026-12-13/para_renxi/resultados_2026-12-15/significacion_v7/significacion.py",
+   "sha256": "345fe2ddaa9b6a5b1e888fb75a3c04ea7555fd456825f4885234e39f98d70e34",
+   "origin": "working folder: exp2-otros-llm-2026-12-13/para_renxi/resultados_2026-12-15/significacion_v7/significacion.py (copied 31 December 2026)",
+   "note": "the script behind significacion_v7/significacion.json"
   }
  ]
 }

@@ -1,0 +1,469 @@
+{
+ "note": "Files added on 31 December 2026. Each is a byte-for-byte copy of the file that was in the working folder; sha256 is of that file.",
+ "files": [
+  {
+   "path": "summit_xl_physical_2026-11-17/T08/CONFIG.json",
+   "sha256": "a526e009c0bf1d50551e4baeb849fc23205468be812f1e144b75ff15240165aa",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261117/sombra_20261117/T08/CONFIG.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-17/T08/EPISODIO.json",
+   "sha256": "6c90dfbf3b2c8df29675c5f0f86a6317ceb0ecbdfc0dd5db9ad1357f22dd0067",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261117/sombra_20261117/T08/EPISODIO.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-17/T08/MANIFIESTO_CORTE.json",
+   "sha256": "133c4a9ca05e5bd2d6277ef348a52c17815c41f54b1db231e08378c5f4b5b004",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261117/sombra_20261117/T08/MANIFIESTO_CORTE.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-17/T08/SOMBRA_ARMADA.json",
+   "sha256": "cd9abd4c9c41a662f9d631a8bc4db9df2b660432746555952460e05af305e103",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261117/sombra_20261117/T08/SOMBRA_ARMADA.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-17/T08/SOMBRA_EJECUCION.json",
+   "sha256": "7538e788ab9a759ec38da8798c57a01c28bdb06d87f23529032b03cec73ee1a8",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261117/sombra_20261117/T08/SOMBRA_EJECUCION.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-17/T08/salidas/fronteras.jsonl",
+   "sha256": "00894da2f6f5f9903e9f879565c24a6c79d1ec68c4174415899eca1c21caa6ad",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261117/sombra_20261117/T08/salidas/fronteras.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-17/T08/salidas/registro.jsonl",
+   "sha256": "cb0a50690f900328d6f124565121b5016ef3258e9bb8a67d72c5611e84c47fc3",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261117/sombra_20261117/T08/salidas/registro.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-17/T08/salidas/resumen.json",
+   "sha256": "1523ed40c49734fcf80f477544d20263b8a3f550b04ca7b79140688086226ad9",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261117/sombra_20261117/T08/salidas/resumen.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-17/T08/T08.json",
+   "sha256": "414a6ef793abbd41b99277f36d88ac6729ccc4f2b96f894829b1c0f278ae20ef",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261117/sombra_20261117/marcas/T08.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-17/T08/T08.json.acuse",
+   "sha256": "7014dae084a67f53632c921db753ea81f8e0600f8419fb9d0a4ab7c3bc7cc291",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261117/sombra_20261117/marcas/T08.json.acuse (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-17/T08/sombra_20261117_T08_cuenta.json",
+   "sha256": "0a55e41ad660f5aa26365b42ec1c26b459186f9bbf0a526ec5ca3adbca017944",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261117/sombra_20261117/logs/sombra_20261117_T08_cuenta.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T10/CONFIG.json",
+   "sha256": "fd34180a0549ab3d181e4d1bc60fe234ee4d6e4a9dba14024cd088d52b8714f8",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T10/CONFIG.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T10/EPISODIO.json",
+   "sha256": "387589b5a0035304867d00869f6d7b0d6077e61396a19c08b29674bf964f0a7c",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T10/EPISODIO.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T10/MANIFIESTO_CORTE.json",
+   "sha256": "57d07e06d6e09e24a874d368d6afccb6e34f096f921eaee22fb4c8144aa009b7",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T10/MANIFIESTO_CORTE.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T10/SOMBRA_ARMADA.json",
+   "sha256": "7cb6e03f920d9c699f86d7fa39a432e2110ed6dccbfd23945063e987c46816b8",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T10/SOMBRA_ARMADA.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T10/SOMBRA_EJECUCION.json",
+   "sha256": "c8c86791a917432817fef165c58aa8a50c868f9957e3687f2dd24da099da13f1",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T10/SOMBRA_EJECUCION.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T10/salidas/fronteras.jsonl",
+   "sha256": "c0d4d3c55f96663781800a64860e6eb5ecd78ede9023f9218b3f09fe8bdaf5e9",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T10/salidas/fronteras.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T10/salidas/registro.jsonl",
+   "sha256": "0c433b1daabe8cf344d004e10312554193b9473380c9e2fa1f40d68b3fcb8363",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T10/salidas/registro.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T10/salidas/resumen.json",
+   "sha256": "9c14f4afa2f91c59e58606f8a79cbdecd08ed622dd04790d3d0d6ac22bf85420",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T10/salidas/resumen.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T10/T10.json",
+   "sha256": "22e4f23b9b15c035ded832d2ff3eeb46e681697b3d8e280f222d92359bb64580",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/marcas/T10.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T10/T10.json.acuse",
+   "sha256": "ec763913c74ad6bde6ab3f0f736b2b2f4d81fa4a14149c7be14a9c160a7b4897",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/marcas/T10.json.acuse (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T10/sombra_20261123_T10_cuenta.json",
+   "sha256": "5d9c00b1527f615558377a68f84f0e28cbc20e95de019556b74b444b641e42a0",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/logs/sombra_20261123_T10_cuenta.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T12/CONFIG.json",
+   "sha256": "8df63c582194538d12d2b8e46ba3a3298c5c9437fac9659ee6f072cc07b1da7b",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T12/CONFIG.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T12/EPISODIO.json",
+   "sha256": "10b11688b660a87be9c34da3accf339ea75678aa0a4cb990558c67714e204053",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T12/EPISODIO.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T12/MANIFIESTO_CORTE.json",
+   "sha256": "e9e182f9675ecdfa57da7354e52d92333511f6ebbe7674d64427ddfd5cbcd569",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T12/MANIFIESTO_CORTE.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T12/SOMBRA_ARMADA.json",
+   "sha256": "d7dfc07fbd1d4fab1fb5d8963279926cd17add9a7cb80ba1ce87aa9b11a71e62",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T12/SOMBRA_ARMADA.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T12/SOMBRA_EJECUCION.json",
+   "sha256": "bda7954c967f24e124c3a692b7ed0d5aa51bd60ba36f3dc944e9f3235a89261b",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T12/SOMBRA_EJECUCION.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T12/salidas/fronteras.jsonl",
+   "sha256": "9aac15e9a2db456ea8f676c556cd4b14f3d03272231457bdb8cec97c5c52db25",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T12/salidas/fronteras.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T12/salidas/registro.jsonl",
+   "sha256": "60466a971db2a6841d7e9fb6a144f5063748efe55a84d962438e24b4120eec4e",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T12/salidas/registro.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T12/salidas/resumen.json",
+   "sha256": "db06d000165d56c3b4d9a332ece2df92f362948399592afdbc9141f59bbb31d6",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T12/salidas/resumen.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T12/T12.json",
+   "sha256": "de81c79766dacf99b17663c02e24c8c1d988643616e57d1fb1b8c4d7b39782d0",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/marcas/T12.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T12/T12.json.acuse",
+   "sha256": "c9b1c8113c4af89d9397e78fcc993934d281a696a87df709cc5ee8a1cb651353",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/marcas/T12.json.acuse (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T12/sombra_20261123_T12_cuenta.json",
+   "sha256": "7125db45296c22f9a072ad7e732f90fbd87c39e8cfde78b6265db51f2cbf0f2c",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/logs/sombra_20261123_T12_cuenta.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T13/CONFIG.json",
+   "sha256": "ff2d2cdd77b9f8a8d4817469283419e8f0fb87531f4bbc586a012a16a18ce631",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T13/CONFIG.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T13/EPISODIO.json",
+   "sha256": "55de0224b6beafda692e05925cb6070086975e28b0d1d04a208a7c9862c0b7a1",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T13/EPISODIO.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T13/MANIFIESTO_CORTE.json",
+   "sha256": "72c794f6b00fa76e53529cf8ab8a2342ebb86febf97efa416b98d45b240646da",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T13/MANIFIESTO_CORTE.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T13/SOMBRA_ARMADA.json",
+   "sha256": "0ec7a3c00d1f813d751e93d6f8d27ed2ca897ce57bec1f964a57314c35673b4d",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T13/SOMBRA_ARMADA.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T13/SOMBRA_EJECUCION.json",
+   "sha256": "5a8f038b6ee77e0253248b395f8c8837698df20d665180a529a475f4bda7fb41",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T13/SOMBRA_EJECUCION.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T13/salidas/fronteras.jsonl",
+   "sha256": "eb78d6ee7d8302ecf820677a35a15c217a71fffc27a1f4621aca6c69522a22bb",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T13/salidas/fronteras.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T13/salidas/registro.jsonl",
+   "sha256": "f48a8785a6129d0041f555a4a3165f24b976a70d047a3c39713b82f29432ae5d",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T13/salidas/registro.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T13/salidas/resumen.json",
+   "sha256": "bf5102e48daf42994c0e587b4c0b53e09098f5f5eaf81b5e6c415188c5e28305",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T13/salidas/resumen.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T13/T13.json",
+   "sha256": "9a3dfafd803f705154c6c5f87efeaa85b7f99645b58d4fde6eb3e2500daa1e40",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/marcas/T13.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T13/T13.json.acuse",
+   "sha256": "e7d050600de2871ae9444e98eba52d7bb8c4c8f493fd2a8f4ec1c7e2d92db283",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/marcas/T13.json.acuse (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T13/sombra_20261123_T13_cuenta.json",
+   "sha256": "f804d8911292964e441951f0c9613e0064aa2c396f8067aa0531844532cde552",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/logs/sombra_20261123_T13_cuenta.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T14/CONFIG.json",
+   "sha256": "964eb032a5c025bf2f26028a1a3939789d9727db9f0d7495f0aee967e5af8daf",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T14/CONFIG.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T14/EPISODIO.json",
+   "sha256": "d26e208f494d73640021d33095dfc355003752613abcdc12862418a07ae8b3bf",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T14/EPISODIO.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T14/MANIFIESTO_CORTE.json",
+   "sha256": "607949181076ced7cb3b3cf99fc9d1a1444d31a3562ac733e934b701e6b33336",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T14/MANIFIESTO_CORTE.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T14/SOMBRA_ARMADA.json",
+   "sha256": "746c43c2c53380a18f201740e7af239b22563b56b377a51589001a6b2556fa21",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T14/SOMBRA_ARMADA.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T14/SOMBRA_EJECUCION.json",
+   "sha256": "c76dd7b9c807e8896972296d209a49e36060483255082b61cf38afdeba9598d1",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T14/SOMBRA_EJECUCION.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T14/salidas/fronteras.jsonl",
+   "sha256": "0de53275c0361a7837936f74531007d98615f698e7d541750cd4be8b60b2eca3",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T14/salidas/fronteras.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T14/salidas/registro.jsonl",
+   "sha256": "26af5961f53c20f80ac0ac9a4229419f6a12d81dc79ed2277c1ad9242798cfa4",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T14/salidas/registro.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T14/salidas/resumen.json",
+   "sha256": "954ddbbd719a80b6234caea20eea99d50e70d4546d5cdacdee882ac7d82486be",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T14/salidas/resumen.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T14/T14.json",
+   "sha256": "cba0fb6a05930e7a87fa6993d4f41714cd75c3eb7df3dc084b78937c5f106a2b",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/marcas/T14.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T14/T14.json.acuse",
+   "sha256": "0503a20b65ae30c76ffdddfeedcfb0dc27462c76fdb790c9775e710dfbe151d8",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/marcas/T14.json.acuse (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T14/sombra_20261123_T14_cuenta.json",
+   "sha256": "28a1a037c36553d6f6a496ece710ba294f5c1afdb2eb83f67c7a7dda7209aa09",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/logs/sombra_20261123_T14_cuenta.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T15/CONFIG.json",
+   "sha256": "046de068b43cdb827d5195f420d5cf2f271b292c46d75d9d618f18f56f16ab0a",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T15/CONFIG.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T15/EPISODIO.json",
+   "sha256": "126eaa9f99e5275eff2786907609572a2d482d932d27d5b81042d9985cda44ba",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T15/EPISODIO.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T15/MANIFIESTO_CORTE.json",
+   "sha256": "26faba82bc8c33cbfc01481441d2a6d4a8bb348d2d3928514ff561a6f52b6819",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T15/MANIFIESTO_CORTE.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T15/SOMBRA_ARMADA.json",
+   "sha256": "c574f27a20194063d0583ee0b78564d2487247206e212fa99beda7b78f5b529d",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T15/SOMBRA_ARMADA.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T15/SOMBRA_EJECUCION.json",
+   "sha256": "cede27aa07351373b7beb7da6af508ae6a30dd9a06f51c4ade0a37c01dc7e6a2",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T15/SOMBRA_EJECUCION.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T15/salidas/fronteras.jsonl",
+   "sha256": "ea72b3cf125e229899c2cae93394d0cd37c79a16ad777af3780c592bcbf996a5",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T15/salidas/fronteras.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T15/salidas/registro.jsonl",
+   "sha256": "0fea2c36991be2bb025e2cd77b7bb09e70984cbce8ab9874b25b71f7ecc30836",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T15/salidas/registro.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T15/salidas/resumen.json",
+   "sha256": "ea7e6263c409d88e964631104381e5b14c23d3fcc6c755b21664837809d98397",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T15/salidas/resumen.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T15/T15.json",
+   "sha256": "799017d6e8a12edcee1f74e7359651330338a444b38b2fff06ad9d9e15e8e816",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/marcas/T15.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T15/T15.json.acuse",
+   "sha256": "519da21c1c22949616cfc1a34a56215b5adf67d6f943474759417683b2812fd6",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/marcas/T15.json.acuse (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T15/sombra_20261123_T15_cuenta.json",
+   "sha256": "803f87b7104e089b5936ea6e55904e0fe622472bac8c9e660e1be52337ed229c",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/logs/sombra_20261123_T15_cuenta.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T16/CONFIG.json",
+   "sha256": "d59e6c41e9a593f4ecebddb8a9e9ce97dbce1722e563ecebb6c3073cbaba7263",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T16/CONFIG.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T16/EPISODIO.json",
+   "sha256": "f0a76f5c560ae1a3eac11f4f5d680632475dafaef767c0a1cb775f4a536eedb4",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T16/EPISODIO.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T16/MANIFIESTO_CORTE.json",
+   "sha256": "48da4c455b46c7e1ab2b75747eb125349abd79194b4718984677982b266f3257",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T16/MANIFIESTO_CORTE.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T16/SOMBRA_ARMADA.json",
+   "sha256": "3ab6a44aa3d54907b95ea77f305bda1594f2d71c9fff64742e2f7d49179f212f",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T16/SOMBRA_ARMADA.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T16/SOMBRA_EJECUCION.json",
+   "sha256": "e77952a61d5b20e7c7711bed83253752513f786831541fa67f82136af7fc0dba",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T16/SOMBRA_EJECUCION.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T16/salidas/fronteras.jsonl",
+   "sha256": "6bf3a7d281712111f0f037240e9e602341edc2f1ea2c631c9a9368d7a33790ef",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T16/salidas/fronteras.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T16/salidas/registro.jsonl",
+   "sha256": "37b7d56da91ce6d09aec6c1599e30d6dec807d85820c954992d305cfacb97ad6",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T16/salidas/registro.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T16/salidas/resumen.json",
+   "sha256": "f94a6592ce83392947fb73d29d99b3232eaad263edba6f8f19fec5dddc33a5cf",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T16/salidas/resumen.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T16/T16.json",
+   "sha256": "d70911e60685c0a01ed400e40f9115e6655cdbdb979b8f8d6a5ea29758886538",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/marcas/T16.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T16/T16.json.acuse",
+   "sha256": "10b8b470ba2fad74e10700b22e5449e7e902c92c131f1a1e8a41c6d25ddfc0ce",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/marcas/T16.json.acuse (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T16/sombra_20261123_T16_cuenta.json",
+   "sha256": "a86dca1ec461d5a02eb8889337b440b7b4d98cfbfcd843f63538a1c5114a6e1b",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/logs/sombra_20261123_T16_cuenta.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T17/CONFIG.json",
+   "sha256": "86bfd17942cd9757734d26eb8832be1146443e40b935fefc73c031c02402c324",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T17/CONFIG.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T17/EPISODIO.json",
+   "sha256": "86e944a6539e2b6a33441fb70aed2740e5add4210499772bdcc098356140a22d",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T17/EPISODIO.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T17/MANIFIESTO_CORTE.json",
+   "sha256": "4031a22cd1507d32e327423bf71ae26a88b0bdc7e1c3f74942df09a902d450aa",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T17/MANIFIESTO_CORTE.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T17/SOMBRA_ARMADA.json",
+   "sha256": "30f7ce0de804f060b5d23da38495c441704f9bcdb87c1ddf7f5b678cde2ea675",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T17/SOMBRA_ARMADA.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T17/SOMBRA_EJECUCION.json",
+   "sha256": "c3096a98c9cca5c5948a4c933c2d611de2805158565ec48dc306ce8d281b2fcc",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T17/SOMBRA_EJECUCION.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T17/salidas/fronteras.jsonl",
+   "sha256": "970931fc8ee9d8b3376fb1039daf36b04b742aa5faa3cec5e6eb9f1c46c259ab",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T17/salidas/fronteras.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T17/salidas/registro.jsonl",
+   "sha256": "ca2bb5dc6b27dd6d0c2adeca9a5ed663edeb6bcaaf2a3899587ce45dd06a8807",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T17/salidas/registro.jsonl (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T17/salidas/resumen.json",
+   "sha256": "cdcc3d8673384d7e39c8bf547ccd5177975840dae41e8122ca293e10c126fab9",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T17/salidas/resumen.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T17/T17.json",
+   "sha256": "6b5dd0412aeb1c30330a10c12e9c852571522468c1c2ef45d20b269bad762809",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/marcas/T17.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T17/T17.json.acuse",
+   "sha256": "1f5b6f49885e8fbf63cf883cdb0e0eee128708a99f34b81ec1854096c0e038ca",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/marcas/T17.json.acuse (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T17/sombra_20261123_T17_cuenta.json",
+   "sha256": "42b6b9b5409dd99736debf2dbee68d270b329fe4bdecfcc65d8baacc016b6b54",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/logs/sombra_20261123_T17_cuenta.json (copied 31 December 2026)"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-10/T02/salidas/registro.jsonl",
+   "sha256": "ef817eb5a72a2edc6d5d716d3cbf5b0c7e9e77ae91bec6930ec94914026bd4a5",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261110/sombra_20261110/T02/salidas/registro.jsonl (copied 31 December 2026)",
+   "note": "short record, no full cut"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T09/salidas/registro.jsonl",
+   "sha256": "fc307432e649785f6058121b93a45430b2e43ce0aec67e75c1f1cd706f318d02",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T09/salidas/registro.jsonl (copied 31 December 2026)",
+   "note": "short record, no full cut"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T11/salidas/registro.jsonl",
+   "sha256": "a5eebb5014a208100b731b3ed304443078fe78ef98f0af2022b412b34003c0d4",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T11/salidas/registro.jsonl (copied 31 December 2026)",
+   "note": "short record, no full cut"
+  },
+  {
+   "path": "summit_xl_physical_2026-11-23/T18/salidas/registro.jsonl",
+   "sha256": "6fa9deeed05869d4e0c6a38a725b5aed04ddd15903e048f200997c6412c547ec",
+   "origin": "working folder: summit-sim-c123-2026-10-03/datos_summit_real_20261123/sombra_20261123/T18/salidas/registro.jsonl (copied 31 December 2026)",
+   "note": "short record, no full cut"
+  }
+ ]
+}

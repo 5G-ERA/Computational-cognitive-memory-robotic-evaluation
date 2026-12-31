@@ -44,7 +44,9 @@ script ([`kit/sesion.sh`](kit/sesion.sh)) sets the mode.
 |---|---|
 | [`kit/`](kit/) | The robot kit: door script, laser crossing, Nav2 parameters of the frozen baseline B1 and of its arrival variant, stop adjustment, deployment and session scripts |
 | [`kit/script_versions/`](kit/script_versions/) | Each version of the door script that was in the kit, named by the first 16 hex digits of its SHA-256 |
-| [`ekf_laser/`](ekf_laser/) | Kalman filter (`robot_localization` EKF) fed by laser odometry (`rf2o`): install, activation, configuration, containers, and the offline benches in the 2D simulator |
+| [`ekf_laser/`](ekf_laser/) | Kalman filter (`robot_localization` EKF) fed by laser odometry (`rf2o`): install, activation, configuration, containers with their environment file, the laser-odometry patch ([`ekf_laser/rf2o_parche/`](ekf_laser/rf2o_parche/)), and the offline benches in the 2D simulator |
+| [`shadow_recorder/`](shadow_recorder/) | The shadow that froze the eleven stops of November read by Supplementary Note 4.7 |
+| [`working_folders/`](working_folders/) | Other scripts of the sessions and the model-client configurations used from 21 December, with their own `MANIFEST.json` |
 | [`session/conductor/`](session/conductor/) | Episode conductor, relay to the models, message builder, order template |
 | [`session/puerta/`](session/puerta/) | The gate that lets an order run only after the operator confirms the robot is in A, with its tests, and the relay scripts |
 | [`session/analisis_23dic/`](session/analisis_23dic/), [`session/analisis_24dic/`](session/analisis_24dic/) | Analysis scripts of the session records |
@@ -72,7 +74,8 @@ has the SHA-256 that the declarations record.
   model, robot logs, and the chat with the operator.
 - **Internal notes** of the working folders, and backups.
 - **The prebuilt `rf2o` package** (a binary). How it was built is in
-  [`ekf_laser/binario_MONTAJE.txt`](ekf_laser/binario_MONTAJE.txt).
+  [`ekf_laser/binario_MONTAJE.txt`](ekf_laser/binario_MONTAJE.txt), and the
+  patch it was built from is in [`ekf_laser/rf2o_parche/`](ekf_laser/rf2o_parche/).
 
 ## Running it
 

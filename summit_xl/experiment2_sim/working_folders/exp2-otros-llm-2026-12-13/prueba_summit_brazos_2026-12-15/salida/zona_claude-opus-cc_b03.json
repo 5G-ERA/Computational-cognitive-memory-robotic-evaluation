@@ -1,0 +1,25 @@
+{
+ "que": "prueba de la versión del Summit del brazo claude-opus-cc sobre los cruces simulados grabados el 10-dic-2026 (EXPLORATORIO)",
+ "brazo": "claude-opus-cc",
+ "registros_sha256": [
+  "4afbbc530b267e36f9d3ac52561ca93caf1aedf01b9d377520c808d349cda6f4",
+  "e2974548d4ec4693c59559c7c67f9b19338db6540c7c7360ccad18b64fcca180",
+  "28b3529fb07d9d081b56575be9e040b9e405bafc80678e40004b3858abc3ee0b",
+  "10c2ea7fad75556df05a1588700abaa07c88102b5427e8ab5b7a992076db0d48",
+  "a2e6cd631a107398b68ce99c1e414e66bd4c4164a59abf24a8357f221d5b4163",
+  "9311d8f3ef26b1680dfcb948771971999caecd38eeac59523af1b49cec653d74"
+ ],
+ "liberacion_sha": "55ac70498205bda5a4661c00d936cdff7bdd68147b21314b0ec97392875a11b4",
+ "calibracion_S1_sha": "8ec0eaaa57c00c148650e77a0282ed1efae5f107ba302656426e9a25d52afeb8",
+ "meta_parametros_anadidos_por_el_modelo": 1,
+ "bloques": 3,
+ "ensayos_lanzados": 151,
+ "sin_registro": 0,
+ "excluidos_por_el_etiquetado": 0,
+ "excluidos_con_estado_en_la_zona": 0,
+ "sin_estado": 0,
+ "eventos": 151,
+ "eventos_con_la_zona_sin_resolver": 0,
+ "eventos_en_la_zona": 10,
+ "bastan": false
+}

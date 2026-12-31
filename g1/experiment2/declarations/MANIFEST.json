@@ -7,6 +7,11 @@
    "original_sha256": "196715fad08770425011f79bb18144a1d6c66964319d474991b5f11228db2777",
    "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/DECLARATION_G1SIM_FRESH_TEST_30.md",
    "edited": true
+  },
+  {
+   "path": "DEVIATION_1_G1SIM_FRESH_TEST_30_2026-12-15.md",
+   "sha256": "eb27ff3ec5f6d4c7391f188a5f36574c2e061a4ceedbd80103fef65678975783",
+   "origin": "working folder: exp2-g1sim-prueba30-2026-12-15/DEVIATION_1_first_start_wrong_relay_folder.md (copied 31 December 2026)"
   }
  ]
 }

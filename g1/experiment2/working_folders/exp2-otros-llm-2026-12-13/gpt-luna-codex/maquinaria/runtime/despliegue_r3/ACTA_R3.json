@@ -1,0 +1,287 @@
+{
+ "esquema": "acta_ronda3/1",
+ "escrito": "2026-12-14 20:53:05 CET",
+ "escritor": {
+  "fichero": "acta_r3.py",
+  "sha256": "1c08a31a58987bab1d6a0370c60320edaba474997f4049b0baab2bb827747191"
+ },
+ "nota": "Ronda 3 del Experimento 2, la prueba por episodio en el G1 simulado. Código fijado por fichero y por árbol. Los huecos (sha256 null) se rellenan antes de correr de verdad y se reescribe el acta (escribe --rehaz); con alguno, el bucle sólo corre en seco. Las desviaciones declaradas y las decisiones aplicadas, en LEEME.md.",
+ "codigo": {
+  "ficheros": {
+   "acta_r3.py": "1c08a31a58987bab1d6a0370c60320edaba474997f4049b0baab2bb827747191",
+   "fase13c_g1sim.py": "be2760e49d9177a9ddc2a583c4b1a46047b2659b1e0953019f765910564f2b31",
+   "g1/humo_gemelo.py": "a9ca4621a74990c8737674014d063817295cbafa88be3da75c43f3645061be32",
+   "g1/humo_travesia.sh": "db202fb6a78bf32dd67ca93ab86221f214c79c2cecaa3788f9d40bb271791afe",
+   "g1/marco_g1.py": "b25549d93c6777b0e3dd17f9af50086f0926009082a15f7d91b52b5c0f7423c6",
+   "g1/marco_gemelo.json": "4f250811690040d4a1c82ed76e8d8f69cdaaaf2e40d557ea6ce22f99c2872e89",
+   "g1/planta_g1_gemelo.py": "4b0b94bb0d619bc1d9f4c02de4f485dc11c65a312740345e9c681bc2b6b309ce",
+   "mapa/rbk_2026_09_17_16_23_20.png": "adebafe79c64514aca39e419615e0b94e489f0daabd9489a9fede421911f1587",
+   "mapa/rbk_2026_09_17_16_23_20.yaml": "1d54473c97b1da3da73196a2ebfe7e2e35055090a6bacf00f4a4ccd070f38e00",
+   "rango/rango_D2A_p99.json": "6134b7f63af66f456ea46b4c4af6b356e43087669d787f78fe0529689eb25a51",
+   "ses/comun/categorias.py": "dc4db3d0cb48027ba2a0e3fcd497c9ab933e75a702ae2b7e5fa239bc2abf8d71",
+   "ses/runtime/config_runtime_p99_D2A.json": "0d9af2a103ff45675a4726008783536e5ad8aba036103235c67a4ee67feeb6e6",
+   "ses/runtime/rt/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "ses/runtime/rt/acta.py": "ec53a11916ca950ff5ad90a5e9dc44a603a66d004884b9a807f5777c58dab125",
+   "ses/runtime/rt/carga.py": "8fe8612bb2017d5f47b87b3b2942530b58c97fb87ece2a17730b9f5f299be79a",
+   "ses/runtime/rt/cat10.py": "29d48bbf380a50faa7e14898980a08ec66524e75488f10c6a37b62dd73c5d201",
+   "ses/runtime/rt/config.py": "6a17cf6705fea27fc78f86e0393fd3499a6e195ff10004ff459a2179bdd2a8fe",
+   "ses/runtime/rt/falsas.py": "3e2a5150c17b8f384d6fff9dabd8c2d28983ef2897a087ac5b764babb945ab17",
+   "ses/runtime/rt/geometria.py": "0797d23dcc373f7fd6ebe9a98b256d70b8c5acd5eb02e65f70ac5aafb8a7ef0b",
+   "ses/runtime/rt/huella_g1.py": "c874cace910f8ea8c8c9b0117217e13544d59259aa2d067501b91a7dbf297d13",
+   "ses/runtime/rt/metricas.py": "9c5029fdc9c09038ef28e69ac6755b4ef66a8f83e5f34ae3a7f3f3c685c4c221",
+   "ses/runtime/rt/politicas.py": "5a5822bbc2a572657a1486cd02ea7cd423e35f33dbc04a68aa0e1abf14b917a9",
+   "ses/runtime/rt/politicas_r3.py": "227132f54482f3b5d4141b989a6a6a71c132b8502fa44d663ea6b4fa4c3a767b",
+   "ses/runtime/rt/procedencia.py": "3c3bbc3000623bb98c2d911fd9116eeae4c9dae29ed1d1a3af5b91bee1ef7ef8",
+   "ses/runtime/rt/relevo.py": "10569f65f0e72f0adf430745865fa13a101b7e4faef57a5281e993394662d1e2",
+   "ses/runtime/rt/supervisor.py": "d494e3bef43f09b14ccabb1c79aa152bc128d90d7870e910979f8dbf77715e36"
+  },
+  "arboles": {
+   "raiz": {
+    "sha256": "bba0c77b187b4b533f6155c907e99795b731497b32b966ef761a25d29d533046",
+    "n": 2
+   },
+   "ses/runtime": {
+    "sha256": "dbaafb2d381dedda7c03347f4d09e272f597bad7a2abd58be1cec4a139e3c389",
+    "n": 15
+   },
+   "ses/comun": {
+    "sha256": "5025c747af18874fedeb3d49dcf6e9689b08cce16af205b9cc7763c5a26e4670",
+    "n": 1
+   },
+   "g1": {
+    "sha256": "9adf26e74d831c95fae92972eeb763cc53ba8a0bf0e055e85b06ae7001a76568",
+    "n": 5
+   },
+   "mapa": {
+    "sha256": "cc9bade5f9e8be44afc649a127f96d6990944af349b59c06b03bb28bb8b90e22",
+    "n": 2
+   },
+   "rango": {
+    "sha256": "0d59c3ed4c03a4ad1d61adf0f893c39e58c6e4f5d8890db7771bc81eeee7c8c7",
+    "n": 1
+   }
+  }
+ },
+ "comun": {
+  "carpeta": "comun",
+  "arbol": {
+   "sha256": "5ade576c9d5f5b4af1996abc797aad6a16188192598eee2911b1d54c11d16ca0",
+   "n": 21
+  },
+  "ficheros": {
+   "__init__.py": "606593058ce9069cf42cb72818ddf5776864fcfb8cbfb17adcdf8de58cc6c9cb",
+   "acuerdo.py": "7c938624c1953c31b3600f90fbd290a6bedd4ddec3781658dd6e303aa95fbf01",
+   "admision.py": "5afc38e1da013d6c3dca71f216ddc81ef4d16f34004425f76d536e77d06e76d5",
+   "atribucion.py": "5406aae268759991443ffb1410c8ef34e0e7309a89b4325cec632196468a3114",
+   "base.py": "84522bea13778359815ab545db89124a4ce2c015d43ae5aff077492931d5a7ff",
+   "condiciones.py": "e7fe65522be37f165f45ffc527f8ae316e634d49dd7a6826ba808c9ccf5387ab",
+   "conflicto.py": "2ecc76dfbb6d3288cde9a53dd5be3818fadf9d0aa365aa7cb98513a73505e3e8",
+   "consenso.py": "d26f01fa13271dd8f13073dfae01e61440fa54b09048d3efb106ab4c7ad74566",
+   "dominio.py": "17c9bb7edd1a9c19da795abfccffc5d5c929917bda3672fd33c4f10ce7e17f46",
+   "dominio_objetivo.json": "ba0672a001c3f7d83e6a916ac92390e1f81eadca1e62d4e9fc68207e105ff6aa",
+   "entradas.py": "6163ee8b074f42960eb57992c3372029e8e703df3054073dcff1b93c5b5ab742",
+   "esquemas.py": "6b354860cceddd9c876af724b0deb85c6d3ca9343572b1edb46a7ea6a13db6f5",
+   "herramienta_s1.py": "17c009566841e42278585445eb40ea117c3149f0cdcd95218cd7644aefb20d90",
+   "liberacion_v1.json": "bfb67f6b8e30deb2f7eeb32f0200912ac979d0e96a6ce080613c325a6fa9ebbc",
+   "margen.py": "9cb6864b1a9457566cbe0e449642ddc44c9ace7ce1e3a839e30850a2367778e0",
+   "objetivos.py": "eca4811aff25c943c8794c1cdd7f039d6495274bd62032bf72d9f48998d9bb99",
+   "puerta.py": "1949a0e8cb0c5f4cea89b9d1dd6b4c0fbd9464a87ec7bfb02ddb1e274ba9ddad",
+   "rejilla_objetivo_g1.json": "ff01c89177989d6bc23431cec1abff1f55c7ef5fe7624335c8bd75759f7eb568",
+   "suficiencia_v1.py": "716c98afef26fe5d6e311d907f11bdc0f03dffc85ac9aea4ee6f087533b1a792",
+   "suficiencia_validez.py": "3de2eb2fdf020556d93a323084940e4e7751e01c3c4d0071052e7cc3757bfe1d",
+   "tipo.py": "f5f0b3cd1d54a9f4fb670af53227dd0ec2e7a259087d5f5f8ac528ec70637d35"
+  },
+  "origen": {
+   "carpeta": "/Users/adrianlendinezibanez/Documents/_agentes/exp2-otros-llm-2026-12-13/gpt-luna-codex/maquinaria/comun",
+   "arbol": {
+    "sha256": "5ade576c9d5f5b4af1996abc797aad6a16188192598eee2911b1d54c11d16ca0",
+    "n": 21
+   },
+   "copia_igual_que_el_origen": true,
+   "manifiesto_de_su_agente": {
+    "fichero": "/Users/adrianlendinezibanez/Documents/_agentes/exp2-g1-ronda3-2026-12-03/maquinaria/pruebas/comun/MANIFIESTO.txt",
+    "sha256": "a9f4a80295f6f28bb27b0292251fb67d4498db350eb6b41f433658425d526c0f",
+    "casan": [
+     "__init__.py",
+     "acuerdo.py",
+     "admision.py",
+     "atribucion.py",
+     "base.py",
+     "condiciones.py",
+     "conflicto.py",
+     "consenso.py",
+     "dominio.py",
+     "dominio_objetivo.json",
+     "esquemas.py",
+     "herramienta_s1.py",
+     "liberacion_v1.json",
+     "margen.py",
+     "objetivos.py",
+     "puerta.py",
+     "rejilla_objetivo_g1.json",
+     "suficiencia_v1.py",
+     "suficiencia_validez.py",
+     "tipo.py"
+    ],
+    "no_casan": [
+     "entradas.py"
+    ]
+   }
+  }
+ },
+ "entradas": {
+  "condiciones": {
+   "fichero": "condiciones_ronda3.json",
+   "sha256": "3d34995451ef8eb054e27f91deae1de7edf9568ea3f2bd20c9642f9be1659f5a"
+  },
+  "liberacion": {
+   "fichero": "liberacion_v2.json",
+   "sha256": "9e4afcc555267a1220f0f160a2027b09b60f8cd7707be512304155e75f55959c"
+  },
+  "calibracion": {
+   "fichero": "calibracion_S3.json",
+   "sha256": "6505fa0321c9686955fcb399babeee6a0af602a6b42c084062a3fb73e9d82432"
+  }
+ },
+ "mapa_celdas": {
+  "sha256": "a2e2c6425c12ef267d32dfa3a947376cb5a7173eceaab1156338898578bb48f0",
+  "n": 4274,
+  "lector": "sin PIL (rt/huella_g1.mapa_nav_sin_pil)",
+  "huella_g1_m": [
+   0.3,
+   0.44
+  ]
+ },
+ "constantes": {
+  "POLITICAS": [
+   "B1",
+   "C2",
+   "C3"
+  ],
+  "HUELLA_PILA": "e035316e7071",
+  "MAX_SISTEMA": 5,
+  "MAX_RELEVO_SEGUIDOS": 2,
+  "TOPE_RELEVO_S": 1920.0,
+  "PASO_RELEVO_S": 0.5,
+  "LATIDO_MAX_S": 300.0,
+  "RELEVO_CONTRATO": "os.path.join(AQUI, \"relevo\")",
+  "TOPE_TRAVESIA_S": 150,
+  "TOPE_PLANTA_S": 190,
+  "TOL_COLOCA": [
+   0.02,
+   2.0
+  ]
+ },
+ "leeme": {
+  "fichero": "LEEME.md",
+  "sha256": "520ab06d2ad6aaea872457b12077660fd2e85010ca3834e99299e3c8047614b6"
+ },
+ "documentos": {
+  "PLAN_RONDA3_v3.md": "208dd931b272e15fbab13ce6b8600dd146dba85b350ed1e70c932bb0f75e19ad",
+  "PLAN_RONDA3_v2.md": "4eba5bf38106cafb5f6532cd6339cb7c382610afcba53d8a0d91ef44d70fd3b7",
+  "CONTRATO_INTERFACES.md": "d667d3f5005c96abd0c2180dee8a91d301416c94614708a553715ed0af21945a",
+  "ENTRADAS_PERSONAS.md": "139738bff0545554479d7258fabc37ca3ac4b4e0579853ba5c9d595cec023d5b",
+  "ENTRADAS_ENMIENDA_DOMINIO.md": "780aa76268f4e506f8b51ac4c08ca7be82218346fa3e248619e291011fd9c62f",
+  "REVISION_PLAN_RONDA3.md": "6d245a11ed61ea7031d731707f03fe9eb6c5472c795ce7dd1d6f860e5f3b78df",
+  "eventos_ronda3.py": "cce1b8a5131d3668ef11cfc71bfe99e8fe4d80ce23a0cc7e300d4786df2761a7",
+  "eventos_S3.jsonl": "42788c6d12a22c7fbde9bb15c66a2ee760a1c1e7171197ec95572ed56a8650e7",
+  "eventos_TB_v2.jsonl": "592b62b74f4d1f10834ed35b9ca469196274f1721cf0c48bdb50ac2fafd03f31",
+  "REVISION_CODIGO_RONDA3.md": "8e8185debf9392bfdb19c657f4c86b01d40063e2c7e55b1afe413aba87bae33d",
+  "PREREGISTRO_RONDA3.md": "e4db30b284edd8dcddb0deb5e1351ed801f47862799c4d6b30255e49cd8cabcb",
+  "PREREGISTRO_RONDA3_ENMIENDA_A1.md": "580daace7139f3b71d5cdb3843bbef6c4fe4a37fb056725824f8016fce7e434b",
+  "PREREGISTRO_RONDA3_ENMIENDA_A2.md": "ebd0610f461872b75d3def41788007ac96d4429b5000946336b89d20b3f700f8",
+  "PREREGISTRO_RONDA3_ENMIENDA_A3.md": "d39cff4a862fd91c67434752053e3f4ff64b951f706c0948974496d318ca16c7",
+  "PREREGISTRO_RONDA3_ENMIENDA_A4.md": "f984cb12dbb1f5c90c84ce30ae90523c893dcfb07ea4ec8bed361d61dad77bb4",
+  "PREREGISTRO_RONDA3_ENMIENDA_A5.md": "9b122ef0e2fa2ebbcf00b2d65042797b933e0c4d8b55ace5f59bd50380a6cc06",
+  "PREREGISTRO_RONDA3_ENMIENDA_A6.md": "12c9b94182d0e881e171cd5b97112a64b19e8f8f8e332fc934fc95402a46d041",
+  "PREREGISTRO_RONDA3_ENMIENDA_A7.md": "6b00ef0df0ec19faf23f921b298db5f1b0e6d9cb4bf921e2524463b4bb34a9d8",
+  "PREREGISTRO_RONDA3_ENMIENDA_A8.md": "f71a1731a5a4f669fea048d59e5210916401b89071d19d92c14a250d69314191",
+  "PREREGISTRO_RONDA3_ENMIENDA_A9.md": "f306b1979180784348d3604ccc60d65fe778c1b6fb35c8c02a738d794facc065",
+  "PREREGISTRO_RONDA3_ENMIENDA_A10.md": "43ba9f8fe595c8ee66c263fdf704bab53420b13835506008f5ee3c1c6765244e",
+  "PREREGISTRO_RONDA3_ENMIENDA_A11.md": "5a9b65d2997c1a0213f4b73463e531f2f7059b75b88236cc9a20ee0adcf71762",
+  "PREREGISTRO_RONDA3_ENMIENDA_A12.md": "bf50f01e6d177f1feb3dff4fe4762893e1202f80b4e1f5b01b0b395b02a5a0e1",
+  "PREREGISTRO_RONDA3_ENMIENDA_A13.md": "156b14ea29aa7dc07f4255ee831b14acc27ecbcf46ecd623376a822d904a10fe",
+  "PREREGISTRO_RONDA3_ENMIENDA_A14.md": "b46e2de517c6b82b7b9cf4d967b489b61cb78cea26a1ddcba9de4ec6cb87c4ed",
+  "PREREGISTRO_RONDA3_ENMIENDA_A15.md": "791ad55cd5585f27b460de5217ad087cd38dc6a5cb8b7cb2b440074ac80f0b15",
+  "PREREGISTRO_RONDA3_ENMIENDA_A16.md": "6746b175addfae223e533dc46d2b2ae7b23e783a47dba0a13a6d6b6fc27d1b12",
+  "PREREGISTRO_RONDA3_ENMIENDA_A17.md": "6d86ee37f0c53d69fbdf303135655e140ea4221b81f6972052c1436939de1aa3",
+  "PREREGISTRO_RONDA3_ENMIENDA_A18.md": "15af1246c2710663209a5b52a8a251420ba57a5fcd885e1e60cea8cbe5d5d3dd",
+  "PREREGISTRO_RONDA3_ENMIENDA_A19.md": "64a85639a091c372b23b0e6070fc7e34ca73fbc71770f721ab0224c86a91cdf7",
+  "PREREGISTRO_RONDA3_ENMIENDA_A20.md": "553899df2a9b53080c66e9ddc4490f6f76436c2f43881726a501ff7da11e160c",
+  "PREREGISTRO_RONDA3_ENMIENDA_A21.md": "7336d455bd89f9656edb180e1af559b85da268e1ec30173b6ca6261e0c4abe01",
+  "genera_condiciones_r3.py": "c4a99e9d65bf1f3d912b772be129c6c4487f56936e47fb8e9efbcd4a80fd538b",
+  "condiciones_ronda3_lhs.json": "a746d1c051aa8e0fe80bfde1eae1447b4104455c8181f2432d487fc36463d511",
+  "analiza_r3.py": "2fca3a0e6c02dd22cfeeb2b81b1691b725d197b84d6f422a4f2c37fd452e945f",
+  "repite.py": "487b99a051140feacda9304e7634f1596449a423c4ce738f347f73d5e079b7a4",
+  "genera_rejilla_objetivo.py": "036c4ded83354324d683bb6db1199cac03333bd30ad148bdf61b497898e360dc",
+  "PREREGISTRO_RONDA3_ENMIENDA_A22.md": "c56d24bbdad5c2e633a26414fe80041480545eabccfead371ac9c836cf9f5d18",
+  "PREREGISTRO_RONDA3_ENMIENDA_A23.md": "c5e701b3acfb46bd6934eee6cde47b3953da6da2ee6e9265d494c601546a4d1c",
+  "PREREGISTRO_RONDA3_ENMIENDA_A24.md": "f7419a781aa14b33099d7d95ecf8694eb60cf1f68d68b26467c7a09ce14dd796"
+ },
+ "ronda2": {
+  "carpeta": "/Users/adrianlendinezibanez/Documents/_agentes/exp2-g1-ronda2-2026-12-01/prueba/despliegue",
+  "fase13b_g1sim_sha256": "ab8cd13aa9faac100aa11cabe4b5c06e869c06a8dfa1d5e6d432d17dc3c397f0",
+  "iguales": 18,
+  "cambiados": [
+   {
+    "ruta": "fase13c_g1sim.py",
+    "ruta_ronda2": "fase13b_g1sim.py",
+    "sha256_ronda2": "ab8cd13aa9faac100aa11cabe4b5c06e869c06a8dfa1d5e6d432d17dc3c397f0",
+    "sha256_ronda3": "be2760e49d9177a9ddc2a583c4b1a46047b2659b1e0953019f765910564f2b31",
+    "que": "(c) el bucle de la ronda 3, desde fase13b_g1sim.py v2; (e)–(j) tras la revisión del código: la regla escrita de atribución con una repetición, M6, el dominio, el preregistro, TOL_COLOCA y el tope de 1920 s"
+   },
+   {
+    "ruta": "g1/planta_g1_gemelo.py",
+    "ruta_ronda2": "g1/planta_g1_gemelo.py",
+    "sha256_ronda2": "a8853513b2b9efe11d20b6ba5565d813a5d58d1701856bddedcad87544d6ba9f",
+    "sha256_ronda3": "4b0b94bb0d619bc1d9f4c02de4f485dc11c65a312740345e9c681bc2b6b309ce",
+    "que": "(a) el estado mide con la caja que declara el mapa (la del G1); un MapaNav a secas no se acepta; comprueba_pose (M6)"
+   },
+   {
+    "ruta": "ses/runtime/rt/politicas.py",
+    "ruta_ronda2": "ses/runtime/rt/politicas.py",
+    "sha256_ronda2": "aa6a60dc3e3f689b310598eb19717ecf80cb1824558812347da8050166d7b9c2",
+    "sha256_ronda3": "5a5822bbc2a572657a1486cd02ea7cd423e35f33dbc04a68aa0e1abf14b917a9",
+    "que": "(a) colocable mide con la caja que declara el mapa (la del G1); nota de la ronda 3 en el docstring"
+   },
+   {
+    "ruta": "ses/runtime/rt/supervisor.py",
+    "ruta_ronda2": "ses/runtime/rt/supervisor.py",
+    "sha256_ronda2": "cbb2729856bab3a1497fb20a356da1d62c8c39b8f56299dfac6271214462645d",
+    "sha256_ronda3": "d494e3bef43f09b14ccabb1c79aa152bc128d90d7870e910979f8dbf77715e36",
+    "que": "M6 (la pose releída antes de ejecutar) y los motivos de parada registrados en el momento, para la regla de atribución"
+   }
+  ],
+  "nuevos": [
+   {
+    "ruta": "acta_r3.py",
+    "sha256": "1c08a31a58987bab1d6a0370c60320edaba474997f4049b0baab2bb827747191",
+    "que": "(d) nuevo: escribe y comprueba esta acta"
+   },
+   {
+    "ruta": "ses/runtime/rt/huella_g1.py",
+    "sha256": "c874cace910f8ea8c8c9b0117217e13544d59259aa2d067501b91a7dbf297d13",
+    "que": "(a) nuevo: la caja del G1 sobre el mapa de la oficina, el cálculo de eventos_ronda3.py"
+   },
+   {
+    "ruta": "ses/runtime/rt/politicas_r3.py",
+    "sha256": "227132f54482f3b5d4141b989a6a6a71c132b8502fa44d663ea6b4fa4c3a767b",
+    "que": "(b) nuevo: PoliticaC3Episodio y PoliticaC2Episodio (base, puerta, acción y registro); la guarda común del dominio del objetivo"
+   },
+   {
+    "ruta": "ses/runtime/rt/relevo.py",
+    "sha256": "10569f65f0e72f0adf430745865fa13a101b7e4faef57a5281e993394662d1e2",
+    "que": "(b) nuevo: petición y respuesta por ficheros, con tope"
+   }
+  ],
+  "no_copiados": {
+   "politicas/": "las políticas congeladas de la ronda 2: en la ronda 3 C2 y C3 preguntan en cada frontera (no se copian)",
+   "ses/c25/": "C2.5 se quita",
+   "ses/llm/": "sólo lo usaban las C2/C3 congeladas (rt/politicas.PoliticaLLM); comun/ lleva su copia del evaluador",
+   "ses/runtime/memo_holguras_nav.json": "holguras con la huella del Summit guardadas por pose: cargarla devolvería las del Summit",
+   "rango/rango_union.json": "sólo lo usaban C2-A, C2.5-A, C2-A2 y C2.5-A2, que no se corren",
+   "condiciones_ronda2.json": "las condiciones de la ronda 2; la ronda 3 lleva otras (condiciones_ronda3.json, B17)",
+   "DISENO_RONDA2.md, CORRECCIONES_RONDA2.md, PRUEBA_RONDA2.md, ADENDA_PRUEBA_R2.md": "documentos de la ronda 2; los de la ronda 3 van por huella en «documentos»"
+  }
+ }
+}

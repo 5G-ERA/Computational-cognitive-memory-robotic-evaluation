@@ -1,0 +1,113 @@
+{
+ "manifiesto": "manifiesto_corte 0.3 (10-nov-2026; marca del robot real e indicadores de validez; ContextID, PairID, CutID del documento de contexto de Renxi)",
+ "context_id": "summit_physical",
+ "pair_id": "A_a_B_nominal",
+ "cut_id": "T08/0",
+ "traversal_id": "T08",
+ "t_aligned": 1794932459.6643999,
+ "t_freeze": 1794932460.5960126,
+ "lote": "sombra_20261117",
+ "modo_decisor_en_linea": "prueba",
+ "estado": {
+  "alineado": true,
+  "congelado": true,
+  "valido": true,
+  "clasificado_fuera_de_linea": false
+ },
+ "tiempos": {
+  "armada_pared_s": 1794932253.2447326,
+  "alineado_marca_pared_s": 1794932459.6643999,
+  "marca_leida_pared_s": 1794932459.6647635,
+  "congelado_captura_pared_s": 1794932460.5960126,
+  "corte_sensor_s": 1794932460.5660393,
+  "acuse_pared_s": 1794932464.188784,
+  "componentes": {
+   "scan_stamp_s": 1794932460.5660393,
+   "pose_stamp_s": 1794932460.5660393,
+   "plan_sello_s": 1794932419.1281788
+  },
+  "derivados_s": {
+   "marca_a_captura": 0.9316,
+   "edad_pose_en_captura": 0.03,
+   "edad_scan_en_captura": 0.03,
+   "scan_menos_pose": 0.0,
+   "marca_a_acuse": 4.5244
+  }
+ },
+ "comprobaciones": {
+  "tiempos": {
+   "una_sola_frontera_alineada": true,
+   "captura_posterior_a_la_marca": true,
+   "marca_posterior_al_armado": true,
+   "robot_parado_declarado": true,
+   "ids_de_travesia_y_corte_casan": true
+  },
+  "frescura": {
+   "umbral_declarado_s": 2.0,
+   "pose_fresca": true,
+   "scan_fresco": true,
+   "pose_posterior_a_la_marca": true,
+   "fuente_pose": "AMCL"
+  },
+  "sincronia": {
+   "scan_menos_pose_s": 0.0,
+   "scan_y_pose_dentro_del_umbral": true
+  },
+  "integridad": {
+   "scan_presente": true,
+   "pose_presente": true,
+   "tf_laser_presente": true,
+   "proyeccion_dkp_presente": true,
+   "huellas_declaradas_coinciden": true,
+   "cadena_del_registro_enlazada": true,
+   "ordenes_de_la_sombra": "CERO_ORDENES_DE_LA_SOMBRA",
+   "acuse": "PARADA_DE_FRONTERA_HECHA",
+   "rc": 0
+  }
+ },
+ "versiones": {
+  "lazo": "lazo_sombra_ros 0.3 (10-nov-2026; el enclavamiento propio no cierra la sombra antes del corte alineado; sombra en el Summit XL real; corte «alineado» por marca)",
+  "orquestador": "corre_sombra_robot 0.1 (4-nov-2026)",
+  "ejecutor": "ejecutor_exploracion 0.2 (8-oct-2026; primera fase sólo con Nav2 navegando)",
+  "ejecutor_sha256": "ec49b138348f6bfc5822c44c2bf76c24fc424539144754fa931f96c2383f4a8d",
+  "proyeccion_dkp": "derivaciones_v3 0.2 (12-oct-2026; v3.1: Apéndice A de la v6.3.1; BORRADOR)",
+  "huellas_declaradas": {
+   "CONFIG.json": "a526e009c0bf1d50551e4baeb849fc23205468be812f1e144b75ff15240165aa",
+   "EPISODIO.json": "6c90dfbf3b2c8df29675c5f0f86a6317ceb0ecbdfc0dd5db9ad1357f22dd0067",
+   "corre_sombra_robot.py": "1ac0649565cb6c4b3f8d50dbd934571379892221d93ec3d27c7e25393eda9a92",
+   "lazo_sombra_ros.py": "758047cb175c474221e18bd121c12f98893984c637b0f2e64eadcf664aa87168"
+  }
+ },
+ "validez_percepcion": {
+  "enclavamiento_del_vigilante_de_la_sombra": "SCAN_CADUCADO",
+  "observado_antes_del_corte": [
+   "SCAN_CADUCADO"
+  ],
+  "sigma_xy_m": 0.13548744614032737,
+  "sigma_yaw_rad": 0.09064551320636334,
+  "nota": "indicadores, no umbrales: aquí no se decide si la percepción vale"
+ },
+ "limites_conocidos": [
+  "robot_parado_declarado sale de lo que declara el guion de la travesía (para la base y pide pose antes de escribir la marca), no de una medida de velocidad",
+  "el sello de la pose es el del escaneo del corte: scan_menos_pose es 0 por construcción"
+ ],
+ "evidencia_sha256": "485f98df76c122986a0939a5ca44a6cdd4a4a3b159d996c137496d90c8492262",
+ "ficheros_sha256": {
+  "CONFIG.json": "a526e009c0bf1d50551e4baeb849fc23205468be812f1e144b75ff15240165aa",
+  "EPISODIO.json": "6c90dfbf3b2c8df29675c5f0f86a6317ceb0ecbdfc0dd5db9ad1357f22dd0067",
+  "SOMBRA_ARMADA.json": "cd9abd4c9c41a662f9d631a8bc4db9df2b660432746555952460e05af305e103",
+  "SOMBRA_EJECUCION.json": "7538e788ab9a759ec38da8798c57a01c28bdb06d87f23529032b03cec73ee1a8",
+  "TRAZA_ORQUESTADOR.json": "64565d598c1dcc9c3bd976c900ee1261b19ae378aedd99edab33a08e5ec97604",
+  "TRAZA_SOMBRA.json": "1794cb1524d359f320a0aabf4262918fd93505770e6b2ed929cbcd905d618482",
+  "decisor_llm.jsonl": "96fcce5d0a5b0770be0bdecf339a50e30d0c8e637053bf9cb80b316b6096e123",
+  "ejecutor.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "salidas/actuaciones.jsonl": "a53492ad32c433be46b29a801fa196847c8583f8466df1190e0816d56c4ff98f",
+  "salidas/fronteras.jsonl": "00894da2f6f5f9903e9f879565c24a6c79d1ec68c4174415899eca1c21caa6ad",
+  "salidas/inicio_ejecutor.json": "53e8c030c273f1d79c65ab5fbadb1a955c761b8666200966ea3a1a8a6c4cb55b",
+  "salidas/registro.jsonl": "cb0a50690f900328d6f124565121b5016ef3258e9bb8a67d72c5611e84c47fc3",
+  "salidas/resumen.json": "1523ed40c49734fcf80f477544d20263b8a3f550b04ca7b79140688086226ad9",
+  "seguridad.jsonl": "be6076b4e58770ebb16dcf0036642b6beca98fa3c7a4d0db09cfe93545fcb100",
+  "seguridad.log": "09c4b90ce46a17b12a4773568fd0ed16dc7a2a55da817aca9c4659e164476e4c"
+ },
+ "nota": "Datos de desarrollo. La decisión en línea es de respuesta fija y no cuenta como clasificación; clasificado_fuera_de_linea lo pone a True el paso de C2/C3 fuera de línea."
+}

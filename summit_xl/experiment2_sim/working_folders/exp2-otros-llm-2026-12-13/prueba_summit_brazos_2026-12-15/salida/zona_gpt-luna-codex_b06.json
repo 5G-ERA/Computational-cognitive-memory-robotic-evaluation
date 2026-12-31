@@ -1,0 +1,31 @@
+{
+ "que": "prueba de la versión del Summit del brazo gpt-luna-codex sobre los cruces simulados grabados el 10-dic-2026 (EXPLORATORIO)",
+ "brazo": "gpt-luna-codex",
+ "registros_sha256": [
+  "4afbbc530b267e36f9d3ac52561ca93caf1aedf01b9d377520c808d349cda6f4",
+  "e2974548d4ec4693c59559c7c67f9b19338db6540c7c7360ccad18b64fcca180",
+  "28b3529fb07d9d081b56575be9e040b9e405bafc80678e40004b3858abc3ee0b",
+  "10c2ea7fad75556df05a1588700abaa07c88102b5427e8ab5b7a992076db0d48",
+  "a2e6cd631a107398b68ce99c1e414e66bd4c4164a59abf24a8357f221d5b4163",
+  "9311d8f3ef26b1680dfcb948771971999caecd38eeac59523af1b49cec653d74",
+  "556f3932dbf7eb3816c8ea592b4106b2469d461bf56d425d1b035c3eb03d8c29",
+  "d0147aa16904ee812e1c732ebf97fcc3f8786cad0e16099d240ae2bc70d4293e",
+  "46bd5cc862c225593fd74c3767255fe3e3162551863e84648861c3329f964877",
+  "fe0582b4508f5f3e0df251550b23710ce570f594bbac28a882209d922b41eed3",
+  "86ad1378084c426836e50a293ae5508401b7764b7610028d4f79d56dd537974b",
+  "2f55d80cfa82d8abaeb3713d2cbac0690468d70d183f7357101915aa1ad4a85e"
+ ],
+ "liberacion_sha": "9e4afcc555267a1220f0f160a2027b09b60f8cd7707be512304155e75f55959c",
+ "calibracion_S1_sha": "ebf2c9d7e1ef93b1692ca387a8fd96613b276fde22a6c79c67a80b5a0567969a",
+ "meta_parametros_anadidos_por_el_modelo": 1,
+ "bloques": 6,
+ "ensayos_lanzados": 302,
+ "sin_registro": 0,
+ "excluidos_por_el_etiquetado": 0,
+ "excluidos_con_estado_en_la_zona": 0,
+ "sin_estado": 0,
+ "eventos": 302,
+ "eventos_con_la_zona_sin_resolver": 0,
+ "eventos_en_la_zona": 14,
+ "bastan": false
+}

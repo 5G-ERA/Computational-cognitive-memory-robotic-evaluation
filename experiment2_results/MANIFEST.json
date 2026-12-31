@@ -1,0 +1,11 @@
+{
+ "note": "Files added on 31 December 2026. Each is a byte-for-byte copy of the file that was in the working folder; sha256 is of that file.",
+ "files": [
+  {
+   "path": "build_counts.py",
+   "sha256": "71b48d1e93e92206eb37e8628cc78d01ae448498c47cc7ad20f892d761a65041",
+   "origin": "working folder: exp2-repo-2026-12-16/build_counts.py (copied 31 December 2026)",
+   "note": "assembled counts.json from the analysis outputs; maps each count to its source file and hash"
+  }
+ ]
+}

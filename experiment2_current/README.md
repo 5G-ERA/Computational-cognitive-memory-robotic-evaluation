@@ -5,7 +5,10 @@
 > as written. Experiment 2 as reported in the paper (draft manuscript, 2026) is
 > described in the [repository README](../README.md), with its figures in
 > [`experiment2_results/`](../experiment2_results/). Where this page says
-> "current", read "of 10 November 2026".
+> "current", read "of 10 November 2026". The frozen stops of 17 and 23 November,
+> which Supplementary Note 4.7 also reads, were added on 31 December 2026 in
+> [`summit_xl_physical_2026-11-17/`](summit_xl_physical_2026-11-17/) and
+> [`summit_xl_physical_2026-11-23/`](summit_xl_physical_2026-11-23/).
 
 **As of 10 November 2026.** This folder holds the current design of the robotic
 experiment and what has been collected under it. The rest of this repository

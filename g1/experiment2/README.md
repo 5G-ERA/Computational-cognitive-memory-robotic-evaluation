@@ -7,8 +7,8 @@ physical G1. Comments are mostly in Spanish.
 
 Files are copied **byte for byte** from the working folders where they ran and
 from the GPU workstation that hosts the twin. [`MANIFEST.json`](MANIFEST.json)
-gives the SHA-256 and the origin of each of the 976 files. Many are the same
-file in several folders (417 distinct files): each round and each model arm
+gives the SHA-256 and the origin of each of the 1,100 files. Many are the same
+file in several folders (541 distinct files): each round and each model arm
 carried its own copy of the machinery.
 
 **This copy has not been run from the repository.**
@@ -122,7 +122,15 @@ which the twin configuration cites, is here too.
   The deployment of the test on 30 new starts
   (`working_folders/exp2-g1sim-prueba30-2026-12-15/despliegue_p30/`) also has the
   inputs its runtime checks by hash: the minutes `ACTA_R3.json`, the starts, the
-  range, the runtime and twin configuration, the target grid and its map.
+  range, the runtime and twin configuration, the target grid and its map. The
+  minutes of the three tests on 24 starts are in their deployments
+  (`despliegue_r3/ACTA_R3.json`). For the physical G1's 136 events, the rules
+  fixed for them, the two amendments to those rules, the extraction and
+  classification files and the 101 runs of September 2026 from the GPU
+  workstation (the classification file names 47 of them) are in `working_folders/exp2-g1-fisico-A3-A5-2026-12-06/trabajo/`;
+  the labelled events are not. The five physical G1 runs of 17 December, with no
+  model, are in `working_folders/exp2-real-session-2026-12-17/`. Deviation 1 of
+  the test on 30 new starts is in [`declarations/`](declarations/).
 - Internal reviews, scratch folders, drafts, backups and notes.
 - Credentials. A pattern scan finds no keys, tokens or account identifiers in
   these files; the simulation relays read their keys from the environment.
