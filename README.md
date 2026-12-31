@@ -523,9 +523,11 @@ push to `main`.
   simulation tests are included.
 - A map from each count to the script that produced it, and the construction
   counts of Supplementary Table S13.
-- The G1 twin's container image, Unitree's G1 description, and the G1 stack at
-  the commit the runtime checks (d880bab), of which only `g1_goto.py` is copied
-  (see [`g1/experiment2/`](g1/experiment2/)).
+- Unitree's G1 description, and the G1 stack at the commit the runtime checks
+  (d880bab), of which only `g1_goto.py` is copied (see
+  [`g1/experiment2/`](g1/experiment2/)). The G1 twin's container image is not in
+  the repository but is published as `ghcr.io/5g-era/g1sim:humble-2026-06-23`
+  (see [`g1/experiment2/`](g1/experiment2/README.md#the-twins-container-image)).
 - The container image of the simulated Summit XL bench
   (`summit-banco:humble-20261014`), and, for the physical Summit XL, the shadow
   recorder, the laser-odometry patch and the environment file of the Kalman

@@ -30,6 +30,8 @@ Not copied:
 - The twin's container image (`g1sim:humble`), which is the original image from
   June 2026. It is never rebuilt, because a rebuilt image behaves differently: see
   [`first_design/sim/REPRODUCIBILITY.md`](../../first_design/sim/REPRODUCIBILITY.md).
+  It is published unchanged in GitHub's container registry (see
+  [The twin's container image](#the-twins-container-image)).
 - The workspace's `build/`, `install/` and `log/`.
 
 ### [`working_folders/`](working_folders/): the rounds, by folder and date
@@ -125,10 +127,36 @@ which the twin configuration cites, is here too.
 - Credentials. A pattern scan finds no keys, tokens or account identifiers in
   these files; the simulation relays read their keys from the environment.
 
-To launch the G1 runs you need more than this code: the twin image and the robot
-description listed above, and access to the models. Also missing: the G1 stack at
+To launch the G1 runs you need more than this code: the twin image (published,
+see below) and the robot description listed above, and access to the models. Also missing: the G1 stack at
 commit d880bab, which the runtime checks (only `g1_goto.py` is copied, in
 `working_folders/exp2-g1-real-llm-2026-12-18/pila/d880bab/`), with its
 configuration; the prompts and the frozen model configurations; and the events
 and trial records. Many scripts hold absolute paths of the machines where they
 ran.
+
+## The twin's container image
+
+The image the G1 simulation ran on, published unchanged on 31 December 2026:
+
+```bash
+docker pull ghcr.io/5g-era/g1sim:humble-2026-06-23
+docker image inspect ghcr.io/5g-era/g1sim:humble-2026-06-23 --format '{{.Id}}'
+# sha256:02c5e932e574cea8c3692e6b6a7a487969f9bb7124e7d7d79e599a4f434d16a8
+```
+
+- **Identity.** The image ID above is the digest of its configuration and does
+  not change between registries. The registry's manifest digest is
+  `sha256:32629c98009843ccdffa17f416fbe9289c33c264c534a6dbf4ab5b6339d43d29`.
+  The saved archive of the same image, `g1sim_humble_ORIGINAL.tar.gz`, has the
+  index digest `sha256:89f16c69…` that
+  [`first_design/sim/REPRODUCIBILITY.md`](../../first_design/sim/REPRODUCIBILITY.md)
+  cites.
+- **Contents.** It is `tiryoh/ros2-desktop-vnc:humble` (Apache-2.0) with the three
+  layers of [`first_design/sim/Dockerfile`](../../first_design/sim/Dockerfile),
+  21 layers in all, built on 23 June 2026 for linux/amd64. It does not contain
+  `ros-humble-rosbridge-suite`: [`arranca_gemelo.sh`](gpuedge/arranca_gemelo.sh)
+  installs it from apt each time the container starts, so its version is not
+  fixed by the image.
+- **Not in the image.** The workspace (`g1_ws`) is bind-mounted from the host;
+  Unitree's `g1_description` is not included.
